@@ -204,7 +204,16 @@ def _observe(db, rawdir, feed_id, fetched_at, status, h=None, payload=None, erro
            "volatile": vol or {}}
     if status == "changed":
         rec["payload"] = payload
-    with open(os.path.join(d, month + ".jsonl"), "a", encoding="utf-8") as f:
+    # rotate: GitHub rejects any file over 100 MB, so a month file that reaches 80 MB rolls over to month.p2.jsonl, .p3.jsonl ...
+    # (names sort after month.jsonl, so rebuild_db still replays them in order)
+    part = 1
+    while True:
+        fn = month + (".jsonl" if part == 1 else f".p{part}.jsonl")
+        fp = os.path.join(d, fn)
+        if not os.path.exists(fp) or os.path.getsize(fp) < 80 * 1024 * 1024:
+            break
+        part += 1
+    with open(fp, "a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
