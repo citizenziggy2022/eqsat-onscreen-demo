@@ -506,6 +506,19 @@ def main():
 
     if not ensure_clone(a.clone, a.repo):
         return 1
+    # diagnostic (Nov 28 2026): why do raw/*.jsonl exceed 100 MB locally? prints sizes only, no content, no secrets
+    try:
+        _dg = os.path.join(a.clone, ".diag_done")
+        if not os.path.exists(_dg):
+            open(_dg, "w").close()
+            for _cmd in (["git", "log", "--oneline", "-3"], ["git", "status", "-sb"], ["git", "ls-tree", "-l", "HEAD", "raw/news/", "raw/stats/"], ["git", "count-objects", "-vH"]):
+                _r = _run(_cmd, a.clone)
+                print("DIAG " + " ".join(_cmd[1:3]) + ": " + (_r.scrubbed or "").strip()[:300].replace("\n", " | "), file=sys.stderr)
+            for _f in ("raw/news/2026-11.jsonl", "raw/stats/2026-11.jsonl"):
+                _p = os.path.join(a.clone, _f)
+                print(f"DIAG wt {_f}: {os.path.getsize(_p) if os.path.exists(_p) else 'missing'}", file=sys.stderr)
+    except Exception as _e:
+        print(f"DIAG failed: {_e!r}", file=sys.stderr)
     _run(["git", "fetch", "-q", "origin", "main"], a.src)
 
     db_path = os.path.join(a.clone, "state", "history.db")
