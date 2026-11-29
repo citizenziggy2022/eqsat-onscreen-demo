@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:12:48Z",
- "checked_at": "2026-11-29T12:12:48Z",
+ "updated": "2026-11-29T12:16:46Z",
+ "checked_at": "2026-11-29T12:16:46Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1643 вант. · 6 д 17 год"
+   "note": "Ягодин → PL: 1640 вант. · 6 д 17 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,7 +18,7 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1168 вант. · 4 д 18 год"
+   "note": "Порубне → RO: 1167 вант. · 4 д 18 год"
   },
   "odesa": {
    "status": "outage",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 13.0,
+   "trucks": 51
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -69,8 +76,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 112,
-   "trucks": 492
+   "hours": 111,
+   "trucks": 489
   },
   {
    "oblast": "lviv",
@@ -84,21 +91,28 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 139,
-   "trucks": 602
+   "trucks": 603
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 95,
+   "trucks": 989
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 161,
-   "trucks": 1643
+   "trucks": 1640
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 0.2,
-   "trucks": 9
+   "hours": 0.0,
+   "trucks": 7
   },
   {
    "oblast": "zakarpattia",
@@ -133,14 +147,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 114,
-   "trucks": 1168
+   "trucks": 1167
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 6
+   "trucks": 5
   },
   {
    "oblast": "chernivtsi",
@@ -153,15 +167,15 @@
    "oblast": "odesa",
    "name": "Виноградівка",
    "to": "MD",
-   "hours": 0.0,
+   "hours": 0.3,
    "trucks": 3
   },
   {
    "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 1
+   "hours": 0.2,
+   "trucks": 2
   },
   {
    "oblast": "vinnytsia",
