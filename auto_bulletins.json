@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-29T18:49:28Z",
+ "generated_at": "2026-11-29T18:52:10Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 2, showing 2"
+   "status": "ok: kept 6 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-81962",
+   "title": "Важка, але разом з тим надзвичайно щемлива історія одеського рятувальника Андрія Бахметьєва",
+   "body": "Про шлях від курсанта до заступника начальника частини, про трагедію, яка розділила життя на до та після та про надзвичайну підтримку найрідніших людей дивіться у відео. Сайт • Fb • X • IG • YT • TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/81962",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-11-29T18:51:53Z",
+   "expires_at": "2026-11-30T06:51:53Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A difficult, but at the same time extremely touching story of Odessa rescuer Andriy Bahmetiev",
+    "body": "About the path from a cadet to the deputy head of the unit, about the tragedy that divided life into before and after, and about the extraordinary support of the closest people, watch the video. Site • Fb • X • IG • YT • TT",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-81945",
    "title": "внаслідок атаки на Дніпро постраждали двоє людей, серед них — дитина",
    "body": "Увечері ворог атакував обласний центр. Внаслідок обстрілу у 24-поверховому житловому будинку виникла пожежа на 14-му та 15-му поверхах — вогонь охопив квартири на площі 300 кв. м. Наразі рятувальники ліквідовують займання. Інформація про пошкодження…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of the attack on Dnipro, two people were injured, including a child",
     "body": "In the evening the enemy attacked the regional center. As a result of the shelling, a fire broke out on the 14th and 15th floors of a 24-story residential building — the fire covered apartments on an area of 300 sq. m. Currently, rescuers are extinguishing the fire. Information about the damage…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-81940",
-   "title": "внаслідок авіаударів постраждали троє людей, серед них — одна дитина",
-   "body": "Ввечері 29 листопада російські війська атакували обласний центр. За попередніми даними, травми отримали жінки віком 43 та 66 років, а також 16-річна дівчина. Кількість постраждалих уточнюється. Внаслідок влучання сталося часткове руйнування трьох приватних…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/81940",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-11-29T16:31:48Z",
-   "expires_at": "2026-11-30T04:31:48Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the air strikes, three people were injured, including one child",
-    "body": "In the evening of 29 November, Russian troops attacked the regional center. According to preliminary data, women aged 43 and 66 years, as well as a 16-year-old girl, were injured. The number of victims is being clarified. As a result of the hit, there was a partial destruction of three private…",
     "by": "m2m100"
    }
   },
