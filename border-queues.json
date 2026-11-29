@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T15:56:22Z",
- "checked_at": "2026-11-29T15:56:22Z",
+ "updated": "2026-11-29T15:59:39Z",
+ "checked_at": "2026-11-29T15:59:39Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 565 вант. · 6 д 6 год"
+   "note": "Шегині → PL: 564 вант. · 6 д 5 год"
   },
   "volyn": {
    "status": "outage",
@@ -18,7 +18,7 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1136 вант. · 4 д 15 год"
+   "note": "Порубне → RO: 1135 вант. · 4 д 15 год"
   },
   "odesa": {
    "status": "outage",
@@ -26,10 +26,17 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 12.2,
+   "trucks": 48
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -69,8 +76,8 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 150,
-   "trucks": 565
+   "hours": 149,
+   "trucks": 564
   },
   {
    "oblast": "lviv",
@@ -133,21 +140,21 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 111,
-   "trucks": 1136
+   "trucks": 1135
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 1.6,
-   "trucks": 15
+   "hours": 1.8,
+   "trucks": 16
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -167,21 +174,21 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 4.2,
-   "trucks": 25
+   "hours": 3.5,
+   "trucks": 23
   },
   {
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 2
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 57,
+   "hours": 56,
    "trucks": 201
   },
   {
