@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-29T19:20:43Z",
+ "generated_at": "2026-11-29T19:28:29Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,13 +12,13 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 0 / dropped 18, showing 0"
+   "status": "ok: kept 1 / dropped 18, showing 1"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 6, showing 2"
+   "status": "ok: kept 3 / dropped 7, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -127,6 +127,24 @@
    "en_mt": {
     "title": "Residents of the Siverodonetsk community received 324 thousand hryvnias in compensation for dentures",
     "body": "The right to compensation is available to persons with disabilities of group I and II, residents aged 60 and over, as well as children with disabilities. Last week, 10 residents of the community received one-time financial assistance for a total amount of 324,370 hryvnias. The program provides for reimbursement…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-72410",
+   "title": "Шукаєш підрозділ, де твої навички будуть цінувати?",
+   "body": "У підрозділі ГУР МО «Стугна» триває набір інженерів, вибухотехніків, аналітиків та операторів БпЛА. Рекрутам гарантують якісне навчання та професійний розвиток. Подробиці — на stugna.org Телефон: +380966134766.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72410",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-11-29T10:16:31Z",
+   "expires_at": "2026-11-29T22:16:31Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Looking for a unit where your skills will be appreciated?",
+    "body": "In the GUR MO unit \"Stugna\" the recruitment of engineers, explosives engineers, analysts and UAV operators is ongoing. Recruits are guaranteed quality training and professional development. Details — on stugna.org Phone: +380966134766.",
     "by": "m2m100"
    }
   }
