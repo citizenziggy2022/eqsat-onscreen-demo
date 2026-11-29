@@ -1,24 +1,20 @@
 {
- "updated": "2026-11-29T21:35:59Z",
- "checked_at": "2026-11-29T21:35:59Z",
+ "updated": "2026-11-29T21:39:26Z",
+ "checked_at": "2026-11-29T21:39:26Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 592 вант. · 8 д 12 год"
+   "note": "Шегині → PL: 549 вант. · 6 д 1 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 482 вант. · 4 д 14 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 495 вант. · 5 д 9 год"
+   "note": "Устилуг → PL: 481 вант. · 4 д 13 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Порубне → RO: 1070 вант. · 4 д 8 год"
   },
   "odesa": {
    "status": "ok",
@@ -27,6 +23,10 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Лужанка → HU: 200 вант. · 3 д 10 год"
   }
  },
  "queue": [
@@ -49,21 +49,14 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 110,
-   "trucks": 849
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 204,
-   "trucks": 592
+   "trucks": 842
   },
   {
    "oblast": "lviv",
    "name": "Смільниця",
    "to": "PL",
-   "hours": 5,
-   "trucks": 25
+   "hours": 4.8,
+   "trucks": 24
   },
   {
    "oblast": "lviv",
@@ -90,8 +83,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 110,
-   "trucks": 482
+   "hours": 109,
+   "trucks": 481
   },
   {
    "oblast": "lviv",
@@ -111,15 +104,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 90,
-   "trucks": 927
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 129,
-   "trucks": 495
+   "hours": 89,
+   "trucks": 924
   },
   {
    "oblast": "chernivtsi",
@@ -134,6 +120,13 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 1
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 104,
+   "trucks": 1070
   },
   {
    "oblast": "chernivtsi",
@@ -203,7 +196,7 @@
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
@@ -223,8 +216,15 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 83,
-   "trucks": 202
+   "hours": 13.6,
+   "trucks": 39
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 82,
+   "trucks": 200
   }
  ]
 }
