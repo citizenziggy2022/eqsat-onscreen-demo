@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T11:35:10Z",
- "checked_at": "2026-11-29T11:35:10Z",
+ "updated": "2026-11-29T11:38:42Z",
+ "checked_at": "2026-11-29T11:38:42Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 572 вант. · 6 д 7 год"
+   "note": "Краківець → PL: 580 вант. · 7 д 3 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 491 вант. · 4 д 16 год"
+   "note": "Устилуг → PL: 492 вант. · 4 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,11 +22,11 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1479 вант. · 6 д 1 год"
+   "note": "Чоп (Тиса) → HU: 1477 вант. · 6 д 1 год"
   }
  },
  "queue": [
@@ -36,6 +36,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 171,
+   "trucks": 580
   },
   {
    "oblast": "lviv",
@@ -63,7 +70,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 112,
-   "trucks": 491
+   "trucks": 492
   },
   {
    "oblast": "lviv",
@@ -98,7 +105,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -133,7 +140,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -189,7 +196,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 145,
-   "trucks": 1479
+   "trucks": 1477
   }
  ]
 }
