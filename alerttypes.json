@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:26:48Z",
+ "updated": "2026-11-29T04:27:49Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
@@ -9,6 +9,7 @@
     "dnipro",
     "donetsk",
     "kharkiv",
+    "kyivcity",
     "kyivobl",
     "luhansk",
     "odesa",
@@ -16,7 +17,7 @@
     "vinnytsia",
     "zaporizhzhia"
    ],
-   "areas": 33
+   "areas": 36
   },
   "ARTILLERY": {
    "regions": [
@@ -528,12 +529,15 @@
      },
      "donetsk": {
       "AIR": 1
+     },
+     "kyivcity": {
+      "AIR": 1
      }
     },
     "partial": false,
     "first_at": "2026-11-28T22:00:33Z",
-    "samples": 346,
-    "last_at": "2026-11-29T04:26:48Z",
+    "samples": 347,
+    "last_at": "2026-11-29T04:27:49Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -564,7 +568,7 @@
     ]
    }
   },
-  "last_at": "2026-11-29T04:26:48Z",
+  "last_at": "2026-11-29T04:27:49Z",
   "active": [
    "chernihiv:AIR",
    "crimea:AIR",
@@ -574,6 +578,7 @@
    "kharkiv:AIR",
    "kharkiv:ARTILLERY",
    "kharkiv:URBAN_FIGHTS",
+   "kyivcity:AIR",
    "kyivobl:AIR",
    "luhansk:AIR",
    "odesa:AIR",
