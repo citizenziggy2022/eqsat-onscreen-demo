@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T13:57:41Z",
- "checked_at": "2026-11-29T13:57:41Z",
+ "updated": "2026-11-29T14:01:02Z",
+ "checked_at": "2026-11-29T14:01:02Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,9 +8,13 @@
    "status": "outage",
    "note": "Шегині → PL: 564 вант. · 6 д 5 год"
   },
+  "volyn": {
+   "status": "outage",
+   "note": "Устилуг → PL: 494 вант. · 4 д 16 год"
+  },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1456 вант. · 5 д 23 год"
+   "note": "Дякове → RO: 523 вант. · 5 д 17 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,7 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 805 вант. · 7 д 3 год"
+   "note": "Орлівка → RO: 804 вант. · 7 д 3 год"
   }
  },
  "queue": [
@@ -33,15 +37,22 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 43,
-   "trucks": 213
+   "hours": 44,
+   "trucks": 214
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 121,
-   "trucks": 526
+   "trucks": 525
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 112,
+   "trucks": 494
   },
   {
    "oblast": "lviv",
@@ -55,7 +66,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 140,
-   "trucks": 608
+   "trucks": 609
   },
   {
    "oblast": "zakarpattia",
@@ -83,7 +94,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 171,
-   "trucks": 805
+   "trucks": 804
   },
   {
    "oblast": "chernivtsi",
@@ -103,8 +114,8 @@
    "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 2
+   "hours": 0.2,
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -154,13 +165,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Чоп (Тиса)",
-   "to": "HU",
-   "hours": 143,
-   "trucks": 1456
   }
  ]
 }
