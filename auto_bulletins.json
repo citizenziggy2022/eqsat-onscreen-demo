@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-30T17:49:33Z",
+ "generated_at": "2026-11-30T17:58:29Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,24 +41,6 @@
  ],
  "bulletins": [
   {
-   "id": "auto-dsns_telegram-82039",
-   "title": "Коли світло й тепло стають критично важливими, ДСНС України готова підставити своє енергетичне плече!",
-   "body": "У Службі порятунку діють спеціальні зведені мобільні енергетичні загони, оснащені потужними генераторами. Вони готові у будь-який момент вирушити в будь-яку точку України, щоб забезпечити безперебійну роботу об’єктів, від яких залежить життя людей. Там, де…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82039",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-11-30T16:00:08Z",
-   "expires_at": "2026-12-01T04:00:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "When light and warmth become critically important, the SES of Ukraine is ready to lend its energy shoulder!",
-    "body": "In the Rescue Service, there are special combined mobile power units equipped with powerful generators. They are ready to go to any point in Ukraine at any moment to ensure the uninterrupted operation of facilities on which people's lives depend. There, where…",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-khersonskaODA-72479",
    "title": "До лікарні доставили жінку, яка напередодні близько 21:00 постраждала через російські авіаудари по…",
    "body": "У 42-річної херсонки діагностували контузію, вибухову та закриту черепно-мозкову травми. Наразі медики надають потерпілій необхідну допомогу. Її стан — середнього ступеня тяжкості.",
@@ -77,20 +59,20 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-82032",
-   "title": "У Сумах росія вдарила по житловій багатоповерхівці: рятувальники ДСНС врятували жінку, домашніх улюбленців…",
-   "body": "У під’їзді утворилося сильне задимлення, через що з верхнього ярусу не могла самостійно вибратися літня жінка. Фахівці ДСНС вивели її на свіже повітря. Ще 15 людей евакуювали. Крім того, надзвичайники врятували понад 10 домашніх улюбленців. Через загрозу…",
+   "id": "auto-dsns_telegram-82029",
+   "title": "У Черкасах внаслідок російської атаки виникла пожежа у багатоквартирному житловому будинку",
+   "body": "Рятувальники ліквідували загоряння. Сапери ДСНС обстежили території на наявність вибухонебезпечних предметів. На щастя, постраждалих немає. Сайт • Fb • X • IG • YT • TT",
    "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82032",
+   "source_url": "https://t.me/dsns_telegram/82029",
    "region": "Україна",
    "category": "Офіційно / Official",
    "severity": "info",
-   "issued_at": "2026-11-30T15:15:36Z",
-   "expires_at": "2026-12-01T03:15:36Z",
+   "issued_at": "2026-11-30T14:50:54Z",
+   "expires_at": "2026-12-01T02:50:54Z",
    "auto": true,
    "en_mt": {
-    "title": "In Sumy, Russia struck a residential high-rise building: rescuers of the State Emergency Service saved a woman, pets…",
-    "body": "A strong smoke formation occurred in the entrance, due to which an elderly woman could not get out of the upper floor on her own. DSNs specialists took her out into the fresh air. Another 15 people were evacuated. In addition, rescuers saved over 10 pets. Due to the threat…",
+    "title": "In Cherkasy, a fire broke out in a multi-apartment residential building as a result of a Russian attack",
+    "body": "Rescuers have extinguished the fire. Sappers of the State Emergency Service inspected the territories for the presence of explosive objects. Fortunately, there are no casualties. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
@@ -109,6 +91,24 @@
    "en_mt": {
     "title": "A 45-year-old man was injured as a result of the Russian attack on Zaporizhzhia",
     "body": "An enemy FPV drone hit a bus in the Kosmicznyi district of the city.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-82023",
+   "title": "‼Минулого тижня російські удари накривали Запоріжжя, Харківщину, Київ і область, Чернігівщину…",
+   "body": "Там, де після вибухів залишалися руїни, вогонь і біль, рятувальники ставали до роботи: гасили пожежі, розбирали завали, шукали людей і боролися за кожне життя. Росіяни залишали по собі руйнування в десятках населених пунктів. Рятувальники повертали цим…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82023",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-11-30T13:32:31Z",
+   "expires_at": "2026-12-01T01:32:31Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼Last week Russian strikes hit Zaporizhzhia, Kharkiv region, Kyiv and the region, Chernihiv region…",
+    "body": "There, where after explosions ruins, fire and pain remained, rescuers got to work: extinguished fires, dismantled rubble, searched for people and fought for every life. Russians left destruction in dozens of settlements. Rescuers returned to these…",
     "by": "m2m100"
    }
   },
