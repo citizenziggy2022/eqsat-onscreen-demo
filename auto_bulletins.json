@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-30T20:57:07Z",
+ "generated_at": "2026-11-30T21:20:54Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -24,7 +24,7 @@
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "ok: kept 1 / dropped 2, showing 1"
+   "status": "ok: kept 0 / dropped 2, showing 0"
   },
   {
    "name": "Луганська ОВА",
@@ -145,24 +145,6 @@
    "en_mt": {
     "title": "STATE OF THE ENERGY SYSTEM",
     "body": "Enemy attacks on Ukraine's energy infrastructure facilities continue. Due to the consequences of Russian strikes, as of the morning, there are consumers without electricity in Donetsk, Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Kirovohrad, Rivne, Sumy…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-VadymFilashkin-19710",
-   "title": "Релокований Державний навчальний заклад «Бахмутський центр професійно-технічної освіти» продовжує працювати…",
-   "body": "Разом із керівницвом закладу та громади зробили все, щоб навчальний процес був безперервним навіть узимку під час можливих блекаутів. Для цього тут створили надійну систему автономного енергозабезпечення: використовуються вітряні генератори, сонячні панелі…",
-   "source": "Донецька ОВА",
-   "source_url": "https://t.me/VadymFilashkin/19710",
-   "region": "Донеччина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-11-30T09:20:02Z",
-   "expires_at": "2026-11-30T21:20:02Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Relocated State Educational Institution \"Bakhmut Center of Professional and Technical Education\" continues to operate…",
-    "body": "Together with the management of the institution and the community, they did everything to make the educational process continuous even in winter during possible blackouts. For this, a reliable autonomous power supply system was created here: wind generators, solar panels…",
     "by": "m2m100"
    }
   }
