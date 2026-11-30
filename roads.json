@@ -1,20 +1,16 @@
 {
- "updated": "2026-11-30T02:52:55Z",
- "checked_at": "2026-11-30T02:52:55Z",
+ "updated": "2026-11-30T02:56:12Z",
+ "checked_at": "2026-11-30T02:56:12Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 588 вант. · 8 д 11 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 475 вант. · 5 д 3 год"
+   "note": "Шегині → PL: 532 вант. · 5 д 21 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1005 вант. · 4 д 2 год"
+   "note": "Порубне → RO: 1004 вант. · 4 д 1 год"
   },
   "odesa": {
    "status": "outage",
@@ -23,6 +19,10 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Ужгород → SK: 701 вант. · 5 д 17 год"
   }
  },
  "queue": [
@@ -30,15 +30,15 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 101,
+   "trucks": 896
   },
   {
    "oblast": "lviv",
-   "name": "Рава-Руська",
+   "name": "Краківець",
    "to": "PL",
-   "hours": 203,
-   "trucks": 588
+   "hours": 0.0,
+   "trucks": 0
   },
   {
    "oblast": "lviv",
@@ -66,14 +66,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 135,
-   "trucks": 586
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 123,
-   "trucks": 475
+   "trucks": 585
   },
   {
    "oblast": "chernivtsi",
@@ -100,8 +93,15 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 98,
-   "trucks": 1005
+   "hours": 97,
+   "trucks": 1004
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 0.0,
+   "trucks": 3
   },
   {
    "oblast": "chernivtsi",
@@ -186,6 +186,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 137,
+   "trucks": 701
   },
   {
    "oblast": "zakarpattia",
