@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T19:24:28Z",
- "checked_at": "2026-11-30T19:24:28Z",
+ "updated": "2026-11-30T19:27:50Z",
+ "checked_at": "2026-11-30T19:27:50Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 599 вант. · 6 д 14 год"
+   "note": "Рава-Руська → PL: 599 вант. · 8 д 15 год"
   },
   "volyn": {
    "status": "outage",
@@ -21,8 +21,8 @@
    "note": "Порубне → RO: 1051 вант. · 4 д 6 год"
   },
   "odesa": {
-   "status": "outage",
-   "note": "Орлівка → RO: 790 вант. · 6 д 23 год"
+   "status": "limited",
+   "note": "Рені → MD: 112 вант. · 1 д 2 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -36,6 +36,20 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 104,
+   "trucks": 801
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 207,
+   "trucks": 599
   },
   {
    "oblast": "lviv",
@@ -56,7 +70,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 108,
-   "trucks": 473
+   "trucks": 472
   },
   {
    "oblast": "lviv",
@@ -77,14 +91,14 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 88,
-   "trucks": 909
+   "trucks": 910
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 178,
-   "trucks": 1817
+   "hours": 179,
+   "trucks": 1818
   },
   {
    "oblast": "volyn",
@@ -106,13 +120,6 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 167,
-   "trucks": 790
   },
   {
    "oblast": "chernivtsi",
@@ -153,8 +160,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 7.5,
-   "trucks": 39
+   "hours": 7,
+   "trucks": 37
   },
   {
    "oblast": "vinnytsia",
@@ -167,8 +174,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 27,
-   "trucks": 113
+   "hours": 26,
+   "trucks": 112
   },
   {
    "oblast": "odesa",
