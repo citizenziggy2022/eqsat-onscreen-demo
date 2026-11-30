@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-30T11:51:50Z",
+ "generated_at": "2026-11-30T11:54:18Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 12, showing 2"
+   "status": "ok: kept 1 / dropped 13, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -145,24 +145,6 @@
    "en_mt": {
     "title": "In Zaporizhzhia, a man was injured as a result of an enemy attack",
     "body": "This morning Russian troops struck the city five times. As a result of one of the hits, a private house was partially destroyed. The blast wave and debris also damaged neighboring homes. A man was injured. He is being provided with necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72439",
-   "title": "До лікарні звернувся житель Білозерки, який напередодні вдень постраждав через російський обстріл",
-   "body": "Ворожий снаряд влучив поруч з будинком, в якому перебував 61-річний чоловік. Він дістав вибухову травму та струс головного мозку. Потерпілого шпиталізували.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72439",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-11-30T07:25:52Z",
-   "expires_at": "2026-11-30T19:25:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital a resident of Bilozerka turned, who the day before during the day suffered due to Russian shelling",
-    "body": "An enemy shell hit near the house where a 61-year-old man was staying. He suffered a blast injury and a concussion. The victim was hospitalized.",
     "by": "m2m100"
    }
   },
