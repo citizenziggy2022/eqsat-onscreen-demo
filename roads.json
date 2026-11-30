@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T01:16:35Z",
- "checked_at": "2026-11-30T01:16:35Z",
+ "updated": "2026-11-30T01:19:59Z",
+ "checked_at": "2026-11-30T01:19:59Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Краківець → PL: 547 вант. · 6 д 17 год"
+   "note": "Краківець → PL: 546 вант. · 6 д 17 год"
   },
   "volyn": {
    "status": "outage",
@@ -21,8 +21,8 @@
    "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
-   "status": "outage",
-   "note": "Орлівка → RO: 775 вант. · 6 д 21 год"
+   "status": "limited",
+   "note": "Рені → MD: 168 вант. · 1 д 21 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -56,7 +56,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 161,
-   "trucks": 547
+   "trucks": 546
   },
   {
    "oblast": "lviv",
@@ -76,8 +76,15 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 53,
-   "trucks": 183
+   "hours": 51,
+   "trucks": 178
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 109,
+   "trucks": 482
   },
   {
    "oblast": "lviv",
@@ -98,7 +105,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 86,
-   "trucks": 889
+   "trucks": 887
   },
   {
    "oblast": "volyn",
@@ -141,13 +148,6 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 165,
-   "trucks": 775
   },
   {
    "oblast": "chernivtsi",
@@ -196,7 +196,7 @@
    "name": "Рені",
    "to": "MD",
    "hours": 45,
-   "trucks": 169
+   "trucks": 168
   },
   {
    "oblast": "odesa",
@@ -253,13 +253,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 10,
-   "trucks": 31
   }
  ]
 }
