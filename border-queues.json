@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T18:17:32Z",
- "checked_at": "2026-11-30T18:17:32Z",
+ "updated": "2026-11-30T18:20:49Z",
+ "checked_at": "2026-11-30T18:20:49Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 597 вант. · 8 д 14 год"
+   "note": "Краківець → PL: 562 вант. · 6 д 22 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1806 вант. · 7 д 9 год"
+   "note": "Ягодин → PL: 1802 вант. · 7 д 9 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -26,10 +26,17 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 16 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 14 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 98,
+   "trucks": 860
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -46,45 +53,31 @@
   },
   {
    "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 103,
-   "trucks": 796
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 206,
-   "trucks": 597
-  },
-  {
-   "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 45,
-   "trucks": 218
+   "trucks": 219
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 108,
-   "trucks": 474
+   "trucks": 473
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 89,
-   "trucks": 916
+   "trucks": 917
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 177,
-   "trucks": 1806
+   "trucks": 1802
   },
   {
    "oblast": "volyn",
@@ -118,7 +111,7 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 168.3,
+   "hours": 168.1,
    "trucks": 793
   },
   {
@@ -146,15 +139,15 @@
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 0.3,
-   "trucks": 16
+   "hours": 0.0,
+   "trucks": 14
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "chernivtsi",
@@ -182,7 +175,7 @@
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
