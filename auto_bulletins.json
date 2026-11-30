@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-11-30T09:48:22Z",
+ "generated_at": "2026-11-30T09:59:42Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82004",
+   "title": "рятувальники зняли 19 людей із зупиненого крісельного підйомника на території туристичного комплексу в селі…",
+   "body": "На щастя, фахівці Славської гірської пошуково-рятувальної групи оперативно та успішно всіх евакуювали.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82004",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-11-30T09:58:33Z",
+   "expires_at": "2026-11-30T21:58:33Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Rescuers removed 19 people from a stopped chairlift on the territory of a tourist complex in the village…",
+    "body": "Fortunately, specialists of the Slavska mountain search and rescue group promptly and successfully evacuated everyone.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-VadymFilashkin-19710",
    "title": "Релокований Державний навчальний заклад «Бахмутський центр професійно-технічної освіти» продовжує працювати…",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "In Sloviansk, rescuers have eliminated two fires caused by Russian shelling",
     "body": "Yesterday evening, a fire broke out as a result of a Russian FPV drone hitting a private residential building. Rescuers localized the fire, but due to the threat of repeated shelling, the extinguishing had to be suspended. Due to another attack by an enemy FPV drone, a fire broke out…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-81990",
-   "title": "рятувальники ліквідували пожежі, що виникли внаслідок атаки рф",
-   "body": "▪В Одеському районі внаслідок ворожої атаки на території авторозбірки загорівся легковий автомобіль. ▪В Одесі на місці влучання в складські приміщення, які раніше вже зазнавали російських атак, спалахнула пожежа. Пошкоджений вантажний мікроавтобус. ▪Ще за…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/81990",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-11-30T08:02:45Z",
-   "expires_at": "2026-11-30T20:02:45Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Rescuers have eliminated the fires that occurred as a result of the attack by the Russian Federation",
-    "body": "In the Odessa district, as a result of an enemy attack on the territory of a car assembly plant, a passenger car caught fire. In Odessa, at the site of the hit in the warehouse premises, which had already been subjected to Russian attacks, a fire broke out. A cargo minibus was damaged. Still for…",
     "by": "m2m100"
    }
   },
