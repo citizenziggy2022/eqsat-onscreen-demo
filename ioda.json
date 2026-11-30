@@ -1,26 +1,26 @@
 {
- "fetched_at": "2026-11-30T17:24:35Z",
- "updated_at": "2026-11-30T17:10:00Z",
+ "fetched_at": "2026-11-30T17:31:42Z",
+ "updated_at": "2026-11-30T17:20:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [],
  "regions": {
   "crimea": {
-   "score": 93,
+   "score": 91,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.938,
-     "score": 93
+     "ratio": 0.9294,
+     "score": 91
     }
    },
    "level": "normal"
   },
   "mykolaiv": {
-   "score": 95,
+   "score": 94,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9444,
-     "score": 95
+     "ratio": 0.9397,
+     "score": 94
     }
    },
    "level": "normal"
@@ -29,7 +29,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.978,
+     "ratio": 0.9681,
      "score": 100
     }
    },
@@ -46,196 +46,16 @@
    "level": "normal"
   },
   "chernivtsi": {
-   "score": 97,
+   "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9553,
-     "score": 97
+     "ratio": 0.9706,
+     "score": 100
     }
    },
    "level": "normal"
   },
   "ivano": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9978,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "khmelnytskyi": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 1.0031,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "lviv": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9995,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "ternopil": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 1.0596,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "zakarpattia": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9992,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "volyn": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.993,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "cherkasy": {
-   "score": 96,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9502,
-     "score": 96
-    }
-   },
-   "level": "normal"
-  },
-  "kirovohrad": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 1.02,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "kyivobl": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 1.0024,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "odesa": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9882,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "vinnytsia": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9733,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "zhytomyr": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9818,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "sumy": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 1.0113,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "dnipro": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9784,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "donetsk": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9705,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "kharkiv": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.971,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "luhansk": {
-   "score": 86,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9041,
-     "score": 86
-    }
-   },
-   "level": "normal"
-  },
-  "poltava": {
-   "score": 100,
-   "parts": {
-    "ping-slash24": {
-     "ratio": 0.9804,
-     "score": 100
-    }
-   },
-   "level": "normal"
-  },
-  "zaporizhzhia": {
    "score": 100,
    "parts": {
     "ping-slash24": {
@@ -245,11 +65,191 @@
    },
    "level": "normal"
   },
+  "khmelnytskyi": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.0119,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "lviv": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.0009,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "ternopil": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.0674,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "zakarpattia": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9891,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "volyn": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9995,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "cherkasy": {
+   "score": 99,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9645,
+     "score": 99
+    }
+   },
+   "level": "normal"
+  },
+  "kirovohrad": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.0183,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "kyivobl": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.0063,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "odesa": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9805,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "vinnytsia": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9786,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "zhytomyr": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9922,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "sumy": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 1.002,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "dnipro": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9836,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "donetsk": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9736,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "kharkiv": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9767,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "luhansk": {
+   "score": 77,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.8599,
+     "score": 77
+    }
+   },
+   "level": "normal"
+  },
+  "poltava": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9699,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
+  "zaporizhzhia": {
+   "score": 100,
+   "parts": {
+    "ping-slash24": {
+     "ratio": 0.9796,
+     "score": 100
+    }
+   },
+   "level": "normal"
+  },
   "kyivcity": {
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9791,
+     "ratio": 0.9785,
      "score": 100
     }
    },
@@ -259,18 +259,18 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9791,
+     "ratio": 0.9721,
      "score": 100
     }
    },
    "level": "normal"
   },
   "sevastopol": {
-   "score": 79,
+   "score": 76,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.8693,
-     "score": 79
+     "ratio": 0.8571,
+     "score": 76
     }
    },
    "level": "normal",
