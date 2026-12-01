@@ -1,0 +1,40 @@
+name: ua-probe
+# One-off, manual: checks the official UkraineAlarm API key works. Prints status codes and shapes only, never the key or payload text.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: probe
+        env:
+          UKRAINEALARM_KEY: ${{ secrets.UKRAINEALARM_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          key = os.environ.get("UKRAINEALARM_KEY", "")
+          print("key present:", bool(key), "length:", len(key))
+          base = "https://api.ukrainealarm.com/api/v3/"
+          def get(p):
+              req = urllib.request.Request(base + p, headers={"Authorization": key, "Accept": "application/json", "User-Agent": "eqsat-onscreen/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      return r.status, r.read(), dict(r.headers)
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read()[:200], dict(e.headers)
+          def shape(b):
+              try:
+                  j = json.loads(b)
+              except Exception:
+                  return "non-json, first bytes: " + repr(b[:80])
+              if isinstance(j, list):
+                  return "list len %d; first keys %s" % (len(j), sorted(j[0].keys()) if j and isinstance(j[0], dict) else None)
+              return "object keys %s" % sorted(j.keys())
+          for p in ["regions", "alerts", "alerts/31", "alerts/regionHistory?regionId=31"]:
+              s, b, h = get(p)
+              rl = {k: v for k, v in h.items() if k.lower().startswith(("x-rate", "retry-after", "ratelimit"))}
+              print(p, "->", s, shape(b), "rate headers:", rl)
+          PY
