@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T17:43:18Z",
+ "generated_at": "2026-12-01T17:44:19Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 20, showing 2"
+   "status": "ok: kept 3 / dropped 21, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-72587",
+   "title": "До лікарні звернулася жителька Нововоронцовки, яка вдень 26 листопада постраждала внаслідок атаки…",
+   "body": "Через влучання дрона в будинок 84-річна жінка дістала вибухову травму, поранення ноги та контузію. Потерпілій призначили амбулаторне…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72587",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T17:43:11Z",
+   "expires_at": "2026-12-02T05:43:11Z",
+   "auto": true,
+   "en_mt": {
+    "title": "To the hospital a resident of Novovoroncovka turned who during the day on 26 November was injured as a result of the attack…",
+    "body": "Due to the drone hitting the house, an 84-year-old woman received a blast injury, a leg injury and a concussion. The victim was prescribed outpatient…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72585",
    "title": "До лікарні звернулася жителька Нововоронцовки, яка вдень 26 листопада постраждала внаслідок атаки…",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Almost 13 thousand people received assistance at the Zaporizhzhia Transit Centre over the year of its operation.",
     "body": "Among them are over 1800 children and 3200 people with limited mobility. I understand how hard it is to leave your home and start life from scratch. That is why it was important for us to organize the work of the center so that people could receive all the necessary assistance in one place: from…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72556",
-   "title": "До лікарні звернулася медсестра, яка 29 листопада близько 21:00 постраждала внаслідок російських авіаударів…",
-   "body": "Попередньо, 36-річна жінка дістала вибухову травму. Наразі лікарі проводять обстеження та надають їй необхідну допомогу. Таким чином, відомо вже про п’ятьох поранених унаслідок російських ударів керованими авіабомбами по Дніпровському та Центральному районах…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72556",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T12:49:58Z",
-   "expires_at": "2026-12-02T00:49:58Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital turned a nurse who on 29 November around 21:00 was injured as a result of Russian air strikes…",
-    "body": "Previously, a 36-year-old woman received a blast injury. Currently, doctors are conducting an examination and providing her with the necessary assistance. Thus, it is already known about five wounded as a result of Russian strikes with guided aerial bombs on Dniprovske and Central districts…",
     "by": "m2m100"
    }
   },
