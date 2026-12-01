@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T02:30:52Z",
- "checked_at": "2026-12-01T02:30:52Z",
+ "updated": "2026-12-01T02:33:59Z",
+ "checked_at": "2026-12-01T02:33:59Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -18,7 +18,7 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1001 вант. · 4 д 1 год"
+   "note": "Порубне → RO: 999 вант. · 4 д 1 год"
   },
   "odesa": {
    "status": "ok",
@@ -112,14 +112,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 97,
-   "trucks": 1001
+   "trucks": 999
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.2,
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -189,7 +189,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
@@ -197,6 +197,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 72.8,
+   "trucks": 174
   }
  ]
 }
