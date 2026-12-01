@@ -1,0 +1,30 @@
+name: ua-shadow
+# Manual only. Runs the alert-end collector against the official API for ~10 minutes in a scratch directory.
+# Nothing is committed or published. Prints health, counts and candidate/event/rejection summaries only (never the key).
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: shadow loop
+        env:
+          UKRAINEALARM_KEY: ${{ secrets.UKRAINEALARM_KEY }}
+        run: |
+          mkdir -p /tmp/shadow
+          for i in $(seq 1 10); do
+            python3 scripts/fetch_alert_ends.py --enabled --out /tmp/shadow/o.json --state /tmp/shadow/s.json --regions /tmp/shadow/r.json || echo "collector exit $?"
+            python3 - <<'PY'
+          import json, time
+          def load(p):
+              try: return json.load(open(p))
+              except Exception: return {}
+          o = load('/tmp/shadow/o.json'); s = load('/tmp/shadow/s.json')
+          print(time.strftime('%H:%M:%S'), 'health', o.get('health'), 'active', len(o.get('active', [])), 'pending', [p.get('region_id') for p in s.get('pending', [])], 'events', [(e.get('region_id'), e.get('area_en')) for e in o.get('events', [])], 'rejected', o.get('rejected'))
+          PY
+            sleep 61
+          done
