@@ -1,28 +1,32 @@
 {
- "updated": "2026-12-01T19:00:30Z",
- "checked_at": "2026-12-01T19:00:30Z",
+ "updated": "2026-12-01T19:03:58Z",
+ "checked_at": "2026-12-01T19:03:58Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 412 вант. · 3 д 16 год"
+   "note": "Угринів → PL: 411 вант. · 3 д 15 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 556 вант. · 5 д 6 год"
+   "note": "Устилуг → PL: 558 вант. · 5 д 7 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1544 вант. · 6 д 8 год"
+   "note": "Чоп (Тиса) → HU: 1542 вант. · 6 д 8 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "note": "Мамалига → MD: 36 вант. · 7 год"
   },
   "odesa": {
    "status": "limited",
    "note": "Рені → MD: 80 вант. · 18 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 6 вант. · 0 год"
   }
  },
  "queue": [
@@ -44,8 +48,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 88,
-   "trucks": 412
+   "hours": 87,
+   "trucks": 411
   },
   {
    "oblast": "volyn",
@@ -58,8 +62,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 126,
-   "trucks": 556
+   "hours": 127,
+   "trucks": 558
   },
   {
    "oblast": "zakarpattia",
@@ -104,10 +108,24 @@
    "trucks": 0
   },
   {
+   "oblast": "chernivtsi",
+   "name": "Мамалига",
+   "to": "MD",
+   "hours": 6.9,
+   "trucks": 36
+  },
+  {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 6
+  },
+  {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 17.9,
+   "hours": 17.6,
    "trucks": 80
   },
   {
@@ -140,13 +158,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 10.2,
-   "trucks": 46
-  },
-  {
-   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -171,7 +182,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 152,
-   "trucks": 1544
+   "trucks": 1542
   }
  ]
 }
