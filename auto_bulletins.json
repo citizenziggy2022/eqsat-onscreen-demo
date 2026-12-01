@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T06:29:16Z",
+ "generated_at": "2026-12-01T06:40:15Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -24,7 +24,7 @@
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "ok: kept 1 / dropped 0, showing 1"
+   "status": "ok: kept 2 / dropped 0, showing 2"
   },
   {
    "name": "Луганська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-VadymFilashkin-19727",
+   "title": "Кожен злочин має бути розслідуваний.",
+   "body": "Кожен винний — відповісти перед законом. Навіть якщо сьогодні здається, що до справедливості ще далеко. Для Донеччини ці слова мають особливе значення. Росія щодня забирає життя наших людей, руйнує міста й села, залишає тисячі родин без домівок. І кожен…",
+   "source": "Донецька ОВА",
+   "source_url": "https://t.me/VadymFilashkin/19727",
+   "region": "Донеччина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T06:39:01Z",
+   "expires_at": "2026-12-01T18:39:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Every crime must be investigated.",
+    "body": "Everyone guilty will answer before the law. Even if today it seems that justice is still far away. For Donetchina these words have a special meaning. Russia every day takes the lives of our people, destroys cities and villages, leaves thousands of families without homes. And each…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82089",
    "title": "внаслідок масованої атаки рф на Ізюм постраждали щонайменше 15 людей, серед них — дитина",
