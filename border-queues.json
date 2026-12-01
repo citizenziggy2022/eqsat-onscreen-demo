@@ -1,16 +1,12 @@
 {
- "updated": "2026-12-01T22:58:36Z",
- "checked_at": "2026-12-01T22:58:36Z",
+ "updated": "2026-12-01T23:02:44Z",
+ "checked_at": "2026-12-01T23:02:44Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 602 вант. · 6 д 16 год"
-  },
-  "volyn": {
-   "status": "outage",
-   "note": "Устилуг → PL: 566 вант. · 5 д 9 год"
+   "note": "Шегині → PL: 601 вант. · 6 д 15 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,7 +14,7 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Мамалига → MD: 14 вант. · 1 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "ok",
@@ -26,7 +22,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 4 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
   }
  },
  "queue": [
@@ -34,8 +30,8 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 92,
-   "trucks": 813
+   "hours": 91,
+   "trucks": 804
   },
   {
    "oblast": "lviv",
@@ -43,6 +39,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 8,
+   "trucks": 35
   },
   {
    "oblast": "lviv",
@@ -59,25 +62,18 @@
    "trucks": 411
   },
   {
-   "oblast": "volyn",
-   "name": "Устилуг",
+   "oblast": "lviv",
+   "name": "Шегині",
    "to": "PL",
-   "hours": 129,
-   "trucks": 566
+   "hours": 159,
+   "trucks": 601
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 160,
-   "trucks": 602
-  },
-  {
-   "oblast": "lviv",
-   "name": "Шегині",
-   "to": "PL",
-   "hours": 157,
-   "trucks": 675
+   "hours": 156,
+   "trucks": 673
   },
   {
    "oblast": "zakarpattia",
@@ -115,18 +111,11 @@
    "trucks": 0
   },
   {
-   "oblast": "chernivtsi",
-   "name": "Мамалига",
-   "to": "MD",
-   "hours": 0.5,
-   "trucks": 14
-  },
-  {
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -140,7 +129,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -176,13 +165,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 15.2,
-   "trucks": 43
   }
  ]
 }
