@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T11:41:25Z",
+ "generated_at": "2026-12-01T11:56:15Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 2 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,24 +41,6 @@
  ],
  "bulletins": [
   {
-   "id": "auto-dsns_telegram-82142",
-   "title": "Якщо під час знеструмлення зникне мобільний зв’язок, дитині важливо знати, де чекати дорослих і хто її забере",
-   "body": "Гортайте карусель із інструкціями, як діяти, коли немає зв’язку, а ви не поруч з дитиною. Зберігайте допис, щоб заздалегідь скласти власні сімейні плани на випадок надзвичайних ситуацій. Більше порад, як діяти, дивіться у 8-й серії освітнього серіалу «Як…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82142",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T09:58:22Z",
-   "expires_at": "2026-12-01T21:58:22Z",
-   "auto": true,
-   "en_mt": {
-    "title": "If during a power outage the mobile connection disappears, it is important for the child to know where to wait for adults and who will pick them up",
-    "body": "Scroll through the carousel with instructions on what to do when there is no connection and you are not near the child. Save the post to draw up your own family plans in advance for emergency situations. More tips on what to do can be found in the 8th episode of the educational series How to…",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-dsns_telegram-82138",
    "title": "сьогодні вночі росіяни завдали авіаудару по житловій забудові Слов’янська.",
    "body": "Поранений чоловік, пошкоджені 10 багатоквартирних будинків. Виникла пожежа у квартирі на першому поверсі житлової п’ятиповерхівки. Надзвичайники ліквідували займання. Крім того, рятувальники відчинили троє пошкоджених вхідних дверей до квартир, у яких…",
@@ -91,6 +73,24 @@
    "en_mt": {
     "title": "Kherson children received assistance from volunteers from the USA",
     "body": "With the support of Colonel Monte, it was possible to transfer warm things to small patients of the Kherson Regional Children's Clinical Hospital. We thank American volunteers for their concern, care and constant support of Ukrainian children!",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-82120",
+   "title": "Вранці, 1 грудня, росіяни нанесли авіаудари по Запоріжжю: загинула людина, ще п'ятеро поранені!",
+   "body": "Рятувальники деблокували з-під завалів жінку та передали її медикам для подальшої госпіталізації у лікарню. Усім постраждалим надається необхідна медична допомога. Кількість травмованих уточнюється. Внаслідок удару частково зруйнована секція триповерхового…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82120",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T08:30:51Z",
+   "expires_at": "2026-12-01T20:30:51Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In the morning, 1 December, Russians launched air strikes on Zaporizhzhia: one person was killed, five more were injured!",
+    "body": "Rescuers freed a woman from under the rubble and handed her over to medics for further hospitalization in the hospital. All victims are provided with necessary medical assistance. The number of injured is being clarified. As a result of the strike, a section of a three-story building was partially destroyed.",
     "by": "m2m100"
    }
   },
