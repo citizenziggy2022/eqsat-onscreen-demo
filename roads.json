@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T04:24:30Z",
- "checked_at": "2026-12-01T04:24:30Z",
+ "updated": "2026-12-01T04:27:45Z",
+ "checked_at": "2026-12-01T04:27:45Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -11,6 +11,10 @@
   "volyn": {
    "status": "outage",
    "note": "Устилуг → PL: 455 вант. · 4 д 7 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Дякове → RO: 458 вант. · 5 д 1 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -23,10 +27,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -56,7 +56,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 36,
-   "trucks": 130
+   "trucks": 131
   },
   {
    "oblast": "volyn",
@@ -71,6 +71,13 @@
    "to": "PL",
    "hours": 79,
    "trucks": 826
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 120.5,
+   "trucks": 458
   },
   {
    "oblast": "chernivtsi",
