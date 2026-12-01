@@ -7,14 +7,14 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - name: probe
         env:
           UKRAINEALARM_KEY: ${{ secrets.UKRAINEALARM_KEY }}
         run: |
           python3 - <<'PY'
-          import os, json, urllib.request, urllib.error
+          import os, json, time, urllib.request, urllib.error
           key = os.environ.get("UKRAINEALARM_KEY", "")
           print("key present:", bool(key), "length:", len(key))
           base = "https://api.ukrainealarm.com/api/v3/"
@@ -33,8 +33,10 @@ jobs:
               if isinstance(j, list):
                   return "list len %d; first keys %s" % (len(j), sorted(j[0].keys()) if j and isinstance(j[0], dict) else None)
               return "object keys %s" % sorted(j.keys())
-          for p in ["regions", "alerts", "alerts/31", "alerts/regionHistory?regionId=31"]:
+          time.sleep(65)
+          for p in ["alerts", "alerts", "alerts/31", "alerts/regionHistory?regionId=31", "alerts/regionHistory?regionId=31"]:
               s, b, h = get(p)
               rl = {k: v for k, v in h.items() if k.lower().startswith(("x-rate", "retry-after", "ratelimit"))}
-              print(p, "->", s, shape(b), "rate headers:", rl)
+              print(time.strftime("%H:%M:%S"), p, "->", s, shape(b), "rate headers:", rl)
+              time.sleep(12)
           PY
