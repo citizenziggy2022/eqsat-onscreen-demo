@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T03:32:31Z",
+ "generated_at": "2026-12-01T03:43:24Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 6, showing 1"
+   "status": "ok: kept 2 / dropped 6, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69472",
+   "title": "У Запоріжжі внаслідок ворожого удару загинув чоловік, є поранені",
+   "body": "Близько п’ятої ранку росіяни вдарили по триповерховому житловому будинку у Вознесенівському районі. Зруйновано частину будівлі, обвалилися конструктивні елементи та міжповерхові перекриття. За попередньою інформацією, загинув чоловік, ще дві жінки дістали…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69472",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T03:42:11Z",
+   "expires_at": "2026-12-01T15:42:11Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Zaporizhzhia, as a result of the enemy strike, a man died, there are wounded",
+    "body": "Around five in the morning, the Russians struck a three-story residential building in the Voyezdovsk district. Part of the building was destroyed, structural elements and interfloor ceilings collapsed. According to preliminary information, a man died, two more women were injured…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69464",
    "title": "Попри щоденні ворожі атаки й усі труднощі війни, Запорізька область тримається. За цим - величезна робота тисяч людей",
