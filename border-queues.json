@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T22:51:16Z",
- "checked_at": "2026-12-01T22:51:16Z",
+ "updated": "2026-12-01T22:54:44Z",
+ "checked_at": "2026-12-01T22:54:44Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 565 вант. · 5 д 9 год"
+   "note": "Устилуг → PL: 566 вант. · 5 д 9 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Мамалига → MD: 16 вант. · 1 год"
+   "note": "Мамалига → MD: 14 вант. · 1 год"
   },
   "odesa": {
-   "status": "outage",
-   "note": "Орлівка → RO: 791 вант. · 7 д 1 год"
+   "status": "ok",
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 92,
+   "trucks": 815
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -63,7 +70,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 129,
-   "trucks": 565
+   "trucks": 566
   },
   {
    "oblast": "lviv",
@@ -94,13 +101,6 @@
    "trucks": 0
   },
   {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 169,
-   "trucks": 791
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
@@ -125,8 +125,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 1.3,
-   "trucks": 16
+   "hours": 0.5,
+   "trucks": 14
   },
   {
    "oblast": "vinnytsia",
