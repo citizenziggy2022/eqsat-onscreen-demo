@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T15:14:31Z",
+ "generated_at": "2026-12-01T15:17:51Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 2, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82209",
+   "title": "31 пожежна автоцистерна від Данії посилить підрозділи ДСНС України у 14 областях та м. Києві",
+   "body": "Техніку отримано в межах гуманітарної допомоги від Данського агентства з надзвичайних ситуацій (DEMA - Danish Emergency Management Agency). Нові автоцистерни допоможуть рятувальникам оперативніше реагувати на пожежі, ефективніше виконувати завдання та…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82209",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T15:16:53Z",
+   "expires_at": "2026-12-02T03:16:53Z",
+   "auto": true,
+   "en_mt": {
+    "title": "31 fire trucks from Denmark will strengthen the units of the SES of Ukraine in 14 regions and Kyiv",
+    "body": "The equipment was received within the framework of humanitarian aid from the Danish Emergency Management Agency (DEMA). The new fire trucks will help rescuers respond to fires more quickly, perform tasks more efficiently and…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69495",
    "title": "Троє чоловіків постраждали внаслідок російської атаки на Хортицький район Запоріжжя",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Almost 13 thousand people received assistance at the Zaporizhzhia Transit Centre over the year of its operation.",
     "body": "Among them are over 1800 children and 3200 people with limited mobility. I understand how hard it is to leave your home and start life from scratch. That is why it was important for us to organize the work of the center so that people could receive all the necessary assistance in one place: from…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82179",
-   "title": "‼ 5 осіб загинули та 36 людей постраждали внаслідок ранкового російського обстрілу ▪У Соломʼянському районі…",
-   "body": "Також вибуховою хвилею пошкоджений…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82179",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T13:03:31Z",
-   "expires_at": "2026-12-02T01:03:31Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼ 5 people died and 36 people were injured as a result of the morning Russian shelling ▪In the Solomyanskyi district…",
-    "body": "Also damaged by the shock wave…",
     "by": "m2m100"
    }
   },
