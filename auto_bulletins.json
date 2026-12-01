@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T06:45:07Z",
+ "generated_at": "2026-12-01T06:59:53Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -24,7 +24,7 @@
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Луганська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-VadymFilashkin-19728",
+   "title": "31-річний лейтенант поліції Артем Галькевич загинув 12 березня 2022 року в Маріуполі під час російського…",
+   "body": "Артем служив у Збройних Силах України стрільцем і снайпером, а у 2014 році закінчив Луганський державний університет внутрішніх справ. Із 2016 року працював у патрульній поліції Донеччини, згодом став викладачем спеціальних дисциплін Маріупольського центру…",
+   "source": "Донецька ОВА",
+   "source_url": "https://t.me/VadymFilashkin/19728",
+   "region": "Донеччина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T06:59:01Z",
+   "expires_at": "2026-12-01T18:59:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "31-year-old police lieutenant Artem Galkin died on March 12, 2022, in Mariupol during the Russian…",
+    "body": "Artem served in the Armed Forces of Ukraine as a shooter and sniper, and in 2014 he graduated from the Luhansk State University of Internal Affairs. From 2016 he worked in the patrol police of Donetsk region, later he became a teacher of special disciplines at the Mariupol Center…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-VadymFilashkin-19727",
    "title": "Кожен злочин має бути розслідуваний.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "In Pryluky, 2 men were injured as a result of a Russian attack",
     "body": "As a result of the strike a fire broke out in the warehouse premises. Rescuers quickly extinguished the flames. At the scene 53 rescuers and 16 units of special equipment worked. Injured are men aged 19 and 24 years.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-VadymFilashkin-19726",
-   "title": "Росія вбиває цивільних!",
-   "body": "За 30 листопада росіяни вбили 3 жителів Донеччини: у Красноторці. Ще 1 людина в області за добу отримала поранення. Загальна кількість жертв росіян на Донеччині подана без урахування Маріуполя та Волновахи. __ Russia kills civilians! On 30 November, the…",
-   "source": "Донецька ОВА",
-   "source_url": "https://t.me/VadymFilashkin/19726",
-   "region": "Донеччина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T05:43:17Z",
-   "expires_at": "2026-12-01T17:43:17Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russia is killing civilians!",
-    "body": "On 30 November, Russians killed 3 residents of Donetsk region: in Krasnotorka. Another 1 person in the region received injuries per day. The total number of Russian victims in Donetsk region is given without taking into account Mariupol and Volnovakha.",
     "by": "m2m100"
    }
   },
