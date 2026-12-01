@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-01T17:01:37Z",
+ "generated_at": "2026-12-01T17:07:49Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82226",
+   "title": "‼ росіяни атакували ринок, двоє людей зазнали гострої реакції на стрес",
+   "body": "Сьогодні вдень російські війська атакували реактивним безпілотником ринок у Київському районі Харкова. Виникла пожежа: горіли три торгівельні павільйони на площі 50 кв. м. Ще понад 30 павільйонів пошкоджено. Двоє людей зазнали гострої реакції на стрес. Їм…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82226",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-01T17:07:28Z",
+   "expires_at": "2026-12-02T05:07:28Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼ Russians attacked the market, two people suffered a severe stress reaction",
+    "body": "Today during the day Russian troops attacked a market in the Kyiv district of Kharkiv with a reactive drone. A fire broke out: three trading pavilions with an area of 50 sq. m were burning. More than 30 pavilions were damaged. Two people suffered from acute stress reaction. They…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82210",
    "title": "рятувальники сьогодні ввечері ліквідували всі осередки горіння у складських будівлях, що виникли через удари…",
    "body": "На щастя, обійшлося без постраждалих. На місці події під загрозою повторних обстрілів працювали пожежно-рятувальні підрозділи ДСНС та місцевої пожежної охорони. Сайт • Fb • X • IG • YT • TT",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "rescuers tonight have eliminated all foci of combustion in the warehouse buildings that arose due to the strikes…",
     "body": "Fortunately, there were no casualties. At the scene of the incident, under the threat of repeated shelling, firefighting and rescue units of the DSNs and local fire protection worked. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82209",
-   "title": "31 пожежна автоцистерна від Данії посилить підрозділи ДСНС України у 14 областях та м. Києві",
-   "body": "Техніку отримано в межах гуманітарної допомоги від Данського агентства з надзвичайних ситуацій (DEMA - Danish Emergency Management Agency). Нові автоцистерни допоможуть рятувальникам оперативніше реагувати на пожежі, ефективніше виконувати завдання та…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82209",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T15:16:53Z",
-   "expires_at": "2026-12-02T03:16:53Z",
-   "auto": true,
-   "en_mt": {
-    "title": "31 fire trucks from Denmark will strengthen the units of the SES of Ukraine in 14 regions and Kyiv",
-    "body": "The equipment was received within the framework of humanitarian aid from the Danish Emergency Management Agency (DEMA). The new fire trucks will help rescuers respond to fires more quickly, perform tasks more efficiently and…",
     "by": "m2m100"
    }
   },
