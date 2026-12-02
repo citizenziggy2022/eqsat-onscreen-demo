@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T06:25:21Z",
+ "generated_at": "2026-12-02T06:36:50Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 0, showing 2"
+   "status": "ok: kept 4 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82269",
+   "title": "‼ внаслідок російської атаки виникла масштабна пожежа на складі",
+   "body": "Внаслідок влучання загорілася складська будівля, де зберігалися харчові продукти та побутова хімія. Через сильний вітер і високу горючість матеріалів вогонь швидко охопив усю площу складу. Гасіння ускладнювали значне пожежне навантаження та висока…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82269",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T06:35:11Z",
+   "expires_at": "2026-12-02T18:35:11Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼ as a result of the Russian attack a large-scale fire broke out at the warehouse",
+    "body": "As a result of the hit, a warehouse building caught fire, where food products and household chemicals were stored. Due to strong winds and high flammability of materials, the fire quickly spread to the entire warehouse area. Extinguishing was complicated by significant fire load and high…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82261",
    "title": "‼ внаслідок ворожої атаки виникла пожежа на підприємстві",
    "body": "Російські війська завдали удару по Прилуччині. На території одного з підприємств виникла пожежа. Рятувальники оперативно ліквідували загоряння. За попередньою інформацією, постраждалих немає.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russia is killing civilians!",
     "body": "On 1 December, Russians killed 1 resident of Donetsk region: in Slovyansk. Another 1 person in the region received injuries over the day. The total number of Russian victims in Donetsk region is given without taking into account Mariupol and Volnovakha.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82251",
-   "title": "‼ внаслідок російської атаки загинули 5 людей, ще 63 постраждали, серед них — троє дітей",
-   "body": "Російські війська знову атакували житлові будинки столиці. На місцях ударів в Оболонському районі рятувальники ДСНС розгорнули пункти надання допомоги. Тут люди можуть зігрітися, зарядити гаджети, отримати необхідну допомогу та підтримку. ДСНС спільно з…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82251",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-01T19:21:28Z",
-   "expires_at": "2026-12-02T07:21:28Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack 5 people were killed, another 63 were injured, among them — three children",
-    "body": "Russian troops again attacked residential buildings in the capital. At the sites of the strikes in the Obolonskyi district, rescuers from the State Emergency Service of Ukraine deployed assistance points. Here, people can warm up, charge gadgets, receive necessary assistance and support. The State Emergency Service of Ukraine together with…",
     "by": "m2m100"
    }
   }
