@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:46:21+00:00",
+ "generated": "2026-12-02T05:48:01+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -21,12 +21,12 @@
     "RU": {
      "confirmed": 0,
      "likely": 78,
-     "measured": 828
+     "measured": 818
     },
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 830
+     "measured": 838
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 20.5
+   "seconds": 19.9
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -1200,18 +1200,6 @@
    "well_known": false
   },
   {
-   "domain": "messenger.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-11-29",
-   "rate": 0.74,
-   "measurements": 693,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "pbs.twimg.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1244,6 +1232,18 @@
    "rate": 0.74,
    "measurements": 349,
    "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "sibreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-11-29",
+   "rate": 0.74,
+   "measurements": 332,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1572,6 +1572,18 @@
    "well_known": false
   },
   {
+   "domain": "messenger.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-11-29",
+   "rate": 0.74,
+   "measurements": 693,
+   "category": "comt",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
    "domain": "scontent.cdninstagram.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1580,18 +1592,6 @@
    "rate": 0.74,
    "measurements": 345,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "sibreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-11-29",
-   "rate": 0.74,
-   "measurements": 332,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
