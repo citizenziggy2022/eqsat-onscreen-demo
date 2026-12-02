@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T16:05:02Z",
+ "generated_at": "2026-12-02T16:07:04Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 14, showing 2"
+   "status": "ok: kept 3 / dropped 12, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69546",
+   "title": "На жаль, двоє людей загинуло.",
+   "body": "Щирі співчуття рідним та близьким. Пошуково-рятувальні роботи тривають.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69546",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T16:06:39Z",
+   "expires_at": "2026-12-03T04:06:39Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Unfortunately, two people died.",
+    "body": "Sincere condolences to the relatives and loved ones. Search and rescue operations are ongoing.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82354",
    "title": "Троє чоловіків постраждали внаслідок російської атаки у Чернігові!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Five people were injured as a result of the Russian attack on Zaporizhzhia.",
     "body": "In addition to a 15-year-old boy, a 41-year-old man and three women aged 41, 42 and 48 years were also injured. All received minor injuries. Two of the injured were taken to hospitals, while the other three refused…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69538",
-   "title": "П’ятеро людей поранено внаслідок російської атаки на Запоріжжя",
-   "body": "Окрім 15-річного хлопчика, також постраждали 41-річний чоловік та три жінки віком 41, 42 та 48 років. Всі отримали легкі травми. Двох постраждалих направлено до лікарень, ще троє відмовилися від госпіталізації.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69538",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T15:05:39Z",
-   "expires_at": "2026-12-03T03:05:39Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Five people were injured as a result of the Russian attack on Zaporizhzhia",
-    "body": "In addition to a 15-year-old boy, a 41-year-old man and three women aged 41, 42 and 48 years were also injured. All of them received minor injuries. Two of the injured were taken to hospitals, while the other three refused hospitalization.",
     "by": "m2m100"
    }
   },
