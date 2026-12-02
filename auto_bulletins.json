@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T23:48:29Z",
+ "generated_at": "2026-12-02T23:53:20Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 0 / dropped 16, showing 0"
+   "status": "ok: kept 2 / dropped 18, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -109,6 +109,42 @@
    "en_mt": {
     "title": "3 people were killed and 11 injured, including 2 children, as a result of the daytime air strike by the Russian Federation on the city",
     "body": "A part of a four-story residential building was destroyed, neighboring houses, a medical facility and about 20 cars were damaged. Before the arrival of rescuers, police officers rescued two people, all victims are being provided with medical assistance. To search for people under the rubble, they involved…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-72633",
+   "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у селі Петропавлівка Новоолександрівської громади",
+   "body": "Через ворожий удар постраждала 55-річна жінка. Вона дістала вибухову травму, поранення обличчя та забої руки й ноги. Потерпілій надали меддопомогу на місці. Від госпіталізації вона відмовилась.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72633",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T15:02:23Z",
+   "expires_at": "2026-12-03T03:02:23Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 11:00 Russian occupiers attacked a car with a drone in the village of Petropavlivka of the Novooleksandrivka community",
+    "body": "A 55-year-old woman was injured in the enemy strike. She received a blast injury, facial wounds and bruises to her hand and leg. The victim was provided with medical assistance on the spot. She refused hospitalization.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-72626",
+   "title": "Координаційний центр «Вільні разом» у Кривому Розі продовжує допомагати переселенцям з Херсонщини",
+   "body": "Минулого тижня фахівці працювали за наступними напрямами: ▪Юридична та психологічна допомога. Представники БФ «Право на захист», ГО «Десяте квітня», БО «Схід SOS», ГО «ЦСП «Перспектива» та ГМ «Проліска» проконсультували 30 відвідувачів. ▪Реалізація проєкту…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72626",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T13:07:01Z",
+   "expires_at": "2026-12-03T01:07:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The Coordination Center \"Vilni Razom\" in Kryvyi Rih continues to help displaced persons from Kherson region",
+    "body": "Last week, specialists worked in the following areas: ▪Legal and psychological assistance. Representatives of the CF \"Right to Protection\", NGO \"Tenth of April\", VO \"SOS East\", NGO \"CSP \"Perspective\"\" and GM \"Proleska\" consulted 30 visitors. ▪Implementation of the project…",
     "by": "m2m100"
    }
   }
