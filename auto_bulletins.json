@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T14:50:07Z",
+ "generated_at": "2026-12-02T15:03:28Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-72633",
+   "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у селі Петропавлівка Новоолександрівської громади",
+   "body": "Через ворожий удар постраждала 55-річна жінка. Вона дістала вибухову травму, поранення обличчя та забої руки й ноги. Потерпілій надали меддопомогу на місці. Від госпіталізації вона відмовилась.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72633",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T15:02:23Z",
+   "expires_at": "2026-12-03T03:02:23Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 11:00 Russian occupiers attacked a car with a drone in the village of Petropavlivka of the Novooleksandrivka community",
+    "body": "A 55-year-old woman was injured in the enemy strike. She received a blast injury, facial wounds and bruises to her hand and leg. The victim was provided with medical assistance on the spot. She refused hospitalization.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82329",
    "title": "Із вогню – в колодязь: одеські рятувальники дістали кота з 15-метрової глибини",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "STATE OF THE ENERGY SYSTEM",
     "body": "Throughout the past day, the enemy repeatedly attacked objects of the energy infrastructure. As a result of the shelling, as of the morning, a part of consumers in Dnipropetrovsk, Zaporizhzhia, Kirovohrad, Odesa, Sumy, Kharkiv, Cherkasy and…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72611",
-   "title": "Ще одного жителя Бериславської громади вдалось евакуювати",
-   "body": "Жителя Шляхового, який тимчасово проживав в Урожайному, вивіз співробітник КП «Злагода» Андрій Романів. Евакуйованого доставили до Аджамської громади, яка є партнеркою Бериславської у межах національного проєкту «Пліч-о-пліч: Згуртовані громади». На…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72611",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T09:35:18Z",
-   "expires_at": "2026-12-02T21:35:18Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Another resident of the Beryslav community was evacuated",
-    "body": "The resident of Shliakhove, who temporarily lived in Urozhainy, was taken out by the employee of the KP Zlagoda Andriy Romaniv. The evacuee was delivered to the Adzhamska community, which is a partner of the Berislav community within the national project Plich-o-plich: Zghurtovani hromady…",
     "by": "m2m100"
    }
   },
