@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-02T09:50:58Z",
- "checked_at": "2026-12-02T09:50:58Z",
+ "updated": "2026-12-02T09:55:08Z",
+ "checked_at": "2026-12-02T09:55:08Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 544 вант. · 8 д 4 год"
+   "note": "Рава-Руська → PL: 545 вант. · 8 д 4 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 860 вант. · 10 д 15 год"
+   "note": "Ягодин → PL: 861 вант. · 10 д 15 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -26,7 +26,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -35,21 +35,28 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 88,
-   "trucks": 682
+   "trucks": 681
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 196,
-   "trucks": 544
+   "trucks": 545
+  },
+  {
+   "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 6.1,
+   "trucks": 27
   },
   {
    "oblast": "lviv",
@@ -63,21 +70,21 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 131,
-   "trucks": 609
+   "trucks": 610
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 153,
-   "trucks": 580
+   "trucks": 578
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 158,
-   "trucks": 684
+   "trucks": 683
   },
   {
    "oblast": "volyn",
@@ -98,7 +105,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 255,
-   "trucks": 860
+   "trucks": 861
   },
   {
    "oblast": "zakarpattia",
@@ -147,7 +154,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -176,13 +183,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 6.8,
-   "trucks": 34
   },
   {
    "oblast": "odesa",
@@ -217,7 +217,7 @@
    "name": "Лужанка",
    "to": "HU",
    "hours": 43,
-   "trucks": 111
+   "trucks": 110
   }
  ]
 }
