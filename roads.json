@@ -1,16 +1,20 @@
 {
- "updated": "2026-12-02T07:15:00Z",
- "checked_at": "2026-12-02T07:15:00Z",
+ "updated": "2026-12-02T07:18:22Z",
+ "checked_at": "2026-12-02T07:18:22Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 552 вант. · 8 д 7 год"
+   "note": "Рава-Руська → PL: 551 вант. · 8 д 7 год"
   },
   "volyn": {
    "status": "limited",
    "note": "Устилуг → PL: 78 вант. · 20 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1443 вант. · 5 д 22 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -18,11 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 768 вант. · 6 д 18 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1444 вант. · 5 д 22 год"
+   "note": "Орлівка → RO: 767 вант. · 6 д 18 год"
   }
  },
  "queue": [
@@ -45,7 +45,7 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 199,
-   "trucks": 552
+   "trucks": 551
   },
   {
    "oblast": "lviv",
@@ -59,14 +59,14 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 27,
-   "trucks": 134
+   "trucks": 133
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 113,
-   "trucks": 526
+   "trucks": 530
   },
   {
    "oblast": "volyn",
@@ -74,6 +74,13 @@
    "to": "PL",
    "hours": 20.4,
    "trucks": 78
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 112,
+   "trucks": 458
   },
   {
    "oblast": "chernivtsi",
@@ -87,7 +94,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 162,
-   "trucks": 768
+   "trucks": 767
   },
   {
    "oblast": "chernivtsi",
@@ -95,6 +102,13 @@
    "to": "RO",
    "hours": 106,
    "trucks": 1091
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 2.2,
+   "trucks": 18
   },
   {
    "oblast": "chernivtsi",
@@ -129,7 +143,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -185,7 +199,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 142,
-   "trucks": 1444
+   "trucks": 1443
   }
  ]
 }
