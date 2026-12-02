@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T06:23:28Z",
- "checked_at": "2026-12-02T06:23:28Z",
+ "updated": "2026-12-02T06:26:45Z",
+ "checked_at": "2026-12-02T06:26:45Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -18,15 +18,15 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Виноградівка → MD: 1 вант. · 0 год"
+   "note": "Старокозаче → MD: 28 вант. · 5 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1466 вант. · 6 д 1 год"
   }
  },
  "queue": [
@@ -42,7 +42,7 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 88,
-   "trucks": 684
+   "trucks": 682
   },
   {
    "oblast": "lviv",
@@ -144,6 +144,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 4.8,
+   "trucks": 28
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -162,6 +169,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 144.9,
+   "trucks": 1466
   }
  ]
 }
