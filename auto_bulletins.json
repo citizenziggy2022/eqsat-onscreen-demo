@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T15:40:54Z",
+ "generated_at": "2026-12-02T15:44:13Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -113,6 +113,24 @@
    }
   },
   {
+   "id": "auto-dsns_telegram-82329",
+   "title": "Із вогню – в колодязь: одеські рятувальники дістали кота з 15-метрової глибини",
+   "body": "Повертаючись із пожежі, бійці ДСНС отримали несподіваний виклик – у 15-метровий колодязь впав домашній улюбленець. За допомогою верхолазного спорядження та мотузки надзвичайники спустилися на глибину й за кілька хвилин підняли наляканого, але живого…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82329",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T14:31:05Z",
+   "expires_at": "2026-12-03T02:31:05Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Out of the fire – into the well: Odessa rescuers pulled a cat out of a 15-meter depth",
+    "body": "Returning from a fire, DSNs fighters received an unexpected call – a domestic pet fell into a 15-meter well. With the help of mountaineering equipment and a rope, the rescuers descended to a depth and in a few minutes lifted the frightened but alive…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-khersonskaODA-72626",
    "title": "Координаційний центр «Вільні разом» у Кривому Розі продовжує допомагати переселенцям з Херсонщини",
    "body": "Минулого тижня фахівці працювали за наступними напрямами: ▪Юридична та психологічна допомога. Представники БФ «Право на захист», ГО «Десяте квітня», БО «Схід SOS», ГО «ЦСП «Перспектива» та ГМ «Проліска» проконсультували 30 відвідувачів. ▪Реалізація проєкту…",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "The Coordination Center \"Vilni Razom\" in Kryvyi Rih continues to help displaced persons from Kherson region",
     "body": "Last week, specialists worked in the following areas: ▪Legal and psychological assistance. Representatives of the CF \"Right to Protection\", NGO \"Tenth of April\", VO \"SOS East\", NGO \"CSP \"Perspective\"\" and GM \"Proleska\" consulted 30 visitors. ▪Implementation of the project…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82318",
-   "title": "«Ти будеш жити!",
-   "body": "Ми поруч!», – саме ці слова підтримки почув 49-річний рибалка, коли надзвичайники поспішали йому на допомогу серед крижаної води. У ставку поблизу села Розсоша на Хмельниччині чоловік провалився під тонку кригу. Коли рятувальники прибули на місце, він уже…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82318",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T13:01:38Z",
-   "expires_at": "2026-12-03T01:01:38Z",
-   "auto": true,
-   "en_mt": {
-    "title": "You will live!",
-    "body": "We're here, – these were the words of support the 49-year-old fisherman heard when rescuers rushed to his aid in the icy water. In a pond near the village of Rozsosha in Khmelnytskyi region, the man fell through the thin ice. When the rescuers arrived at the scene, he was already…",
     "by": "m2m100"
    }
   },
