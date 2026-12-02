@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T09:36:33Z",
+ "generated_at": "2026-12-02T09:50:24Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 0, showing 2"
+   "status": "ok: kept 5 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 0 / dropped 5, showing 0"
+   "status": "ok: kept 0 / dropped 6, showing 0"
   },
   {
    "name": "Харківська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82289",
+   "title": "‼ внаслідок ракетного удару рф по автовокзалу в Основ’янському районі 6 людей загинули, ще 12 — поранені",
+   "body": "Виникла пожежа в будівлі вокзалу. Пошкоджені автобуси, автомобілі та інші забудови. Рятувальники оперативно ліквідували пожежу. Інформація щодо кількості загиблих та постраждалих уточнюється. До ліквідації наслідків обстрілу залучені рятувальники…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82289",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T09:49:35Z",
+   "expires_at": "2026-12-02T21:49:35Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the rf missile strike on the bus station in the Osnovyansky district, 6 people were killed, another 12 were injured",
+    "body": "A fire broke out in the railway station building. Buses, cars and other buildings were damaged. Rescuers quickly extinguished the fire. Information about the number of dead and injured is being clarified. Rescuers are involved in eliminating the consequences of the shelling…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72611",
    "title": "Ще одного жителя Бериславської громади вдалось евакуювати",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "as a result of Russian shelling, an 85-year-old man was injured",
     "body": "Yesterday evening, a russian federation drone attacked a private sector in one of the city's districts. A private residential house was destroyed, another one was damaged. Rescuers extinguished the fire. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82279",
-   "title": "‼На Волині 15-річний підліток виніс із палаючого будинку 72-річну сусідку",
-   "body": "Артем Пащук, учень Луцького ліцею № 28, приїхав на вихідні додому в село Ситниця Луцького району. Почувши крики сестри й побачивши дим у сусідньому дворі, хлопець не розгубився: поки сестра викликала рятувальників, він кинувся на допомогу. У будинку вже…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82279",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T07:47:22Z",
-   "expires_at": "2026-12-02T19:47:22Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼In Volyn a 15-year-old teenager carried a 72-year-old neighbour out of a burning house",
-    "body": "Artem Pashchuk, a student of Lutsk Lyceum No. 28, came home to the village of Sytnytsia in Lutsk district for the weekend. Having heard his sister's cries and seeing smoke in the neighboring yard, the boy did not get confused: while his sister called the rescuers, he rushed to help. In the house it was already…",
     "by": "m2m100"
    }
   },
