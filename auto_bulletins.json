@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T07:43:35Z",
+ "generated_at": "2026-12-02T07:48:28Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82279",
+   "title": "‼На Волині 15-річний підліток виніс із палаючого будинку 72-річну сусідку",
+   "body": "Артем Пащук, учень Луцького ліцею № 28, приїхав на вихідні додому в село Ситниця Луцького району. Почувши крики сестри й побачивши дим у сусідньому дворі, хлопець не розгубився: поки сестра викликала рятувальників, він кинувся на допомогу. У будинку вже…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82279",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-02T07:47:22Z",
+   "expires_at": "2026-12-02T19:47:22Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼In Volyn a 15-year-old teenager carried a 72-year-old neighbour out of a burning house",
+    "body": "Artem Pashchuk, a student of Lutsk Lyceum No. 28, came home to the village of Sytnytsia in Lutsk district for the weekend. Having heard his sister's cries and seeing smoke in the neighboring yard, the boy did not get confused: while his sister called the rescuers, he rushed to help. In the house it was already…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82269",
    "title": "‼ внаслідок російської атаки виникла масштабна пожежа на складі",
    "body": "Внаслідок влучання загорілася складська будівля, де зберігалися харчові продукти та побутова хімія. Через сильний вітер і високу горючість матеріалів вогонь швидко охопив усю площу складу. Гасіння ускладнювали значне пожежне навантаження та висока…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "‼ as a result of the Russian attack a large-scale fire broke out at the warehouse",
     "body": "As a result of the hit, a warehouse building caught fire, where food products and household chemicals were stored. Due to strong winds and high flammability of materials, the fire quickly spread to the entire warehouse area. Extinguishing was complicated by significant fire load and high…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82261",
-   "title": "‼ внаслідок ворожої атаки виникла пожежа на підприємстві",
-   "body": "Російські війська завдали удару по Прилуччині. На території одного з підприємств виникла пожежа. Рятувальники оперативно ліквідували загоряння. За попередньою інформацією, постраждалих немає.",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82261",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T06:10:57Z",
-   "expires_at": "2026-12-02T18:10:57Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼ as a result of the enemy attack a fire broke out at the enterprise",
-    "body": "Russian troops struck Pryluky. A fire broke out on the territory of one of the enterprises. Rescuers quickly extinguished the fire. According to preliminary information, there are no casualties.",
     "by": "m2m100"
    }
   },
