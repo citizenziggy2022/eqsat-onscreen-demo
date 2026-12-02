@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-02T13:41:17Z",
+ "generated_at": "2026-12-02T13:46:29Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 6, showing 1"
+   "status": "ok: kept 0 / dropped 7, showing 0"
   },
   {
    "name": "Донецька ОВА",
@@ -127,24 +127,6 @@
    "en_mt": {
     "title": "Another resident of the Beryslav community was evacuated",
     "body": "The resident of Shliakhove, who temporarily lived in Urozhainy, was taken out by the employee of the KP Zlagoda Andriy Romaniv. The evacuee was delivered to the Adzhamska community, which is a partner of the Berislav community within the national project Plich-o-plich: Zghurtovani hromady…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69499",
-   "title": "Одного чоловіка поранено внаслідок російської атаки на Шевченківський район Запоріжжя.",
-   "body": "Ворог вдарив по приватному сектору. Зайнялися прибудова до житлового будинку та автомобіль. Вибуховою хвилею та уламками пошкоджено розташовані поруч будинки. UPD: ворог…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69499",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-02T08:52:05Z",
-   "expires_at": "2026-12-02T20:52:05Z",
-   "auto": true,
-   "en_mt": {
-    "title": "One man was injured as a result of a Russian attack on the Shevchenkivskyi district of Zaporizhzhia.",
-    "body": "The enemy struck the private sector. An annex to a residential building and a car were damaged. The blast wave and debris damaged the nearby houses. UPD: the enemy…",
     "by": "m2m100"
    }
   },
