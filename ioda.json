@@ -1,9 +1,11 @@
 {
- "fetched_at": "2026-12-02T13:32:05Z",
+ "fetched_at": "2026-12-02T13:38:45Z",
  "updated_at": "2026-12-02T13:20:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
- "critical": [],
+ "critical": [
+  "kyivcity"
+ ],
  "regions": {
   "crimea": {
    "score": 100,
@@ -41,7 +43,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9854,
+     "ratio": 0.984,
      "score": 100
     }
    },
@@ -111,7 +113,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9793,
+     "ratio": 0.9781,
      "score": 100
     }
    },
@@ -153,7 +155,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9979,
+     "ratio": 0.9937,
      "score": 100
     }
    },
@@ -209,7 +211,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9967,
+     "ratio": 0.9938,
      "score": 100
     }
    },
@@ -223,7 +225,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9929,
+     "ratio": 0.9918,
      "score": 100
     }
    },
@@ -293,7 +295,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9924,
+     "ratio": 0.9891,
      "score": 100
     }
    },
@@ -349,16 +351,20 @@
      "score": 97
     },
     "bgp": {
-     "ratio": 0.9925,
+     "ratio": 0.99,
      "score": 100
     }
    },
-   "level": "normal",
+   "level": "critical",
+   "since": 1796216400,
+   "critical_sources": [
+    "bgp"
+   ],
    "alerts": {
     "bgp": {
-     "level": "normal",
-     "time": 1796212800,
-     "value": 14430,
+     "level": "critical",
+     "time": 1796216400,
+     "value": 14392,
      "history": 14540
     }
    }
