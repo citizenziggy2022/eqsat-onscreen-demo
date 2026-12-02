@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T15:33:07Z",
- "checked_at": "2026-12-02T15:33:07Z",
+ "updated": "2026-12-02T15:36:35Z",
+ "checked_at": "2026-12-02T15:36:35Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 570 вант. · 8 д 11 год"
+   "note": "Рава-Руська → PL: 569 вант. · 8 д 11 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1547 вант. · 6 д 8 год"
+   "note": "Чоп (Тиса) → HU: 1548 вант. · 6 д 8 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,10 +22,17 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 786 вант. · 6 д 23 год"
+   "note": "Орлівка → RO: 785 вант. · 6 д 23 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 1.2,
+   "trucks": 9
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -38,14 +45,14 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 105,
-   "trucks": 815
+   "trucks": 816
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 203,
-   "trucks": 570
+   "trucks": 569
   },
   {
    "oblast": "lviv",
@@ -73,21 +80,21 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 175,
-   "trucks": 623
+   "trucks": 622
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 160,
-   "trucks": 694
+   "trucks": 693
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 112,
-   "trucks": 1151
+   "trucks": 1152
   },
   {
    "oblast": "volyn",
@@ -100,8 +107,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 0.0,
-   "trucks": 31
+   "hours": 0.5,
+   "trucks": 32
   },
   {
    "oblast": "volyn",
@@ -129,7 +136,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 167,
-   "trucks": 786
+   "trucks": 785
   },
   {
    "oblast": "chernivtsi",
@@ -184,8 +191,8 @@
    "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
-   "hours": 1.8,
-   "trucks": 10
+   "hours": 2,
+   "trucks": 11
   },
   {
    "oblast": "zakarpattia",
@@ -203,17 +210,10 @@
   },
   {
    "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 33,
-   "trucks": 88
-  },
-  {
-   "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 152,
-   "trucks": 1547
+   "trucks": 1548
   }
  ]
 }
