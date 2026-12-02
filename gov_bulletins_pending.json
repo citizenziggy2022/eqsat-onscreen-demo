@@ -1,10 +1,28 @@
 {
  "note": "Official road/water notice CANDIDATES, NOT on air. Written by scripts/fetch_gov_review.py. Nothing is merged into auto_bulletins.json; an item airs only if the owner approves that single card and it is added by hand with an expiry.",
  "every_s": 600,
- "fetched_at": "2026-12-02T06:30:07Z",
+ "fetched_at": "2026-12-02T09:38:38Z",
  "on_air": false,
  "auto_approved": 0,
- "items": [],
+ "items": [
+  {
+   "id": "gov-water-kvk20-215",
+   "title": "У столиці стабілізували ситуацію з тепло- і водопостачанням.",
+   "body": "Послуги надаються в штатному режимі. Житлові організації здійснюють додаткові роботи в будинках після відновлення подачі теплоносія. Набагато складніша ситуація з електропостачанням.",
+   "source": "Київводоканал",
+   "source_url": "https://t.me/kvk20/215",
+   "region": "Київ · окремі вулиці / local streets",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "auto": true,
+   "issued_at": "2026-12-02T09:30:38Z",
+   "expires_at": "2026-12-02T21:30:38Z",
+   "channel_verified": true,
+   "scope": "street-level",
+   "status": "pending_review",
+   "on_air": false
+  }
+ ],
  "needs_review": [
   "needs review (planned/partial outage not fully parsed): infoxvodokanal/1273",
   "needs review (planned/partial outage not fully parsed): infoxvodokanal/1274",
