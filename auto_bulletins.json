@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T12:18:11Z",
+ "generated_at": "2026-12-03T12:31:21Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82424",
+   "title": "кількість загиблих внаслідок російського обстрілу зросла до п’яти, ще 25 людей постраждали.",
+   "body": "Ворог продовжує атакувати столицю! Нагадаємо, вранці росіяни поцілили в торговельний центр в Оболонському районі. Також за іншою адресою виникла пожежа та зафіксоване руйнування в нежитловій будівлі. Евакуювали вісьмох людей. У Шевченківському районі є…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82424",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T12:30:17Z",
+   "expires_at": "2026-12-04T00:30:17Z",
+   "auto": true,
+   "en_mt": {
+    "title": "the number of people killed as a result of Russian shelling has increased to five, another 25 people were injured.",
+    "body": "The enemy continues to attack the capital. Let's remind you, in the morning the Russians hit a shopping center in the Obolonskyi district. Also, a fire broke out at another address and destruction was recorded in a non-residential building. Eight people were evacuated. There is…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-33422",
    "title": "На Харківщині за тиждень виявили та знищили понад 500 вибухонебезпечних предметів",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "At about 09:45 Russians attacked a motorcyclist with a drone in the village of Novovoskresenske of Novovoroncovska community",
     "body": "Through an enemy strike, a 61-year-old man sustained a blast injury and a concussion. After being provided with medical assistance, the victim was prescribed outpatient treatment.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82402",
-   "title": "чотири особи загинули та семеро людей постраждали внаслідок ранкової атаки рф",
-   "body": "В Оболонському районі внаслідок ворожого обстрілу виникла пожежа. Є руйнування в торгівельному центрі. Пожежу ліквідували. Інформація уточнюється. Сайт •Fb •X •IG •YT •TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82402",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T08:00:25Z",
-   "expires_at": "2026-12-03T20:00:25Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Four people were killed and seven people were injured as a result of the morning attack by the Russian Federation",
-    "body": "In the Obolonskyi district as a result of enemy shelling a fire broke out. There is destruction in the shopping center. The fire has been extinguished. Information is being clarified. Site •Fb •X •IG •YT •TT",
     "by": "m2m100"
    }
   },
