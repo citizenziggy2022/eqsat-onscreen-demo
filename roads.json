@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T19:44:57Z",
- "checked_at": "2026-12-03T19:44:57Z",
+ "updated": "2026-12-03T19:48:40Z",
+ "checked_at": "2026-12-03T19:48:40Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1614 вант. · 6 д 15 год"
+   "note": "Чоп (Тиса) → HU: 1615 вант. · 6 д 15 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1498 вант. · 6 д 3 год"
+   "note": "Порубне → RO: 1495 вант. · 6 д 3 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "note": "Старокозаче → MD: 18 вант. · 2 год"
   }
  },
  "queue": [
@@ -30,8 +30,8 @@
    "oblast": "lviv",
    "name": "Грушів",
    "to": "PL",
-   "hours": 1.8,
-   "trucks": 12
+   "hours": 1.5,
+   "trucks": 11
   },
   {
    "oblast": "lviv",
@@ -87,14 +87,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 154,
-   "trucks": 666
+   "trucks": 667
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 123,
-   "trucks": 504
+   "trucks": 502
   },
   {
    "oblast": "chernivtsi",
@@ -108,7 +108,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 147,
-   "trucks": 1498
+   "trucks": 1495
   },
   {
    "oblast": "chernivtsi",
@@ -137,6 +137,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Мамалига",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 7
   },
   {
    "oblast": "odesa",
@@ -168,6 +175,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 2.3,
+   "trucks": 18
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -189,10 +203,17 @@
   },
   {
    "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 4.8,
+   "trucks": 17
+  },
+  {
+   "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 159,
-   "trucks": 1614
+   "trucks": 1615
   }
  ]
 }
