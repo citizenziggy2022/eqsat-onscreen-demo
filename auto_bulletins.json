@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T11:11:59Z",
+ "generated_at": "2026-12-03T11:18:23Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 22, showing 2"
+   "status": "ok: kept 4 / dropped 23, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-khersonskaODA-72688",
+   "title": "До лікарні звернувся житель Приозерного, який напередодні постраждав через удар російського безпілотника",
+   "body": "Орієнтовно о 14:10 ворожий FPV-дрон влучив в дах будинку, в якому перебував 54-річний чоловік. У постраждалого діагностували вибухову травму та контузію. Після надання меддопомоги йому призначили амбулаторне лікування.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72688",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T11:17:41Z",
+   "expires_at": "2026-12-03T23:17:41Z",
+   "auto": true,
+   "en_mt": {
+    "title": "To the hospital appealed a resident of Priozernoe, who the day before suffered from a strike of a Russian drone",
+    "body": "Approximately at 14:10 an enemy FPV-drone hit the roof of the house where a 54-year-old man was staying. The victim was diagnosed with explosive injury and concussion. After receiving medical assistance, he was prescribed outpatient treatment.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-khersonskaODA-72677",
    "title": "Близько 09:45 росіяни атакували дроном мотоцикліста у селі Нововоскресенське Нововоронцовської громади",
    "body": "Через ворожий удар 61-річний чоловік дістав вибухову травму та контузію. Після надання меддопомоги постраждалому призначили амбулаторне лікування.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "At about 09:45 Russians attacked a motorcyclist with a drone in the village of Novovoskresenske of Novovoroncovska community",
     "body": "Through an enemy strike, a 61-year-old man sustained a blast injury and a concussion. After being provided with medical assistance, the victim was prescribed outpatient treatment.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72676",
-   "title": "Близько 07:30 росіяни атакували дроном лікарню у Білозерці",
-   "body": "Через ворожий удар 53-річна медсестра дістала вибухову травму та струс головного мозку. Постраждалу шпиталізували.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72676",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T09:36:24Z",
-   "expires_at": "2026-12-03T21:36:24Z",
-   "auto": true,
-   "en_mt": {
-    "title": "At about 07:30 Russians attacked the hospital in Bilozerka with a drone",
-    "body": "Through an enemy strike, a 53-year-old nurse received a blast injury and a concussion. The victim was hospitalized.",
     "by": "m2m100"
    }
   },
