@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T10:11:48Z",
+ "generated_at": "2026-12-03T10:22:22Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 19, showing 2"
+   "status": "ok: kept 3 / dropped 18, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-72677",
+   "title": "Близько 09:45 росіяни атакували дроном мотоцикліста у селі Нововоскресенське Нововоронцовської громади",
+   "body": "Через ворожий удар 61-річний чоловік дістав вибухову травму та контузію. Після надання меддопомоги постраждалому призначили амбулаторне лікування.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72677",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T10:21:13Z",
+   "expires_at": "2026-12-03T22:21:13Z",
+   "auto": true,
+   "en_mt": {
+    "title": "At about 09:45 Russians attacked a motorcyclist with a drone in the village of Novovoskresenske of Novovoroncovska community",
+    "body": "Through an enemy strike, a 61-year-old man sustained a blast injury and a concussion. After being provided with medical assistance, the victim was prescribed outpatient treatment.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72676",
    "title": "Близько 07:30 росіяни атакували дроном лікарню у Білозерці",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Zhytomyr sappers of the DSNS do not stop in their extremely important mission — to free Ukrainian lands from…",
     "body": "We thank you, titans, for courage, endurance and self-sacrifice! We remind you: if you see a suspicious object: do not approach; do not touch; immediately call 101 or 102! These simple actions can save lives! Site •Fb •X •IG •YT •TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72661",
-   "title": "Орієнтовно о 07:00 російські загарбники атакували безпілотником медсестру у Корабельному районі Херсона",
-   "body": "Через ворожий удар 55-річна жінка дістала вибухову травму та уламкові поранення ноги. Постраждала самостійно звернулась до лікарні. Наразі їй надають допомогу.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72661",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T07:01:40Z",
-   "expires_at": "2026-12-03T19:01:40Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 07:00 Russian invaders attacked a nurse with a drone in the Korabelny district of Kherson",
-    "body": "Through an enemy strike, a 55-year-old woman received a blast injury and shrapnel wounds to her leg. The victim herself turned to the hospital. Currently, she is being provided with assistance.",
     "by": "m2m100"
    }
   },
