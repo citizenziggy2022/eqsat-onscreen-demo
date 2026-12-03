@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T05:23:19Z",
- "checked_at": "2026-12-03T05:23:19Z",
+ "updated": "2026-12-03T05:26:25Z",
+ "checked_at": "2026-12-03T05:26:25Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Краківець → PL: 581 вант. · 7 д 4 год"
+   "note": "Шегині → PL: 596 вант. · 6 д 23 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1113 вант. · 4 д 12 год"
+   "note": "Ягодин → PL: 1111 вант. · 4 д 12 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,11 +18,11 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Рені → MD: 32 вант. · 6 год"
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Лужанка → HU: 55 вант. · 20 год"
   }
  },
  "queue": [
@@ -35,52 +35,45 @@
   },
   {
    "oblast": "lviv",
-   "name": "Краківець",
+   "name": "Угринів",
    "to": "PL",
-   "hours": 172,
-   "trucks": 581
+   "hours": 13.7,
+   "trucks": 69
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 13.9,
-   "trucks": 70
-  },
-  {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 142,
-   "trucks": 663
+   "hours": 143,
+   "trucks": 664
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 10.2,
+   "hours": 9.9,
    "trucks": 42
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 168.0,
+   "hours": 167,
    "trucks": 596
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 158,
-   "trucks": 684
+   "hours": 157,
+   "trucks": 683
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 108,
-   "trucks": 1113
+   "trucks": 1111
   },
   {
    "oblast": "chernivtsi",
@@ -109,13 +102,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Рені",
-   "to": "MD",
-   "hours": 5.9,
-   "trucks": 32
   },
   {
    "oblast": "odesa",
@@ -150,7 +136,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -179,6 +165,13 @@
    "to": "HU",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 19.9,
+   "trucks": 55
   }
  ]
 }
