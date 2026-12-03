@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T18:06:42Z",
+ "generated_at": "2026-12-03T18:19:07Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82460",
+   "title": "внаслідок російських атак виникли пожежі на двох підприємствах харчової промисловості та приватних житлових…",
+   "body": "На місцях також працювали психологи ДСНС. До ліквідації наслідків ворожих атак залучили понад 60 рятувальників, а також підрозділи місцевої пожежної охорони та Центру безпеки громадян «Авангард». Сайт • Fb • X • IG • YT • TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82460",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T18:18:52Z",
+   "expires_at": "2026-12-04T06:18:52Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of Russian attacks fires broke out at two food industry enterprises and private residential…",
+    "body": "Psychologists from the SES also worked on the scene. More than 60 rescuers, as well as units of the local fire department and the Civil Security Center \"Avangard\", were involved in eliminating the consequences of enemy attacks. Site • Fb • X • IG • YT • TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72718",
    "title": "Сила підрозділу народжується там, де кожному дають розкрити власні здібності на максимум",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Kyiv region: one person died, another ten, including two children, were injured as a result of the morning attack in…",
     "body": "All the injured are provided with necessary medical assistance. A multi-apartment building was damaged due to the hit. During rescue operations, rescuers saved five people, including one child. Also, psychologists of the DSNCS of Kyiv region are working on the spot: providing support…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82436",
-   "title": "внаслідок удару рф постраждала жінка",
-   "body": "Ворог атакував Корюківський район. На місці удару виникла пожежа житлового будинку та двох господарчих будівель. Рятувальники оперативно ліквідували загоряння. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82436",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T14:32:45Z",
-   "expires_at": "2026-12-04T02:32:45Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the rf strike a woman was injured",
-    "body": "The enemy attacked the Korukivskyi district. A fire of a residential building and two outbuildings broke out at the site of the strike. Rescuers quickly extinguished the fire. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
