@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T17:16:08Z",
+ "generated_at": "2026-12-03T17:22:50Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 6 / dropped 14, showing 2"
+   "status": "ok: kept 7 / dropped 14, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-72718",
+   "title": "Сила підрозділу народжується там, де кожному дають розкрити власні здібності на максимум",
+   "body": "Спецпідрозділ «Стугна» запрошує вмотивованих бійців і спеціалістів до своєї команди. У лавах підрозділу потрібні оператори дронів, інженери, вибухотехніки та аналітики. Тут не вимагають неможливого на старті — тут навчають, допомагають рости та перетворюють…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72718",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T17:20:46Z",
+   "expires_at": "2026-12-04T05:20:46Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The strength of the unit is born where everyone is given the opportunity to reveal their own abilities to the maximum",
+    "body": "Special unit Stugna invites motivated fighters and specialists to its team. The unit needs drone operators, engineers, explosives technicians and analysts. Here they do not require the impossible from the start — here they teach, help grow and transform…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72717",
    "title": "До лікарні звернувся житель Золотої Балки Новоолександрівської громади, який зранку 30 листопада постраждав…",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "as a result of the rf strike a woman was injured",
     "body": "The enemy attacked the Korukivskyi district. A fire of a residential building and two outbuildings broke out at the site of the strike. Rescuers quickly extinguished the fire. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72694",
-   "title": "Ще понад 250 одиниць російської вибухівки знешкодили сапери на правобережжі Херсонщини",
-   "body": "Упродовж минулих семи днів фахівці обстежували об'єкти інфраструктури, лісосмуги та водойми. Динаміка розмінування — на інфографіці",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72694",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T13:31:21Z",
-   "expires_at": "2026-12-04T01:31:21Z",
-   "auto": true,
-   "en_mt": {
-    "title": "More than 250 units of Russian explosives were defused by sappers on the right bank of the Kherson region",
-    "body": "During the past seven days, specialists have inspected infrastructure facilities, forest belts and water bodies. The dynamics of demining are on the infographics",
     "by": "m2m100"
    }
   },
