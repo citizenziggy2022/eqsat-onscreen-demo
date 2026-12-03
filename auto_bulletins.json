@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-03T11:52:13Z",
+ "generated_at": "2026-12-03T11:56:35Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 3, showing 2"
+   "status": "ok: kept 3 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -36,10 +36,46 @@
    "name": "Харківська ОВА",
    "url": "https://t.me/s/kharkivoda",
    "verified": "linked from kharkivoda.gov.ua",
-   "status": "ok: kept 0 / dropped 5, showing 0"
+   "status": "ok: kept 1 / dropped 5, showing 1"
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-kharkivoda-33422",
+   "title": "На Харківщині за тиждень виявили та знищили понад 500 вибухонебезпечних предметів",
+   "body": "З 26 листопада по 2 грудня включно піротехнічні підрозділи в Харківській області обстежили понад 74 га території, виявили та знешкодили 544 вибухонебезпечні предмети. Системну організацію заходів із розмінування та безпеки в області здійснює Центр…",
+   "source": "Харківська ОВА",
+   "source_url": "https://t.me/kharkivoda/33422",
+   "region": "Харківщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T11:55:30Z",
+   "expires_at": "2026-12-03T23:55:30Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Kharkiv region over 500 explosive objects were detected and destroyed in a week",
+    "body": "From 26 November to 2 December inclusive pyrotechnic units in Kharkiv region inspected over 74 ha of territory, detected and defused 544 explosive objects. Systematic organisation of demining and safety measures in the region is carried out by the Centre…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-82423",
+   "title": "Не кожен підвал — укриття: де небезпечно ховатися під час обстрілів",
+   "body": "Наявність газопостачання, транзитних водопроводів, теплотрас та висота стелі менш як 1,8 метра — серед критеріїв, які унеможливлюють використання підвального приміщення як укриття. Про те, яким має бути безпечне укриття, у програмі «Є розмова» розповів…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82423",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-03T11:54:01Z",
+   "expires_at": "2026-12-03T23:54:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Not every basement is a shelter: where it is dangerous to hide during shelling",
+    "body": "The presence of gas supply, transit water pipes, heating mains and a ceiling height of less than 1.8 meters are among the criteria that make it impossible to use a basement as a shelter. The program \"There is a conversation\" told about what a safe shelter should be…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72688",
    "title": "До лікарні звернувся житель Приозерного, який напередодні постраждав через удар російського безпілотника",
@@ -91,24 +127,6 @@
    "en_mt": {
     "title": "Four people were killed and seven people were injured as a result of the morning attack by the Russian Federation",
     "body": "In the Obolonskyi district as a result of enemy shelling a fire broke out. There is destruction in the shopping center. The fire has been extinguished. Information is being clarified. Site •Fb •X •IG •YT •TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82394",
-   "title": "Житомирські сапери ДСНС не зупиняються у своїй надважливій місії — звільнити українські землі від…",
-   "body": "Дякуємо вам, титани, за відвагу, витримку і самопожертву! Нагадуємо: якщо побачили підозрілий предмет: не підходьте; не торкайтеся; одразу телефонуйте 101 або 102! Ці прості дії здатні врятувати життя! Сайт •Fb •X •IG •YT •TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82394",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-03T07:32:47Z",
-   "expires_at": "2026-12-03T19:32:47Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Zhytomyr sappers of the DSNS do not stop in their extremely important mission — to free Ukrainian lands from…",
-    "body": "We thank you, titans, for courage, endurance and self-sacrifice! We remind you: if you see a suspicious object: do not approach; do not touch; immediately call 101 or 102! These simple actions can save lives! Site •Fb •X •IG •YT •TT",
     "by": "m2m100"
    }
   },
