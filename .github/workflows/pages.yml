@@ -39,6 +39,21 @@ jobs:
           PYDATA
       - name: site files only
         run: rm -rf .git .github scripts
+      # prune: keep only the JS/CSS chunks reachable from index.html (old hashed builds stay in git history)
+      - name: prune unreferenced assets
+        run: |
+          python3 - <<'PYPRUNE'
+          import os
+          names = set(os.listdir("assets")); seen = set(); stack = ["index.html"]
+          while stack:
+              f = stack.pop(); p = f if f == "index.html" else "assets/" + f
+              t = open(p, errors="ignore").read()
+              for n in names:
+                  if n in t and n not in seen: seen.add(n); stack.append(n)
+          if len(seen) >= 10:
+              for n in names - seen: os.remove("assets/" + n)
+          print("kept", len(seen), "of", len(names))
+          PYPRUNE
       # regenerate the screen's self-update marker from the bundle this artifact actually serves, so a bundle deploy
       # can never leave version.json naming an older build (Nov 21 2026: a stale marker looped screens into reloading
       # every 2 minutes). Artifact-only: nothing is committed, so no race with live-runner data commits.
