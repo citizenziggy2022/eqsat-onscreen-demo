@@ -1,24 +1,23 @@
 {
- "updated": "2026-12-04T10:53:33Z",
+ "updated": "2026-12-04T10:55:15Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
    "regions": [
+    "cherkasy",
     "crimea",
     "dnipro",
     "donetsk",
     "kharkiv",
-    "kherson",
     "khmelnytskyi",
     "kirovohrad",
     "luhansk",
-    "mykolaiv",
     "rivne",
     "sumy",
     "volyn",
     "zaporizhzhia"
    ],
-   "areas": 34
+   "areas": 33
   },
   "ARTILLERY": {
    "regions": [
@@ -981,7 +980,7 @@
       "AIR": 2
      },
      "cherkasy": {
-      "AIR": 1
+      "AIR": 2
      },
      "sumy": {
       "AIR": 4
@@ -1019,8 +1018,8 @@
     },
     "partial": true,
     "first_at": "2026-12-03T22:01:21Z",
-    "samples": 607,
-    "last_at": "2026-12-04T10:53:33Z",
+    "samples": 608,
+    "last_at": "2026-12-04T10:55:15Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -1052,8 +1051,9 @@
     "gap_count": 4
    }
   },
-  "last_at": "2026-12-04T10:53:33Z",
+  "last_at": "2026-12-04T10:55:15Z",
   "active": [
+   "cherkasy:AIR",
    "crimea:AIR",
    "dnipro:AIR",
    "dnipro:ARTILLERY",
@@ -1061,11 +1061,9 @@
    "kharkiv:AIR",
    "kharkiv:ARTILLERY",
    "kharkiv:URBAN_FIGHTS",
-   "kherson:AIR",
    "khmelnytskyi:AIR",
    "kirovohrad:AIR",
    "luhansk:AIR",
-   "mykolaiv:AIR",
    "rivne:AIR",
    "sumy:AIR",
    "volyn:AIR",
