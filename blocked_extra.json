@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:25:55+00:00",
+ "generated": "2026-12-04T17:27:42+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -21,7 +21,7 @@
     "RU": {
      "confirmed": 0,
      "likely": 78,
-     "measured": 818
+     "measured": 820
     },
     "UA": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.9
+   "seconds": 20.0
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -55,7 +55,7 @@
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 149,
-  "new_vs_ooni": 92,
+  "new_vs_ooni": 91,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -526,7 +526,7 @@
    "status": "listed",
    "last_seen": "2026-12-04",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -786,7 +786,7 @@
    "status": "likely",
    "last_seen": "2026-12-02",
    "rate": 0.73,
-   "measurements": 670,
+   "measurements": 336,
    "category": "platform",
    "also": [
     "rkn"
