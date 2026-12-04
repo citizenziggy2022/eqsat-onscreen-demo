@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:54:50Z",
- "checked_at": "2026-12-04T22:54:50Z",
+ "updated": "2026-12-04T22:58:37Z",
+ "checked_at": "2026-12-04T22:58:37Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,19 +14,19 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1516 вант. · 6 д 4 год"
+   "note": "Порубне → RO: 1513 вант. · 6 д 4 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 797 вант. · 7 д 1 год"
+   "note": "Орлівка → RO: 795 вант. · 7 д 1 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1624 вант. · 6 д 15 год"
+   "status": "ok",
+   "note": "Лужанка → HU: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -55,15 +55,15 @@
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 159,
-   "trucks": 1210
+   "hours": 158,
+   "trucks": 1206
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 215,
-   "trucks": 625
+   "trucks": 624
   },
   {
    "oblast": "lviv",
@@ -132,15 +132,22 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 169,
-   "trucks": 797
+   "hours": 168.6,
+   "trucks": 795
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 148,
-   "trucks": 1516
+   "trucks": 1513
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 0.0,
+   "trucks": 3
   },
   {
    "oblast": "chernivtsi",
@@ -210,7 +217,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -224,7 +231,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
@@ -237,8 +244,8 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.4,
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
@@ -246,13 +253,6 @@
    "to": "HU",
    "hours": 0.0,
    "trucks": 2
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Чоп (Тиса)",
-   "to": "HU",
-   "hours": 159,
-   "trucks": 1624
   }
  ]
 }
