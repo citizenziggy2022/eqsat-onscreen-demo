@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-04T11:16:04Z",
+ "generated_at": "2026-12-04T11:22:41Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 12, showing 1"
+   "status": "ok: kept 0 / dropped 13, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -73,24 +73,6 @@
    "en_mt": {
     "title": "They made a big dream of a little daughter come true!",
     "body": "They say that love for the profession of a rescuer is born in childhood. Especially when the best example is before one's eyes: a native father. A little guest visited one of the Odessa units. The girl had been waiting for a few months for an opportunity to see with her own eyes how they carry…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72733",
-   "title": "До лікарні звернулись троє людей, які учора близько 20:30 постраждали внаслідок атаки російських БпЛА типу…",
-   "body": "Попередньо, 29-річна жінка та двоє чоловіків віком 44 та 62 роки дістали мінно-вибухові травми. Наразі медики проводять обстеження та надають допомогу потерпілим.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72733",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-04T08:15:39Z",
-   "expires_at": "2026-12-04T20:15:39Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital three people turned who yesterday around 20:30 suffered as a result of an attack by Russian UAVs of the type…",
-    "body": "Previously, a 29-year-old woman and two men aged 44 and 62 years received mine-explosive injuries. Currently, medics are conducting an examination and providing assistance to the victims.",
     "by": "m2m100"
    }
   },
