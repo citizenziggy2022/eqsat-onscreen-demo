@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-04T07:12:18Z",
- "checked_at": "2026-12-04T07:12:18Z",
+ "updated": "2026-12-04T07:15:41Z",
+ "checked_at": "2026-12-04T07:15:41Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
    "note": "Шегині → PL: 603 вант. · 7 д 1 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1562 вант. · 6 д 10 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 7 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1564 вант. · 6 д 10 год"
   }
  },
  "queue": [
@@ -38,7 +38,7 @@
    "name": "Смільниця",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "lviv",
@@ -66,7 +66,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 153,
-   "trucks": 659
+   "trucks": 661
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 116,
+   "trucks": 479
   },
   {
    "oblast": "chernivtsi",
@@ -178,7 +185,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 154,
-   "trucks": 1564
+   "trucks": 1562
   }
  ]
 }
