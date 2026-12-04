@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-04T15:52:21Z",
+ "generated_at": "2026-12-04T15:54:14Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 3, showing 2"
+   "status": "ok: kept 7 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82545",
+   "title": "2 людини загинули, ще 10 травмовані, серед них 4 дитини, внаслідок ворожої атаки по Кременчуку",
+   "body": "Під ударом опинився житловий мікрорайон міста. Внаслідок обстрілу пошкоджено два багатоповерхові житлові будинки та виникла пожежа — вогнем охопило 6 легкових автомобілів. До ліквідації займання та наслідків атаки залучалися підрозділи ДСНС Полтавщини.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82545",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-04T15:52:29Z",
+   "expires_at": "2026-12-05T03:52:29Z",
+   "auto": true,
+   "en_mt": {
+    "title": "2 people were killed, another 10 injured, among them 4 children, as a result of the enemy attack on Kremenchuk",
+    "body": "A residential district of the city came under attack. As a result of the shelling, two multi-storey residential buildings were damaged and a fire broke out — 6 cars were engulfed in flames. Units of the DSNs of Poltavshchyna were involved in extinguishing the fire and eliminating the consequences of the attack.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82528",
    "title": "Вілері — досвідчена чотирилапа рятувальниця Мобільного рятувального центру швидкого реагування «Суми» ДСНС України!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Medical assistance was required by an elderly woman who was injured in the evening of 29 November due to a Russian air strike on…",
     "body": "An 83-year-old woman from Kherson received a blast injury. Currently, the victim is under the supervision of doctors.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82522",
-   "title": "внаслідок атаки рф пошкоджений недобудований житловий будинок",
-   "body": "На місці події працювали рятувальники спільно з іншими екстреними службами. Вогнеборці оперативно ліквідували пожежу За попередньою інформацією, загиблих і травмованих немає. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82522",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-04T12:08:51Z",
-   "expires_at": "2026-12-05T00:08:51Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the rf attack a unfinished residential building was damaged",
-    "body": "Rescuers worked at the scene of the incident together with other emergency services. Firefighters quickly extinguished the fire. According to preliminary information, there are no dead or injured. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },

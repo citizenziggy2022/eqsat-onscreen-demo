@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T15:49:31Z",
- "checked_at": "2026-12-04T15:49:31Z",
+ "updated": "2026-12-04T15:54:21Z",
+ "checked_at": "2026-12-04T15:54:21Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 662 вант. · 7 д 19 год"
+   "note": "Шегині → PL: 663 вант. · 7 д 19 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 512 вант. · 5 д 5 год"
+   "note": "Чоп (Тиса) → HU: 1632 вант. · 6 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,16 +22,23 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 798 вант. · 7 д 2 год"
+   "note": "Орлівка → RO: 797 вант. · 7 д 2 год"
   }
  },
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 0.5,
+   "trucks": 2
+  },
+  {
+   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 144.2,
-   "trucks": 1259
+   "hours": 144.3,
+   "trucks": 1260
   },
   {
    "oblast": "lviv",
@@ -51,15 +58,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 0.5,
-   "trucks": 6
+   "hours": 0.7,
+   "trucks": 7
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 152,
-   "trucks": 710
+   "trucks": 711
   },
   {
    "oblast": "volyn",
@@ -73,35 +80,35 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 187,
-   "trucks": 662
+   "trucks": 663
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 161,
-   "trucks": 652
+   "trucks": 653
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 137,
-   "trucks": 1401
+   "trucks": 1403
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 249,
-   "trucks": 1896
+   "hours": 248,
+   "trucks": 1893
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 20
+   "trucks": 17
   },
   {
    "oblast": "volyn",
@@ -115,7 +122,7 @@
    "name": "Дякове",
    "to": "RO",
    "hours": 125,
-   "trucks": 512
+   "trucks": 513
   },
   {
    "oblast": "chernivtsi",
@@ -136,7 +143,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 170,
-   "trucks": 798
+   "trucks": 797
   },
   {
    "oblast": "chernivtsi",
@@ -163,8 +170,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 1
+   "hours": 0.2,
+   "trucks": 2
   },
   {
    "oblast": "chernivtsi",
@@ -221,6 +228,13 @@
    "to": "HU",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 160,
+   "trucks": 1632
   }
  ]
 }
