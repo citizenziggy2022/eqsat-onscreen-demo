@@ -71,7 +71,13 @@ jobs:
             if ! git diff --cached --quiet; then
               git commit -q -m "live: data $(date -u +%H:%MZ)"
               for i in 1 2 3; do git pull -q --rebase -X ours origin main && git push -q && break; sleep 5; done
+              pending=1
+            fi
+            # deploys batched: the screen reads data straight from raw.githubusercontent.com, so a Pages deploy
+            # is only needed to keep the site copy current. At most one deploy per 5 minutes, only if data changed.
+            if [ "${pending:-0}" = 1 ] && [ $(( $(date +%s) - ${lastdeploy:-0} )) -ge 300 ]; then
               gh workflow run pages.yml --ref main -R "$GITHUB_REPOSITORY" || fail "pages dispatch failed"
+              lastdeploy=$(date +%s); pending=0
             fi
             if [ -n "$HISTORY_TOKEN" ]; then
               git fetch -q origin main || true
