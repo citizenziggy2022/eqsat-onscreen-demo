@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:51:06Z",
- "checked_at": "2026-12-04T22:51:06Z",
+ "updated": "2026-12-04T22:54:50Z",
+ "checked_at": "2026-12-04T22:54:50Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -13,12 +13,12 @@
    "note": "Ягодин → PL: 1888 вант. · 10 д 7 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Порубне → RO: 1516 вант. · 6 д 4 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 798 вант. · 7 д 1 год"
+   "note": "Орлівка → RO: 797 вант. · 7 д 1 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1626 вант. · 6 д 15 год"
+   "note": "Чоп (Тиса) → HU: 1624 вант. · 6 д 15 год"
   }
  },
  "queue": [
@@ -36,13 +36,6 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 1
-  },
-  {
-   "oblast": "lviv",
-   "name": "Краківець",
-   "to": "PL",
-   "hours": 144.2,
-   "trucks": 1255
   },
   {
    "oblast": "lviv",
@@ -63,7 +56,7 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 159,
-   "trucks": 1213
+   "trucks": 1210
   },
   {
    "oblast": "lviv",
@@ -140,7 +133,14 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 169,
-   "trucks": 798
+   "trucks": 797
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 148,
+   "trucks": 1516
   },
   {
    "oblast": "chernivtsi",
@@ -252,7 +252,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 159,
-   "trucks": 1626
+   "trucks": 1624
   }
  ]
 }
