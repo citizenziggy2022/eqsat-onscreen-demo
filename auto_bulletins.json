@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T11:58:59Z",
+ "generated_at": "2026-12-05T12:00:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 4, showing 2"
+   "status": "ok: kept 3 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69604",
+   "title": "Двоє людей загинули внаслідок російської атаки на Запоріжжя. Ще двоє можуть перебувати під завалами",
+   "body": "Внаслідок ворожих ударів частково зруйновано два двоповерхові будинки, пошкоджено приватні оселі та автомобілі у приватному секторі Шевченківського району. Один із автомобілів зайнявся. Пожежу вже ліквідували. Пошуково-рятувальні роботи тривають. Щирі…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69604",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T11:59:04Z",
+   "expires_at": "2026-12-05T23:59:04Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people have died as a result of the Russian attack on Zaporizhzhia. Two more may be under the rubble.",
+    "body": "As a result of enemy strikes, two two-story buildings were partially destroyed, private homes and cars were damaged in the private sector of the Shevchenkivskyi district. One of the cars caught fire. The fire has already been extinguished. Search and rescue operations are ongoing. Sincere…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69600",
    "title": "П’ятеро людей поранено внаслідок російської атаки на Запоріжжя. Серед них - двоє дітей",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "To the hospital a man turned who the day before at noon was injured due to a strike by a Russian drone on a car in…",
     "body": "A 60-year-old local resident was diagnosed with a blast injury and a concussion. After providing medical care, the victim was prescribed outpatient treatment.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69594",
-   "title": "«Запоріжремсервісу» - 10 років",
-   "body": "За цей час підприємство пройшло великий шлях. Створене для обслуговування житлових будинків, сьогодні воно виконує значно більше завдань. І особливо багато роботи додалося через війну. Працівники регулярно виїжджають на місця російських обстрілів. Закривають…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69594",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T08:00:50Z",
-   "expires_at": "2026-12-05T20:00:50Z",
-   "auto": true,
-   "en_mt": {
-    "title": "ZaporižremServis is 10 years old",
-    "body": "During this time the enterprise has come a long way. Created for servicing residential buildings, today it performs much more tasks. And especially a lot of work has been added due to the war. Employees regularly go to the sites of Russian shelling. They close…",
     "by": "m2m100"
    }
   },
