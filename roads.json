@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T05:46:15Z",
- "checked_at": "2026-12-05T05:46:15Z",
+ "updated": "2026-12-05T05:49:34Z",
+ "checked_at": "2026-12-05T05:49:34Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 692 вант. · 6 д 2 год"
+   "note": "Рава-Руська → PL: 1181 вант. · 6 д 11 год"
   },
   "volyn": {
    "status": "outage",
    "note": "Ягодин → PL: 832 вант. · 11 д 10 год"
   },
   "chernivtsi": {
-   "status": "outage",
-   "note": "Порубне → RO: 1414 вант. · 5 д 18 год"
+   "status": "ok",
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
@@ -36,6 +36,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 155,
+   "trucks": 1181
   },
   {
    "oblast": "lviv",
@@ -76,14 +83,7 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 243,
-   "trucks": 1854
-  },
-  {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 0.0,
+   "hours": 0.2,
    "trucks": 6
   },
   {
@@ -113,13 +113,6 @@
    "to": "RO",
    "hours": 162,
    "trucks": 767
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 138,
-   "trucks": 1414
   },
   {
    "oblast": "chernivtsi",
@@ -181,8 +174,8 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.3,
+   "trucks": 1
   },
   {
    "oblast": "odesa",
