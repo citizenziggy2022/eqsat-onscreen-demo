@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T13:47:32Z",
+ "generated_at": "2026-12-05T14:09:42Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 2, showing 2"
+   "status": "ok: kept 6 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82604",
+   "title": "через витік газу в Уманському районі зруйновано будинок, постраждали четверо людей",
+   "body": "​Сьогодні у с.Цибулів через витік газу стався вибух - травмовано четверо людей, серед них - дитина. На місці працювали рятувальники ДСНС. ​Щоб уникнути біди, якщо ви відчули запах газу - не вмикайте світло й електроприлади, не запалюйте вогонь, перекрийте…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82604",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T14:08:55Z",
+   "expires_at": "2026-12-06T02:08:55Z",
+   "auto": true,
+   "en_mt": {
+    "title": "through a gas leak in the Umansky district a house was destroyed, four people were injured",
+    "body": "Today in the village of Tsibuliv due to a gas leak an explosion occurred - four people were injured, including a child. Rescuers from the State Emergency Service of Ukraine worked at the scene. To avoid trouble, if you smell gas - do not turn on the light and electrical appliances, do not ignite a fire, block…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-69613",
    "title": "Кількість загиблих збільшилась до 3 людей.",
    "body": "Пошуково-рятувальні роботи тривають",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "In Kaniv, rescuers have extinguished a fire at the site of an enemy attack",
     "body": "In the morning of 5 December, an object of critical infrastructure came under enemy fire. Rescuers extinguished the fire, and a pyrotechnic team inspected the territory for explosive objects. Preliminarily, there are no injured.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82598",
-   "title": "26 років на варті безпеки.",
-   "body": "Досвід, який не виміряти кількістю виїздів, і виклики, до яких неможливо підготуватися заздалегідь. Ігор Пугач — командир відділення 12-ї державної пожежно-рятувальної частини міста Сміла на Черкащині. За його плечима сотні приборкувань вогню та ліквідованих…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82598",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T12:13:40Z",
-   "expires_at": "2026-12-06T00:13:40Z",
-   "auto": true,
-   "en_mt": {
-    "title": "26 years on guard of safety.",
-    "body": "Experience that cannot be measured by the number of trips, and challenges that cannot be prepared for in advance. Ihor Puhach is the commander of the department of the 12th state fire and rescue unit of the city of Smila in Cherkashchyna. Behind his back are hundreds of fire containment and eliminated…",
     "by": "m2m100"
    }
   },
