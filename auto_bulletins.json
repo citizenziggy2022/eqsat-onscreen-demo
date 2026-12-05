@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T17:24:02Z",
+ "generated_at": "2026-12-05T17:34:24Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 8 / dropped 3, showing 2"
+   "status": "ok: kept 8 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82626",
+   "title": "В Івано-Франківську рятувальники ліквідували пожежу, спричинену російським обстрілом",
+   "body": "Вогонь спалахнув на другому поверсі будівлі на орієнтовній площі 400 м². Рятувальники ліквідували займання, а піротехнічний розрахунок обстежив територію на наявність вибухонебезпечних предметів. За попередньою інформацією, постраждали двоє людей. До…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82626",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T17:33:35Z",
+   "expires_at": "2026-12-06T05:33:35Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Ivano-Frankivsk, rescuers have extinguished a fire caused by Russian shelling",
+    "body": "A fire broke out on the second floor of a building on an area of approximately 400 m². Rescuers extinguished the fire, and a pyrotechnic team inspected the territory for explosive objects. According to preliminary information, two people were injured. Until…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82614",
    "title": "Удари росіян по попередньо, загинули двоє людей, ще двоє - травмовані",
    "body": "Зафіксовані влучання у Сервісний центр у Рівному та в житловий сектор с. Квасилів. На місцях працювали рятувальники ДСНС та інші екстрені служби. Наразі всі роботи з ліквідації наслідків завершено. Сайт • Fb • X • IG • YT • TT",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "Russian strikes on beforehand, two people were killed, two more were injured",
     "body": "Recorded hits at the Service Center in Rivne and in the residential sector of the village of Kvasyliv. Rescuers of the State Emergency Service and other emergency services worked at the sites. Currently, all work to eliminate the consequences has been completed. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82607",
-   "title": "рятувальники ліквідували пожежу після удару росіян",
-   "body": "Сьогодні вдень ворожі війська завдали удару по поштовому терміналу в Чернігові. Внаслідок атаки виникла пожежа. Підрозділи ДСНС оперативно прибули на місце події та ліквідували займання. На щастя, обійшлося без постраждалих. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82607",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T15:37:06Z",
-   "expires_at": "2026-12-06T03:37:06Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Rescuers have extinguished the fire after the strike by Russians",
-    "body": "Today during the day, enemy troops struck the postal terminal in Chernihiv. As a result of the attack, a fire broke out. Units of the DSNS promptly arrived at the scene and extinguished the fire. Fortunately, there were no casualties. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
