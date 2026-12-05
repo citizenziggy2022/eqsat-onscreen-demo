@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T12:50:16Z",
+ "generated_at": "2026-12-05T12:52:13Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 17, showing 1"
+   "status": "ok: kept 0 / dropped 18, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -109,24 +109,6 @@
    "en_mt": {
     "title": "Five people were injured as a result of the Russian attack on Zaporizhzhia, including two children.",
     "body": "The enemy attacked the Voyezdnoznesenivskyi district of the city. The wounded are being provided with all necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72827",
-   "title": "До лікарні звернувся чоловік, який напередодні опівдні постраждав через удар російського дрона по автівці у…",
-   "body": "У 60-річного місцевого жителя діагностували вибухову травму та контузію. Після надання медичної допомоги потерпілому призначили амбулаторне лікування.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72827",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T08:26:00Z",
-   "expires_at": "2026-12-05T20:26:00Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital a man turned who the day before at noon was injured due to a strike by a Russian drone on a car in…",
-    "body": "A 60-year-old local resident was diagnosed with a blast injury and a concussion. After providing medical care, the victim was prescribed outpatient treatment.",
     "by": "m2m100"
    }
   },
