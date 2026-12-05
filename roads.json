@@ -1,20 +1,16 @@
 {
- "updated": "2026-12-05T18:22:12Z",
- "checked_at": "2026-12-05T18:22:12Z",
+ "updated": "2026-12-05T18:25:51Z",
+ "checked_at": "2026-12-05T18:25:51Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 635 вант. · 9 д 3 год"
+   "note": "Шегині → PL: 667 вант. · 7 д 20 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1829 вант. · 10 д 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 513 вант. · 5 д 5 год"
+   "note": "Ягодин → PL: 1830 вант. · 10 д 1 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,11 +18,15 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 752 вант. · 6 д 16 год"
+   "note": "Орлівка → RO: 751 вант. · 6 д 16 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "ok",
+   "note": "Малий Березний → SK: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -36,20 +36,6 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 150,
-   "trucks": 1150
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 219,
-   "trucks": 635
   },
   {
    "oblast": "lviv",
@@ -66,11 +52,18 @@
    "trucks": 708
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 175,
+   "trucks": 764
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 188,
-   "trucks": 666
+   "trucks": 667
   },
   {
    "oblast": "lviv",
@@ -83,15 +76,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 240.4,
-   "trucks": 1829
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 125,
-   "trucks": 513
+   "hours": 240.5,
+   "trucks": 1830
   },
   {
    "oblast": "chernivtsi",
@@ -105,7 +91,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 160,
-   "trucks": 752
+   "trucks": 751
   },
   {
    "oblast": "chernivtsi",
@@ -118,8 +104,8 @@
    "oblast": "odesa",
    "name": "Виноградівка",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.2,
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -168,7 +154,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "odesa",
