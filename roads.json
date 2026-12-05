@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T22:21:32Z",
- "checked_at": "2026-12-05T22:21:32Z",
+ "updated": "2026-12-05T22:24:45Z",
+ "checked_at": "2026-12-05T22:24:45Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,17 +8,21 @@
    "status": "outage",
    "note": "Шегині → PL: 659 вант. · 7 д 17 год"
   },
+  "volyn": {
+   "status": "outage",
+   "note": "Ягодин → PL: 1817 вант. · 9 д 22 год"
+  },
   "zakarpattia": {
    "status": "outage",
    "note": "Дякове → RO: 505 вант. · 5 д 1 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1367 вант. · 5 д 14 год"
+   "note": "Порубне → RO: 1366 вант. · 5 д 14 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Рені → MD: 74 вант. · 17 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -28,16 +32,9 @@
  "queue": [
   {
    "oblast": "lviv",
-   "name": "Грушів",
-   "to": "PL",
-   "hours": 1.6,
-   "trucks": 8
-  },
-  {
-   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 0.0,
+   "hours": 0.3,
    "trucks": 1
   },
   {
@@ -76,6 +73,20 @@
    "trucks": 641
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 238,
+   "trucks": 1817
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 4
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
@@ -94,14 +105,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 134,
-   "trucks": 1367
+   "trucks": 1366
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.5,
-   "trucks": 10
+   "hours": 0.2,
+   "trucks": 9
   },
   {
    "oblast": "chernivtsi",
@@ -130,6 +141,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 16.8,
+   "trucks": 74
   },
   {
    "oblast": "odesa",
@@ -178,7 +196,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
