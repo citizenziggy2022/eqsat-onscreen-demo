@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T20:01:13Z",
+ "generated_at": "2026-12-05T20:11:07Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 8, showing 2"
+   "status": "ok: kept 2 / dropped 6, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69625",
+   "title": "Попередньо, семеро людей поранені внаслідок масованої авіаатаки на Запоріжжя. Серед них - шестирічна дитина",
+   "body": "Медики надають пораненим необхідну допомогу. Інформація щодо наслідків атаки уточнюється.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69625",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T20:10:32Z",
+   "expires_at": "2026-12-06T08:10:32Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Previously, seven people were injured as a result of a massive air attack on Zaporizhzhia, among them a six-year-old child.",
+    "body": "Medics provide the wounded with necessary assistance. Information about the consequences of the attack is being clarified.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82633",
    "title": "Дивом вцілів: на підліток впав у вантажний вагон на ходу",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The number of dead has increased to 3 people.",
     "body": "Search and rescue operations are ongoing",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69604",
-   "title": "Двоє людей загинули внаслідок російської атаки на Запоріжжя. Ще двоє можуть перебувати під завалами",
-   "body": "Внаслідок ворожих ударів частково зруйновано два двоповерхові будинки, пошкоджено приватні оселі та автомобілі у приватному секторі Шевченківського району. Один із автомобілів зайнявся. Пожежу вже ліквідували. Пошуково-рятувальні роботи тривають. Щирі…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69604",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T11:59:04Z",
-   "expires_at": "2026-12-05T23:59:04Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two people have died as a result of the Russian attack on Zaporizhzhia. Two more may be under the rubble.",
-    "body": "As a result of enemy strikes, two two-story buildings were partially destroyed, private homes and cars were damaged in the private sector of the Shevchenkivskyi district. One of the cars caught fire. The fire has already been extinguished. Search and rescue operations are ongoing. Sincere…",
     "by": "m2m100"
    }
   }
