@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T07:43:48Z",
+ "generated_at": "2026-12-05T07:48:30Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 2, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82592",
+   "title": "У Міжнародний день волонтера щиро дякуємо тисячам українців, які не стоять осторонь.",
+   "body": "Ви знаходите час, ресурси й можливості, щоб підставити плече тим, хто найбільше потребує допомоги. Ваша небайдужість, ініціативність і готовність діяти об’єднують країну навколо спільної мети. Під час повномасштабної війни волонтерська підтримка стала опорою…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82592",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T07:48:01Z",
+   "expires_at": "2026-12-05T19:48:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "On International Volunteer Day we sincerely thank thousands of Ukrainians who do not stand aside.",
+    "body": "You find the time, resources and opportunities to lend a shoulder to those who need help the most. Your concern, initiative and willingness to act unite the country around a common goal. During the full-scale war, volunteer support has become a backbone…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82587",
    "title": "На внаслідок російської атаки загинула людина",
    "body": "Вчора ввечері ворожого обстрілу зазнало одне з підприємств Коростеня, а сьогодні вранці росіяни атакували Житомир. Внаслідок влучань виникли пожежі, які рятувальники ліквідували. Наразі відомо про одного загиблого – 47-річного чоловіка.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Demining is ongoing in Kharkiv region",
     "body": "Today, 5 December, blasting work is planned: ▪ from 10:00 to 14:00 near the settlement of Taranivka of Zmiivska community of Chuhuiv district; Possible sounds of explosions — planned disposal of UXO.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82579",
-   "title": "рятувальники врятували 4 людей, серед них 1 дитина, з пошкодженого ворожою атакою будинку у Подільську",
-   "body": "Сьогодні вночі у м. Подільськ ворожий обстріл пошкодив 5-поверховий житловий будинок — частково зруйновано квартири на 2-му та 3-му поверхах із подальшим загорянням, також пошкоджено скління фасаду. Підрозділи ДСНС оперативно ліквідували пожежу та врятували…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82579",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T06:49:33Z",
-   "expires_at": "2026-12-05T18:49:33Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Rescuers saved 4 people, among them 1 child, from a damaged house attacked by the enemy in Podilske",
-    "body": "Tonight in Podilsk, enemy shelling damaged a 5-storey residential building — apartments on the 2nd and 3rd floors were partially destroyed with subsequent ignition, the glazing of the facade was also damaged. Units of the State Emergency Service quickly extinguished the fire and saved…",
     "by": "m2m100"
    }
   },
