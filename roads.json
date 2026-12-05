@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T14:53:03Z",
- "checked_at": "2026-12-05T14:53:03Z",
+ "updated": "2026-12-05T14:56:38Z",
+ "checked_at": "2026-12-05T14:56:38Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 703 вант. · 6 д 7 год"
+   "note": "Шегині → PL: 671 вант. · 7 д 21 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 238 вант. · 2 д 19 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 1864 вант. · 10 д 4 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -22,7 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 758 вант. · 6 д 17 год"
+   "note": "Орлівка → RO: 759 вант. · 6 д 18 год"
   }
  },
  "queue": [
@@ -30,7 +30,7 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 2
   },
   {
@@ -52,14 +52,28 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 151,
-   "trucks": 703
+   "trucks": 704
+  },
+  {
+   "oblast": "lviv",
+   "name": "Шегині",
+   "to": "PL",
+   "hours": 189,
+   "trucks": 671
+  },
+  {
+   "oblast": "lviv",
+   "name": "Шегині",
+   "to": "PL",
+   "hours": 161,
+   "trucks": 649
   },
   {
    "oblast": "volyn",
-   "name": "Устилуг",
+   "name": "Ягодин",
    "to": "PL",
-   "hours": 67,
-   "trucks": 238
+   "hours": 244,
+   "trucks": 1864
   },
   {
    "oblast": "zakarpattia",
@@ -76,18 +90,11 @@
    "trucks": 0
   },
   {
-   "oblast": "chernivtsi",
-   "name": "Красноїльськ",
-   "to": "RO",
-   "hours": 0.0,
-   "trucks": 2
-  },
-  {
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 161,
-   "trucks": 758
+   "hours": 162,
+   "trucks": 759
   },
   {
    "oblast": "chernivtsi",
@@ -165,6 +172,20 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 0.0,
+   "trucks": 4
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 51,
+   "trucks": 119
   }
  ]
 }
