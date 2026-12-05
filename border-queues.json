@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T21:48:20Z",
- "checked_at": "2026-12-05T21:48:20Z",
+ "updated": "2026-12-05T21:52:13Z",
+ "checked_at": "2026-12-05T21:52:13Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 661 вант. · 7 д 18 год"
+   "note": "Рава-Руська → PL: 627 вант. · 8 д 23 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 754 вант. · 7 д 5 год"
+   "note": "Устилуг → PL: 755 вант. · 7 д 5 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 943 вант. · 7 д 2 год"
+   "note": "Ужгород → SK: 942 вант. · 7 д 2 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Порубне → RO: 1379 вант. · 5 д 15 год"
   },
   "odesa": {
    "status": "ok",
@@ -39,6 +39,20 @@
   },
   {
    "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 148,
+   "trucks": 1133
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 215,
+   "trucks": 627
+  },
+  {
+   "oblast": "lviv",
    "name": "Смільниця",
    "to": "PL",
    "hours": 0.0,
@@ -49,7 +63,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 55,
-   "trucks": 262
+   "trucks": 263
   },
   {
    "oblast": "lviv",
@@ -62,8 +76,15 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
+   "hours": 71,
+   "trucks": 244
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
    "hours": 173,
-   "trucks": 754
+   "trucks": 755
   },
   {
    "oblast": "lviv",
@@ -84,7 +105,7 @@
    "name": "Дякове",
    "to": "RO",
    "hours": 121,
-   "trucks": 502
+   "trucks": 503
   },
   {
    "oblast": "chernivtsi",
@@ -92,6 +113,13 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 135,
+   "trucks": 1379
   },
   {
    "oblast": "chernivtsi",
@@ -175,7 +203,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 170,
-   "trucks": 943
+   "trucks": 942
   },
   {
    "oblast": "zakarpattia",
@@ -195,7 +223,7 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 62,
+   "hours": 61,
    "trucks": 144
   }
  ]
