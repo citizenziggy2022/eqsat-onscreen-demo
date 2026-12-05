@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-05T12:02:35Z",
+ "generated_at": "2026-12-05T12:15:37Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82598",
+   "title": "26 років на варті безпеки.",
+   "body": "Досвід, який не виміряти кількістю виїздів, і виклики, до яких неможливо підготуватися заздалегідь. Ігор Пугач — командир відділення 12-ї державної пожежно-рятувальної частини міста Сміла на Черкащині. За його плечима сотні приборкувань вогню та ліквідованих…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82598",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-05T12:13:40Z",
+   "expires_at": "2026-12-06T00:13:40Z",
+   "auto": true,
+   "en_mt": {
+    "title": "26 years on guard of safety.",
+    "body": "Experience that cannot be measured by the number of trips, and challenges that cannot be prepared for in advance. Ihor Puhach is the commander of the department of the 12th state fire and rescue unit of the city of Smila in Cherkashchyna. Behind his back are hundreds of fire containment and eliminated…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69604",
    "title": "Двоє людей загинули внаслідок російської атаки на Запоріжжя. Ще двоє можуть перебувати під завалами",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "On International Volunteer Day we sincerely thank thousands of Ukrainians who do not stand aside.",
     "body": "You find the time, resources and opportunities to lend a shoulder to those who need help the most. Your concern, initiative and willingness to act unite the country around a common goal. During the full-scale war, volunteer support has become a backbone…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82587",
-   "title": "На внаслідок російської атаки загинула людина",
-   "body": "Вчора ввечері ворожого обстрілу зазнало одне з підприємств Коростеня, а сьогодні вранці росіяни атакували Житомир. Внаслідок влучань виникли пожежі, які рятувальники ліквідували. Наразі відомо про одного загиблого – 47-річного чоловіка. Сайт • Fb • X • IG •…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82587",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T07:10:50Z",
-   "expires_at": "2026-12-05T19:10:50Z",
-   "auto": true,
-   "en_mt": {
-    "title": "As a result of the Russian attack, one person was killed",
-    "body": "Yesterday evening, one of the enterprises in Korosten was subjected to enemy shelling, and this morning the Russians attacked Zhytomyr. As a result of the hits, fires broke out, which were extinguished by rescuers. Currently, one fatality is known - a 47-year-old man. Site • Fb • X • IG •…",
     "by": "m2m100"
    }
   },
