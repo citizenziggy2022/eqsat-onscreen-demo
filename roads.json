@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T07:23:41Z",
- "checked_at": "2026-12-05T07:23:41Z",
+ "updated": "2026-12-05T07:27:34Z",
+ "checked_at": "2026-12-05T07:27:34Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,13 +8,17 @@
    "status": "outage",
    "note": "Шегині → PL: 669 вант. · 7 д 20 год"
   },
+  "volyn": {
+   "status": "limited",
+   "note": "Устилуг → PL: 52 вант. · 14 год"
+  },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1556 вант. · 6 д 9 год"
+   "note": "Чоп (Тиса) → HU: 1554 вант. · 6 д 8 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1418 вант. · 5 д 18 год"
+   "note": "Порубне → RO: 1417 вант. · 5 д 18 год"
   },
   "odesa": {
    "status": "outage",
@@ -22,7 +26,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
@@ -55,6 +59,13 @@
    "trucks": 697
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 13.8,
+   "trucks": 52
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
@@ -73,7 +84,7 @@
    "name": "Дякове",
    "to": "RO",
    "hours": 122,
-   "trucks": 499
+   "trucks": 500
   },
   {
    "oblast": "chernivtsi",
@@ -94,7 +105,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 138,
-   "trucks": 1418
+   "trucks": 1417
   },
   {
    "oblast": "chernivtsi",
@@ -115,7 +126,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -129,14 +140,14 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 6
+   "trucks": 7
   },
   {
    "oblast": "odesa",
@@ -205,8 +216,8 @@
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
-   "hours": 153,
-   "trucks": 1556
+   "hours": 152,
+   "trucks": 1554
   }
  ]
 }
