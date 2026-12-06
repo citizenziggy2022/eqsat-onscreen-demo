@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-05T23:25:48+00:00",
+ "generated": "2026-12-06T00:28:04+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
    "endpoint": "https://data.censoredplanet.org/query",
    "protocol": "HTTPS (Hyperquack)",
    "window": {
-    "startDate": "2026-11-28",
-    "endDate": "2026-12-05"
+    "startDate": "2026-11-29",
+    "endDate": "2026-12-06"
    },
    "domains_tested": 869,
-   "query_errors": 0,
+   "query_errors": 1,
    "baseline_unexpected_share": {
     "RU": 0.0,
     "UA": 0.0,
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 838
+     "measured": 828
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 20.1
+   "seconds": 17.1
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,13 +49,13 @@
    "total_domains": 1875372,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 13.3
+   "seconds": 13.5
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 149,
-  "new_vs_ooni": 94,
+  "new_vs_ooni": 95,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -80,7 +80,7 @@
    "status": "listed",
    "last_seen": "2026-12-05",
    "category": "news",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -194,7 +194,7 @@
    "status": "listed",
    "last_seen": "2026-12-05",
    "category": "news",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -546,7 +546,7 @@
    "status": "listed",
    "last_seen": "2026-12-05",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -647,7 +647,7 @@
    "status": "listed",
    "last_seen": "2026-12-05",
    "category": "rights",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -1147,18 +1147,6 @@
    "well_known": false
   },
   {
-   "domain": "cyberghostvpn.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-02",
-   "rate": 0.74,
-   "measurements": 337,
-   "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "kavkazr.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1219,6 +1207,18 @@
    "well_known": false
   },
   {
+   "domain": "radiomarsho.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 328,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "ru.krymr.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1226,6 +1226,18 @@
    "last_seen": "2026-12-02",
    "rate": 0.74,
    "measurements": 340,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "sibreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 331,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1543,6 +1555,18 @@
    "well_known": false
   },
   {
+   "domain": "cyberghostvpn.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 337,
+   "category": "anon",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
    "domain": "edge-chat.instagram.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1567,18 +1591,6 @@
    "well_known": false
   },
   {
-   "domain": "radiomarsho.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-02",
-   "rate": 0.74,
-   "measurements": 328,
-   "category": "news",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
    "domain": "scontent.cdninstagram.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1587,18 +1599,6 @@
    "rate": 0.74,
    "measurements": 340,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "sibreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-02",
-   "rate": 0.74,
-   "measurements": 331,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
