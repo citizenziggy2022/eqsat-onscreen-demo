@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T14:19:46Z",
- "checked_at": "2026-12-06T14:19:46Z",
+ "updated": "2026-12-06T14:23:32Z",
+ "checked_at": "2026-12-06T14:23:32Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 602 вант. · 7 д 1 год"
+   "note": "Шегині → PL: 601 вант. · 7 д 1 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1337 вант. · 5 д 10 год"
+   "note": "Чоп (Тиса) → HU: 1334 вант. · 5 д 10 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -23,6 +23,10 @@
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 689 вант. · 6 д 1 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 4 вант. · 0 год"
   }
  },
  "queue": [
@@ -31,7 +35,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 119,
-   "trucks": 1050
+   "trucks": 1048
   },
   {
    "oblast": "lviv",
@@ -51,8 +55,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 159,
-   "trucks": 738
+   "hours": 158,
+   "trucks": 737
   },
   {
    "oblast": "volyn",
@@ -65,22 +69,22 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 182,
-   "trucks": 793
+   "hours": 183,
+   "trucks": 794
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 169,
-   "trucks": 602
+   "trucks": 601
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 158,
-   "trucks": 636
+   "trucks": 635
   },
   {
    "oblast": "volyn",
@@ -115,7 +119,7 @@
    "name": "Дяківці",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "chernivtsi",
@@ -160,6 +164,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 4
+  },
+  {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
@@ -192,14 +203,14 @@
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
@@ -212,7 +223,7 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 8.8,
+   "hours": 8.4,
    "trucks": 26
   },
   {
@@ -227,7 +238,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 130,
-   "trucks": 1337
+   "trucks": 1334
   }
  ]
 }
