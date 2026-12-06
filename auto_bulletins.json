@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-06T08:01:48Z",
+ "generated_at": "2026-12-06T08:18:33Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 1, showing 2"
+   "status": "ok: kept 4 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82659",
+   "title": "‼ UPD: кількість травмованих внаслідок російського обстрілу по Запоріжжю зросла до 24 людей, серед них - 4…",
+   "body": "",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82659",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-06T08:18:15Z",
+   "expires_at": "2026-12-06T20:18:15Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼ UPD: the number of people injured as a result of the Russian shelling of Zaporizhzhia has increased to 24 people, including 4…",
+    "body": "",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82650",
    "title": "‼ вогнеборці ліквідували наслідки російських атак",
    "body": "У Прилуках внаслідок ворожих ударів виникли пожежі на території підприємства та в будівлі торгівельного центру. В одному випадку горіла складська будівля, в іншому — покрівля ТЦ. Ще одна пожежа виникла на території підприємства у Чернігівському районі.…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russia is killing civilians!",
     "body": "On 5 December Russians killed 4 residents of Donetsk region: 2 in Slovyansk and 2 in Spas'ko-Mykhailivka. Another 12 people in the region received injuries per day. The total number of Russian victims in Donetsk region is given without taking into account Mariupol and Volnovakha. __ Russia kills civilians! On…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82643",
-   "title": "рятувальники ліквідували наслідки ворожого обстрілу",
-   "body": "Сьогодні вночі ворог поцілив у центральну частину Кропивницького. Внаслідок удару пошкоджено торгівельні приміщення, спалахнула пожежа. Рятувальники ліквідували займання. Психологи Служби порятунку надали допомогу громадянам, які її потребували. На щастя…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82643",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-06T06:18:52Z",
-   "expires_at": "2026-12-06T18:18:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Rescuers eliminated the consequences of enemy shelling",
-    "body": "Tonight the enemy hit the central part of Kropivnitsky. As a result of the strike, commercial premises were damaged, a fire broke out. Rescuers extinguished the flames. Psychologists of the Rescue Service provided assistance to citizens who needed it. Fortunately…",
     "by": "m2m100"
    }
   },
