@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-06T08:34:44Z",
+ "generated_at": "2026-12-06T09:01:09Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 5, showing 2"
+   "status": "ok: kept 4 / dropped 5, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69679",
+   "title": "Ворог атакував Дніпровський район Запоріжжя",
+   "body": "Поранено чоловіка. Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69679",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-06T08:59:40Z",
+   "expires_at": "2026-12-06T20:59:40Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Dnipro district of Zaporizhzhia",
+    "body": "A man was injured. Medics are providing all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72876",
    "title": "Благодійники передали для потреб Херсонщини 150 рулонів колючого дроту",
@@ -126,24 +144,6 @@
    "auto": true,
    "en_mt": {
     "title": "The number of people injured in the Russian attack on Zaporizhzhia has increased to 23.",
-    "body": "",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69645",
-   "title": "У Запоріжжі вже 19 травмованих після російської атаки Серед тих, хто дістав поранення, – троє дітей.",
-   "body": "",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69645",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-05T22:00:41Z",
-   "expires_at": "2026-12-06T10:00:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Zaporizhzhia there are already 19 injured after the Russian attack Among those who were injured are three children.",
     "body": "",
     "by": "m2m100"
    }
