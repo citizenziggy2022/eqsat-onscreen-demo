@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:43:23+00:00",
+ "generated": "2026-12-06T17:44:38+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2026-12-06"
    },
    "domains_tested": 869,
-   "query_errors": 1,
+   "query_errors": 2,
    "baseline_unexpected_share": {
     "RU": 0.0,
     "UA": 0.0,
@@ -20,13 +20,13 @@
    "totals": {
     "RU": {
      "confirmed": 0,
-     "likely": 77,
+     "likely": 78,
      "measured": 828
     },
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 838
+     "measured": 828
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 17.3
+   "seconds": 20.1
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,17 +49,17 @@
    "total_domains": 1875377,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 12.1
+   "seconds": 13.4
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 148,
-  "new_vs_ooni": 92,
+  "items": 149,
+  "new_vs_ooni": 94,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
-   "censoredplanet/RU": 77
+   "censoredplanet/RU": 78
   }
  },
  "items": [
@@ -1159,6 +1159,18 @@
    "well_known": false
   },
   {
+   "domain": "kavkazr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 335,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "media-arn2-1.cdn.whatsapp.net",
    "country": "RU",
    "source": "censoredplanet",
@@ -1203,6 +1215,18 @@
    "rate": 0.74,
    "measurements": 338,
    "category": "comt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "radiomarsho.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 328,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1551,18 +1575,6 @@
    "rate": 0.74,
    "measurements": 340,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "radiomarsho.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-02",
-   "rate": 0.74,
-   "measurements": 328,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
