@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-06T15:01:46Z",
- "checked_at": "2026-12-06T15:01:46Z",
+ "updated": "2026-12-06T15:05:56Z",
+ "checked_at": "2026-12-06T15:05:56Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Краківець → PL: 567 вант. · 6 д 23 год"
+   "note": "Рава-Руська → PL: 612 вант. · 8 д 9 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1742 вант. · 9 д 12 год"
+   "note": "Ягодин → PL: 1741 вант. · 9 д 12 год"
   },
   "zakarpattia": {
    "status": "outage",
    "note": "Дякове → RO: 470 вант. · 4 д 19 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Порубне → RO: 1242 вант. · 5 д 1 год"
   },
   "odesa": {
    "status": "outage",
@@ -31,7 +31,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 119,
-   "trucks": 1046
+   "trucks": 1045
   },
   {
    "oblast": "lviv",
@@ -44,8 +44,22 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 167,
-   "trucks": 567
+   "hours": 166,
+   "trucks": 566
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 137,
+   "trucks": 1053
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 201,
+   "trucks": 612
   },
   {
    "oblast": "lviv",
@@ -73,14 +87,14 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 228,
-   "trucks": 1742
+   "trucks": 1741
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 17
+   "trucks": 15
   },
   {
    "oblast": "zakarpattia",
@@ -114,6 +128,20 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
+   "hours": 121,
+   "trucks": 1242
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 2.8,
+   "trucks": 19
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
    "hours": 0.0,
    "trucks": 0
   },
@@ -122,7 +150,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -135,8 +163,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 7.5,
-   "trucks": 38
+   "hours": 6.4,
+   "trucks": 33
   },
   {
    "oblast": "odesa",
@@ -178,7 +206,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   }
  ]
 }
