@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-06T11:13:00Z",
+ "generated_at": "2026-12-06T11:18:54Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 8, showing 1"
+   "status": "ok: kept 2 / dropped 8, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -109,6 +109,24 @@
    "en_mt": {
     "title": "The enemy attacked the Dnipro district of Zaporizhzhia",
     "body": "A man was injured. Medics are providing all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-72876",
+   "title": "Благодійники передали для потреб Херсонщини 150 рулонів колючого дроту",
+   "body": "Із них 100 рулонів отримала Херсонська обласна комунальна аварійно-рятувальна служба, ще 50 — Головне управління Національної поліції в Херсонській області. Матеріали використовуватимуть для облаштування інженерних загороджень та посилення оборони. Дякуємо…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72876",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-06T08:32:57Z",
+   "expires_at": "2026-12-06T20:32:57Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Philanthropists handed over 150 rolls of barbed wire for the needs of Khersonshchyna",
+    "body": "Of these, 100 rolls were received by the Kherson Regional Communal Emergency Rescue Service, and another 50 by the Main Department of the National Police in Kherson Oblast. The materials will be used for the arrangement of engineering barriers and strengthening of defense. Thank you…",
     "by": "m2m100"
    }
   },
