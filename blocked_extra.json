@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:47:55+00:00",
+ "generated": "2026-12-06T21:48:49+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.7
+   "seconds": 19.8
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,13 +49,13 @@
    "total_domains": 1875377,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 11.7
+   "seconds": 12.1
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 149,
-  "new_vs_ooni": 94,
+  "new_vs_ooni": 95,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -194,7 +194,7 @@
    "status": "listed",
    "last_seen": "2026-12-06",
    "category": "news",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -546,7 +546,7 @@
    "status": "listed",
    "last_seen": "2026-12-06",
    "category": "rights",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -1231,18 +1231,6 @@
    "well_known": false
   },
   {
-   "domain": "sibreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-02",
-   "rate": 0.74,
-   "measurements": 331,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "vector.im",
    "country": "RU",
    "source": "censoredplanet",
@@ -1599,6 +1587,18 @@
    "rate": 0.74,
    "measurements": 340,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "sibreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-02",
+   "rate": 0.74,
+   "measurements": 331,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
