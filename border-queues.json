@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:04:12Z",
- "checked_at": "2026-12-06T16:04:12Z",
+ "updated": "2026-12-06T16:07:28Z",
+ "checked_at": "2026-12-06T16:07:28Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -12,21 +12,21 @@
    "status": "outage",
    "note": "Ягодин → PL: 1050 вант. · 4 д 6 год"
   },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1313 вант. · 5 д 8 год"
+  },
   "chernivtsi": {
    "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "note": "Мамалига → MD: 16 вант. · 2 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 686 вант. · 6 д 1 год"
+   "note": "Орлівка → RO: 687 вант. · 6 д 1 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1314 вант. · 5 д 8 год"
   }
  },
  "queue": [
@@ -42,7 +42,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 58,
-   "trucks": 274
+   "trucks": 275
   },
   {
    "oblast": "lviv",
@@ -80,6 +80,13 @@
    "trucks": 15
   },
   {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 115,
+   "trucks": 467
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -97,8 +104,8 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 144.7,
-   "trucks": 686
+   "hours": 144.9,
+   "trucks": 687
   },
   {
    "oblast": "chernivtsi",
@@ -120,6 +127,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 1
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Мамалига",
+   "to": "MD",
+   "hours": 1.6,
+   "trucks": 16
   },
   {
    "oblast": "vinnytsia",
@@ -181,15 +195,15 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 5.6,
-   "trucks": 20
+   "hours": 4.8,
+   "trucks": 18
   },
   {
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 128,
-   "trucks": 1314
+   "trucks": 1313
   }
  ]
 }
