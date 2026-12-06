@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-06T21:42:13Z",
+ "generated_at": "2026-12-06T22:03:07Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 22, showing 1"
+   "status": "ok: kept 0 / dropped 22, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -109,24 +109,6 @@
    "en_mt": {
     "title": "‼ Russian troops attacked Nizhyn, fires broke out",
     "body": "In the morning, as a result of the enemy strike, non-residential buildings caught fire. Rescuers of the State Emergency Service quickly eliminated all sources of ignition. There was no information about casualties.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72892",
-   "title": "Орієнтовно о 09:50 через удар російського дрона по будинку у Нововоронцовці постраждав медпрацівник",
-   "body": "У 34-річного чоловіка діагностували мінно-вибухову травму та контузію. Після надання медичної допомоги потерпілому призначили амбулаторне лікування.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72892",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-06T10:01:35Z",
-   "expires_at": "2026-12-06T22:01:35Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 09:50 a medical worker was injured due to a strike by a Russian drone on a house in Novovorontsovka",
-    "body": "A 34-year-old man was diagnosed with a mine-explosive injury and a concussion. After providing medical care to the victim, outpatient treatment was prescribed.",
     "by": "m2m100"
    }
   }
