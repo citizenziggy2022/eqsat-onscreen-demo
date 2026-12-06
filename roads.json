@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T22:11:47Z",
- "checked_at": "2026-12-06T22:11:47Z",
+ "updated": "2026-12-06T22:15:30Z",
+ "checked_at": "2026-12-06T22:15:30Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 788 вант. · 7 д 1 год"
+   "note": "Рава-Руська → PL: 604 вант. · 8 д 7 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,7 +14,7 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1160 вант. · 4 д 17 год"
+   "note": "Порубне → RO: 1159 вант. · 4 д 17 год"
   },
   "odesa": {
    "status": "outage",
@@ -26,7 +26,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1251 вант. · 5 д 2 год"
+   "note": "Чоп (Тиса) → HU: 1248 вант. · 5 д 2 год"
   }
  },
  "queue": [
@@ -39,6 +39,20 @@
   },
   {
    "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 135,
+   "trucks": 1036
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 199,
+   "trucks": 604
+  },
+  {
+   "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 60,
@@ -48,8 +62,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 169,
-   "trucks": 788
+   "hours": 170,
+   "trucks": 789
   },
   {
    "oblast": "volyn",
@@ -63,21 +77,21 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 162,
-   "trucks": 578
+   "trucks": 576
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 165,
-   "trucks": 664
+   "trucks": 662
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 97,
-   "trucks": 1001
+   "trucks": 999
   },
   {
    "oblast": "volyn",
@@ -119,7 +133,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 113,
-   "trucks": 1160
+   "trucks": 1159
   },
   {
    "oblast": "chernivtsi",
@@ -210,7 +224,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 122,
-   "trucks": 1251
+   "trucks": 1248
   }
  ]
 }
