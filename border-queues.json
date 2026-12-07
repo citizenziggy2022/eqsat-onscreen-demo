@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-07T06:43:34Z",
- "checked_at": "2026-12-07T06:43:34Z",
+ "updated": "2026-12-07T06:47:08Z",
+ "checked_at": "2026-12-07T06:47:08Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
    "note": "Угринів → PL: 772 вант. · 6 д 22 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1167 вант. · 4 д 18 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1169 вант. · 4 д 18 год"
   }
  },
  "queue": [
@@ -31,21 +31,21 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 108,
-   "trucks": 948
+   "trucks": 944
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 5
+   "trucks": 6
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 158,
-   "trucks": 533
+   "hours": 157,
+   "trucks": 532
   },
   {
    "oblast": "lviv",
@@ -60,6 +60,13 @@
    "to": "PL",
    "hours": 166,
    "trucks": 772
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 110,
+   "trucks": 449
   },
   {
    "oblast": "chernivtsi",
@@ -170,22 +177,22 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 0.4,
-   "trucks": 6
+   "hours": 0.8,
+   "trucks": 7
   },
   {
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
    "hours": 67,
-   "trucks": 164
+   "trucks": 165
   },
   {
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 114,
-   "trucks": 1169
+   "trucks": 1167
   }
  ]
 }
