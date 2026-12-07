@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-07T09:53:42Z",
+ "generated_at": "2026-12-07T09:55:57Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 6, showing 2"
+   "status": "ok: kept 4 / dropped 5, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-72948",
+   "title": "До медиків по допомогу звернувся 52-річний чоловік, який близько 09:00 потрапив під удар російського дрона у…",
+   "body": "Внаслідок ворожої атаки він отримав мінно-вибухову та закриту черепно-мозкову травми, а також контузію. Потерпілий лікуватиметься амбулаторно.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/72948",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-07T09:54:47Z",
+   "expires_at": "2026-12-07T21:54:47Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 52-year-old man who was hit by a Russian drone at about 09:00 appealed to medics for help…",
+    "body": "As a result of the enemy attack, he received mine-explosive and closed craniocerebral injuries, as well as a concussion. The victim will be treated on an outpatient basis.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72947",
    "title": "Сьогодні вранці росіяни атакували з БпЛА Нововоронцовку",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Two people were injured as a result of the Russian attack on Rivnenshchyna: residential buildings and a farm building were damaged",
     "body": "At the places of impact, rescuers worked together with other emergency services. Firefighters promptly eliminated the consequences of the shelling. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-72946",
-   "title": "Користуєтесь генератором чи газовим пальником? Пам’ятайте: ці прилади вимагають суворого дотримання правил безпеки",
-   "body": "Навіть незначне порушення в експлуатації може створити смертельну загрозу для життя. У відео — правила щодо того, як захистити свою оселю від чадного газу під час відключень електроенергії. Більше корисної інформації шукайте на національній безпековій…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/72946",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-07T09:21:01Z",
-   "expires_at": "2026-12-07T21:21:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Do you use a generator or a gas burner? Remember: these devices require strict adherence to safety rules",
-    "body": "Even a minor violation in operation can create a deadly threat to life. In the video — the rules on how to protect your home from carbon monoxide during power outages. Look for more useful information on the national security…",
     "by": "m2m100"
    }
   },
