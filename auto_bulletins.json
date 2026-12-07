@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-07T11:10:20Z",
+ "generated_at": "2026-12-07T11:12:09Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 1, showing 2"
+   "status": "ok: kept 4 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82697",
+   "title": "На Вінниччині через несправність пічного опалення загинув чоловік!",
+   "body": "Трагедія сталася вночі у селі Серебринці Вендичанської громади. Загорівся приватний житловий будинок. Під час ліквідації пожежі рятувальники виявили в оселі без ознак життя 67-річного господаря. Дотримуйтеся правил пожежної безпеки в опалювальний період: не…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82697",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-07T11:10:48Z",
+   "expires_at": "2026-12-07T23:10:48Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Vinnytsia region a man died due to a malfunction of the heating system!",
+    "body": "A tragedy occurred at night in the village of Serебrynți of Vendychanska community. A private residential house caught fire. During the elimination of the fire, rescuers found in the dwelling without signs of life the 67-year-old owner. Observe the rules of fire safety during the heating period: do not…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69722",
    "title": "Ворог атакував Запоріжжя",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Two people were injured as a result of the Russian attack on Rivnenshchyna: residential buildings and a farm building were damaged",
     "body": "At the places of impact, rescuers worked together with other emergency services. Firefighters promptly eliminated the consequences of the shelling. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82687",
-   "title": "внаслідок ударів російських КАБів по приватному житловому сектору міста Ізюм, загинули 2 людини.",
-   "body": "Попередньо, постраждали щонайменше 8 людей, серед яких 3 дітей Зруйновані приватні житлові будинки, горіли конструктивні елементи будинку та легкові авто. На місцях ударів працювали оперативні підрозділи ДСНС та офіцер-рятувальник громади. Сайт • Fb • X • IG…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82687",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-07T09:02:46Z",
-   "expires_at": "2026-12-07T21:02:46Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of strikes by Russian cruise missiles on the private residential sector of the city of Izium, 2 people were killed.",
-    "body": "Previously, at least 8 people were injured, including 3 children. Private residential houses were destroyed, building structural elements and cars were on fire. Operational units of the State Emergency Service and a community rescue officer worked at the strike sites. Site • Fb • X • IG…",
     "by": "m2m100"
    }
   },
