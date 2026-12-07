@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:57:12Z",
- "checked_at": "2026-12-07T19:57:12Z",
+ "updated": "2026-12-07T20:00:29Z",
+ "checked_at": "2026-12-07T20:00:29Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,19 +14,15 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 875 вант. · 7 д 4 год"
+   "note": "Дякове → RO: 448 вант. · 4 д 14 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1064 вант. · 4 д 7 год"
+   "note": "Порубне → RO: 1062 вант. · 4 д 7 год"
   },
   "odesa": {
    "status": "ok",
    "note": "Виноградівка → MD: 4 вант. · 0 год"
-  },
-  "vinnytsia": {
-   "status": "ok",
-   "note": "Могилів-Подільський → MD: 10 вант. · 0 год"
   }
  },
  "queue": [
@@ -119,7 +115,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 103,
-   "trucks": 1064
+   "trucks": 1062
   },
   {
    "oblast": "chernivtsi",
@@ -148,13 +144,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "vinnytsia",
-   "name": "Могилів-Подільський",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 10
   },
   {
    "oblast": "odesa",
@@ -189,7 +178,7 @@
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
@@ -202,15 +191,22 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 172,
-   "trucks": 875
+   "hours": 0.0,
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
-   "name": "Ужгород",
-   "to": "SK",
-   "hours": 0.0,
-   "trucks": 0
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 13.2,
+   "trucks": 39
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 75,
+   "trucks": 172
   }
  ]
 }
