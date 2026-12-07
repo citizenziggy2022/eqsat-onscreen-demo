@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:30:31+00:00",
+ "generated": "2026-12-07T01:32:47+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2026-12-07"
    },
    "domains_tested": 868,
-   "query_errors": 1,
+   "query_errors": 2,
    "baseline_unexpected_share": {
     "RU": 0.0,
     "UA": 0.0,
@@ -21,7 +21,7 @@
     "RU": {
      "confirmed": 0,
      "likely": 77,
-     "measured": 828
+     "measured": 819
     },
     "UA": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.5
+   "seconds": 21.7
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
