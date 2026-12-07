@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-06T23:59:24Z",
+ "generated_at": "2026-12-07T00:01:11Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 0 / dropped 1, showing 0"
   },
   {
    "name": "Херсонська ОВА",
@@ -73,24 +73,6 @@
    "en_mt": {
     "title": "A 35-year-old woman was injured.",
     "body": "The enemy attacked a passenger car in the Dnipro district of Zaporizhzhia.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82666",
-   "title": "Щодня ми намагаємося жити своє звичайне життя – ходити на роботу, займатися своїми справами, повертатися…",
-   "body": "Коли ж біда приходить зовсім близько, першими біля нас з’являються рятувальники ДСНС. Звичайні люди, у яких теж є свої переживання й тривоги, але які завжди знаходять сили бути опорою для інших. Посеред диму й руїн вони здатні простими обіймами, міцним…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82666",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-06T12:00:17Z",
-   "expires_at": "2026-12-07T00:00:17Z",
-   "auto": true,
-   "en_mt": {
-    "title": "We try every day to live our ordinary life – go to work, do our own things, come back…",
-    "body": "When disaster comes very close, the first to appear near us are the rescuers of the DSNs. Ordinary people, who also have their own experiences and anxieties, but who always find the strength to be a support for others. Amidst the smoke and ruins they are able to simple hugs, strong…",
     "by": "m2m100"
    }
   }
