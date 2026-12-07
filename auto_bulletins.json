@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-07T09:21:47Z",
+ "generated_at": "2026-12-07T09:50:29Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-82694",
+   "title": "Двоє людей травмовані внаслідок російської атаки на Рівненщині: пошкоджені житлові будинки та господарська будівля",
+   "body": "На місцях влучань рятувальники працювали спільно з іншими екстреними службами. Вогнеборці оперативно ліквідували наслідки обстрілу.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82694",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-07T09:50:21Z",
+   "expires_at": "2026-12-07T21:50:21Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people were injured as a result of the Russian attack on Rivnenshchyna: residential buildings and a farm building were damaged",
+    "body": "At the impact sites, rescuers worked together with other emergency services. Firefighters promptly eliminated the consequences of the shelling.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-khersonskaODA-72946",
    "title": "Користуєтесь генератором чи газовим пальником? Пам’ятайте: ці прилади вимагають суворого дотримання правил безпеки",
    "body": "Навіть незначне порушення в експлуатації може створити смертельну загрозу для життя. У відео — правила щодо того, як захистити свою оселю від чадного газу під час відключень електроенергії. Більше корисної інформації шукайте на національній безпековій…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "as a result of strikes by Russian cruise missiles on the private residential sector of the city of Izium, 2 people were killed.",
     "body": "Previously, at least 8 people were injured, including 3 children. Private residential houses were destroyed, building structural elements and cars were on fire. Operational units of the State Emergency Service and a community rescue officer worked at the strike sites. Site • Fb • X • IG…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82682",
-   "title": "Хвостатій рятувальниці Шер із пошуково-рятувального",
-   "body": "кінологічного відділення на Житомирщині виповнилося два роки Дівчинка з допитливими очима, грайливим характером і невичерпним запасом енергії старанно опановує складну та відповідальну справу — пошук людей під завалами. Бажаємо іменинниці міцного здоров’я…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82682",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-07T07:59:41Z",
-   "expires_at": "2026-12-07T19:59:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Tailed rescuer Sher from the search and rescue",
-    "body": "The cynological department in Zhytomyr region is two years old. A girl with inquisitive eyes, playful character and inexhaustible energy is diligently mastering the complex and responsible task - searching for people under the rubble. We wish the birthday girl strong health…",
     "by": "m2m100"
    }
   },
