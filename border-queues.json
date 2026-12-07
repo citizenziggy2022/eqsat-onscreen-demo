@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T06:53:48Z",
- "checked_at": "2026-12-07T06:53:48Z",
+ "updated": "2026-12-07T06:57:07Z",
+ "checked_at": "2026-12-07T06:57:07Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 771 вант. · 6 д 21 год"
+   "note": "Угринів → PL: 772 вант. · 6 д 22 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1164 вант. · 4 д 17 год"
+   "note": "Дякове → RO: 444 вант. · 4 д 13 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -28,10 +28,17 @@
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 4
+  },
+  {
+   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 107,
-   "trucks": 938
+   "trucks": 939
   },
   {
    "oblast": "lviv",
@@ -58,15 +65,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 165,
-   "trucks": 771
+   "hours": 166,
+   "trucks": 772
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 110,
-   "trucks": 445
+   "hours": 109,
+   "trucks": 444
   },
   {
    "oblast": "chernivtsi",
@@ -186,13 +193,6 @@
    "to": "HU",
    "hours": 67,
    "trucks": 164
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Чоп (Тиса)",
-   "to": "HU",
-   "hours": 113,
-   "trucks": 1164
   }
  ]
 }
