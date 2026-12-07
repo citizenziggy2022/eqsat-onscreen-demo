@@ -1,10 +1,9 @@
 {
- "fetched_at": "2026-12-07T22:05:26Z",
+ "fetched_at": "2026-12-07T22:11:03Z",
  "updated_at": "2026-12-07T21:50:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [
-  "donetsk",
   "ivano"
  ],
  "regions": {
@@ -298,16 +297,12 @@
      "score": 100
     }
    },
-   "level": "critical",
-   "since": 1796677800,
-   "critical_sources": [
-    "ping-slash24"
-   ],
+   "level": "normal",
    "alerts": {
     "ping-slash24": {
-     "level": "critical",
-     "time": 1796677800,
-     "value": 450,
+     "level": "normal",
+     "time": 1796680800,
+     "value": 467,
      "history": 565
     }
    }
