@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T20:37:46Z",
- "checked_at": "2026-12-07T20:41:23Z",
+ "updated": "2026-12-07T20:44:43Z",
+ "checked_at": "2026-12-07T20:44:43Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,23 +10,23 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 850 вант. · 8 д 4 год"
+   "note": "Устилуг → PL: 848 вант. · 8 д 4 год"
   },
   "zakarpattia": {
    "status": "outage",
    "note": "Дякове → RO: 449 вант. · 4 д 15 год"
   },
   "chernivtsi": {
-   "status": "outage",
-   "note": "Порубне → RO: 1052 вант. · 4 д 5 год"
+   "status": "ok",
+   "note": "Мамалига → MD: 12 вант. · 1 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 656 вант. · 5 д 19 год"
+   "note": "Орлівка → RO: 653 вант. · 5 д 18 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 5 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 4 вант. · 0 год"
   }
  },
  "queue": [
@@ -34,8 +34,8 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 104,
-   "trucks": 915
+   "hours": 103,
+   "trucks": 913
   },
   {
    "oblast": "lviv",
@@ -49,7 +49,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 160,
-   "trucks": 543
+   "trucks": 542
   },
   {
    "oblast": "lviv",
@@ -77,7 +77,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 196,
-   "trucks": 850
+   "trucks": 848
   },
   {
    "oblast": "lviv",
@@ -97,8 +97,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 86,
-   "trucks": 894
+   "hours": 85,
+   "trucks": 889
   },
   {
    "oblast": "volyn",
@@ -122,32 +122,11 @@
    "trucks": 0
   },
   {
-   "oblast": "chernivtsi",
-   "name": "Красноїльськ",
-   "to": "RO",
-   "hours": 0.0,
-   "trucks": 1
-  },
-  {
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 139,
-   "trucks": 656
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 101,
-   "trucks": 1052
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 3.7,
-   "trucks": 23
+   "hours": 138,
+   "trucks": 653
   },
   {
    "oblast": "chernivtsi",
@@ -174,15 +153,15 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 0.8,
-   "trucks": 13
+   "hours": 0.5,
+   "trucks": 12
   },
   {
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 5
+   "trucks": 4
   },
   {
    "oblast": "odesa",
@@ -221,6 +200,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 0.3,
+   "trucks": 11
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -239,7 +225,20 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 11.6,
+   "trucks": 35
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 75,
+   "trucks": 172
   }
- ],
- "error": "HTTPSConnectionPool(host='back.echerha.gov.ua', port=443): Read timed out. (read timeout=20)"
+ ]
 }
