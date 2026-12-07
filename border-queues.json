@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T15:11:17Z",
- "checked_at": "2026-12-07T15:15:13Z",
+ "updated": "2026-12-07T15:21:38Z",
+ "checked_at": "2026-12-07T15:21:38Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 449 вант. · 4 д 14 год"
+   "note": "Дякове → RO: 453 вант. · 4 д 16 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1046 вант. · 4 д 6 год"
+   "note": "Порубне → RO: 1043 вант. · 4 д 6 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 651 вант. · 5 д 18 год"
+   "note": "Орлівка → RO: 653 вант. · 5 д 18 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -35,7 +35,7 @@
    "name": "Грушів",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "lviv",
@@ -49,7 +49,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 164,
-   "trucks": 554
+   "trucks": 553
   },
   {
    "oblast": "lviv",
@@ -63,7 +63,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 60,
-   "trucks": 284
+   "trucks": 285
   },
   {
    "oblast": "lviv",
@@ -77,14 +77,21 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 160,
-   "trucks": 572
+   "trucks": 570
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 175,
-   "trucks": 704
+   "trucks": 703
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 84,
+   "trucks": 876
   },
   {
    "oblast": "volyn",
@@ -104,8 +111,8 @@
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 110,
-   "trucks": 449
+   "hours": 112,
+   "trucks": 453
   },
   {
    "oblast": "chernivtsi",
@@ -126,21 +133,21 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 138,
-   "trucks": 651
+   "trucks": 653
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 102,
-   "trucks": 1046
+   "trucks": 1043
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.7,
-   "trucks": 10
+   "hours": 1.2,
+   "trucks": 12
   },
   {
    "oblast": "chernivtsi",
@@ -210,7 +217,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -233,6 +240,5 @@
    "hours": 0.0,
    "trucks": 0
   }
- ],
- "error": "HTTPSConnectionPool(host='back.echerha.gov.ua', port=443): Read timed out. (read timeout=20)"
+ ]
 }
