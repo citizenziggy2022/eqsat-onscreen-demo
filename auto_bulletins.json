@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-07T07:35:03Z",
+ "generated_at": "2026-12-07T08:00:22Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 0 / dropped 1, showing 0"
+   "status": "ok: kept 1 / dropped 1, showing 1"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82682",
+   "title": "Хвостатій рятувальниці Шер із пошуково-рятувального",
+   "body": "кінологічного відділення на Житомирщині виповнилося два роки Дівчинка з допитливими очима, грайливим характером і невичерпним запасом енергії старанно опановує складну та відповідальну справу — пошук людей під завалами. Бажаємо іменинниці міцного здоров’я…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82682",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-07T07:59:41Z",
+   "expires_at": "2026-12-07T19:59:41Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Tailed rescuer Sher from the search and rescue",
+    "body": "The cynological department in Zhytomyr region is two years old. A girl with inquisitive eyes, playful character and inexhaustible energy is diligently mastering the complex and responsible task - searching for people under the rubble. We wish the birthday girl strong health…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-72931",
    "title": "До лікарні звернувся 89-річний чоловік, який постраждав внаслідок російської дронової атаки на Дніпровський…",
