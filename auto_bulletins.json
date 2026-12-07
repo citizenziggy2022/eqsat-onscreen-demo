@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-07T22:54:02Z",
+ "generated_at": "2026-12-07T23:02:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 10, showing 2"
+   "status": "ok: kept 1 / dropped 10, showing 1"
   },
   {
    "name": "Донецька ОВА",
@@ -127,24 +127,6 @@
    "en_mt": {
     "title": "During the week, units of the DSNS defused over 300 explosive objects in Kharkiv region",
     "body": "About this during a briefing at the Official Media Center of KhOVA, the spokesman of the Main Directorate of the State Emergency Service of Ukraine in the Kharkiv region, Yevhen Vasylenko, reported. Since February 2022, pyrotechnicians of the State Emergency Service have inspected 16,179 hectares of territories, including 6,889 hectares of agricultural land, 4,911 kilometers…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69722",
-   "title": "Ворог атакував Запоріжжя",
-   "body": "У Вознесенівському районі поранено двох жінок. Медики надають усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69722",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-07T11:01:13Z",
-   "expires_at": "2026-12-07T23:01:13Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy attacked Zaporizhzhia",
-    "body": "In the Voynezensky district two women were injured. Medics are providing all necessary assistance.",
     "by": "m2m100"
    }
   }
