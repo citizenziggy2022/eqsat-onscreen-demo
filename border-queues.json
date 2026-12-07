@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T21:04:54Z",
- "checked_at": "2026-12-07T21:04:54Z",
+ "updated": "2026-12-07T21:08:04Z",
+ "checked_at": "2026-12-07T21:08:04Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -17,8 +17,8 @@
    "note": "Дякове → RO: 447 вант. · 4 д 14 год"
   },
   "chernivtsi": {
-   "status": "outage",
-   "note": "Порубне → RO: 1050 вант. · 4 д 5 год"
+   "status": "ok",
+   "note": "Мамалига → MD: 11 вант. · 0 год"
   },
   "odesa": {
    "status": "ok",
@@ -26,10 +26,24 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 5.8,
+   "trucks": 33
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 104,
+   "trucks": 915
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -90,7 +104,7 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 0.2,
+   "hours": 0.0,
    "trucks": 9
   },
   {
@@ -106,13 +120,6 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 101,
-   "trucks": 1050
   },
   {
    "oblast": "chernivtsi",
@@ -147,7 +154,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
