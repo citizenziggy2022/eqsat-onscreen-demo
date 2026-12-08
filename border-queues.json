@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-08T07:40:35Z",
- "checked_at": "2026-12-08T07:40:35Z",
+ "updated": "2026-12-08T07:43:43Z",
+ "checked_at": "2026-12-08T07:43:43Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 793 вант. · 7 д 15 год"
+   "note": "Угринів → PL: 794 вант. · 7 д 16 год"
   },
   "volyn": {
    "status": "outage",
    "note": "Ягодин → PL: 679 вант. · 8 д 18 год"
   },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1185 вант. · 4 д 20 год"
+  },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 953 вант. · 3 д 21 год"
+   "note": "Порубне → RO: 951 вант. · 3 д 20 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 617 вант. · 5 д 11 год"
+   "note": "Орлівка → RO: 616 вант. · 5 д 11 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1187 вант. · 4 д 20 год"
   }
  },
  "queue": [
@@ -62,15 +62,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 183,
-   "trucks": 793
+   "hours": 184,
+   "trucks": 794
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 155,
-   "trucks": 551
+   "trucks": 550
   },
   {
    "oblast": "lviv",
@@ -94,6 +94,13 @@
    "trucks": 679
   },
   {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 104,
+   "trucks": 425
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -105,20 +112,20 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 131,
-   "trucks": 617
+   "trucks": 616
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 93,
-   "trucks": 953
+   "hours": 92,
+   "trucks": 951
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 3.5,
+   "hours": 3.7,
    "trucks": 23
   },
   {
@@ -133,7 +140,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 6
+   "trucks": 7
   },
   {
    "oblast": "odesa",
@@ -202,15 +209,15 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 2.4,
-   "trucks": 11
+   "hours": 2,
+   "trucks": 10
   },
   {
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 116,
-   "trucks": 1187
+   "trucks": 1185
   }
  ]
 }
