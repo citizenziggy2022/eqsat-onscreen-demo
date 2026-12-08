@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-08T12:11:46Z",
+ "generated_at": "2026-12-08T12:16:38Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 2 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -77,24 +77,6 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-82727",
-   "title": "російські окупанти завдали удару по багатоквартирному житловому будинку, 8 людей постраждали, з них 1 дитина",
-   "body": "Надзвичайники врятували 8 мешканців будинку. Виникла пожежа. На місці працювали підрозділи ДСНС Полтавщини. Інформація уточнюється. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82727",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-08T08:34:54Z",
-   "expires_at": "2026-12-08T20:34:54Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russian occupiers struck a multi-apartment residential building, 8 people were injured, including 1 child",
-    "body": "Rescuers saved 8 residents of the house. A fire broke out. Units of the State Emergency Service of Poltavshchyna worked at the scene. The information is being clarified. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-zoda_gov_ua-69741",
    "title": "Поранено жінку у Вознесенівському районі Запоріжжя",
    "body": "Медики надають усю необхідну допомогу.",
@@ -109,6 +91,24 @@
    "en_mt": {
     "title": "A woman was injured in the Voynezensky district of Zaporizhzhia",
     "body": "Medics provide all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-82726",
+   "title": "\"Якщо міна не вибухнула одразу, вона безпечна?\"",
+   "body": "Як гадаєш, це правда чи смертельно небезпечний міф? Деякі вибухонебезпечні предмети можуть не спрацювати одразу через пошкодження або несправність механізму. Але це не робить їх менш небезпечними — навіть незначний рух може призвести до трагедії. Дивись…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82726",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-08T08:02:00Z",
+   "expires_at": "2026-12-08T20:02:00Z",
+   "auto": true,
+   "en_mt": {
+    "title": "If the mine did not explode immediately, is it safe?",
+    "body": "What do you think, is this true or a mortally dangerous myth? Some explosive objects may not work immediately due to damage or a malfunction of the mechanism. But this does not make them less dangerous — even a slight movement can lead to tragedy. Look…",
     "by": "m2m100"
    }
   },
