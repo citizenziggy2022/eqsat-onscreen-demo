@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T21:11:43Z",
- "checked_at": "2026-12-08T21:11:43Z",
+ "updated": "2026-12-08T21:14:57Z",
+ "checked_at": "2026-12-08T21:14:57Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 804 вант. · 7 д 17 год"
+   "note": "Угринів → PL: 802 вант. · 7 д 17 год"
   },
   "volyn": {
    "status": "outage",
@@ -22,7 +22,7 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Рені → MD: 32 вант. · 6 год"
+   "note": "Виноградівка → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -51,8 +51,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
+   "hours": 47,
+   "trucks": 222
+  },
+  {
+   "oblast": "lviv",
+   "name": "Угринів",
+   "to": "PL",
    "hours": 185,
-   "trucks": 804
+   "trucks": 802
   },
   {
    "oblast": "lviv",
@@ -73,14 +80,14 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 201,
-   "trucks": 1756
+   "trucks": 1755
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 15
+   "trucks": 12
   },
   {
    "oblast": "volyn",
@@ -135,13 +142,6 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 5.9,
-   "trucks": 32
-  },
-  {
-   "oblast": "odesa",
-   "name": "Рені",
-   "to": "MD",
    "hours": 0.0,
    "trucks": 0
   },
@@ -168,6 +168,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 7
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -186,6 +193,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 6.4,
+   "trucks": 22
   }
  ]
 }
