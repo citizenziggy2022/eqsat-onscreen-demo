@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-08T03:53:07Z",
+ "generated_at": "2026-12-08T04:12:48Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 0 / dropped 1, showing 0"
   },
   {
    "name": "Херсонська ОВА",
@@ -55,24 +55,6 @@
    "en_mt": {
     "title": "The enemy attacked the Kosmichnyi district of Zaporizhzhia",
     "body": "Two people were injured. They are being provided with all necessary medical assistance. As a result of the strike residential buildings were damaged and destroyed.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82713",
-   "title": "‼Майже всі регіони України цього тижня були під ударами росіян.",
-   "body": "Київщина, Харківщина, Сумщина, Вінниччина, Одещина, Полтавщина та інші області. Після кожної атаки рятувальники розбирали завали, гасили пожежі, шукали людей і допомагали тим, хто опинився в небезпеці. Попри загрозу повторних ударів, втому та надскладні…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82713",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-07T16:11:52Z",
-   "expires_at": "2026-12-08T04:11:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼Almost all regions of Ukraine were under Russian strikes this week.",
-    "body": "Kyivshchyna, Kharkivshchyna, Sumschyna, Vinnychchyna, Odeschyna, Poltavshchyna and other regions. After each attack, rescuers cleared the rubble, extinguished fires, searched for people and helped those who found themselves in danger. Despite the threat of repeated strikes, fatigue and extremely difficult…",
     "by": "m2m100"
    }
   }
