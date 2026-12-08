@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T08:33:45Z",
- "checked_at": "2026-12-08T08:37:09Z",
+ "updated": "2026-12-08T08:40:45Z",
+ "checked_at": "2026-12-08T08:40:45Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,11 +10,11 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 812 вант. · 3 д 6 год"
+   "note": "Ягодин → PL: 813 вант. · 3 д 6 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 421 вант. · 4 д 7 год"
+   "note": "Дякове → RO: 422 вант. · 4 д 7 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -22,7 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 613 вант. · 5 д 10 год"
+   "note": "Орлівка → RO: 612 вант. · 5 д 10 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -63,28 +63,28 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 155,
-   "trucks": 551
+   "trucks": 552
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 179,
-   "trucks": 721
+   "hours": 180,
+   "trucks": 722
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 78,
-   "trucks": 812
+   "trucks": 813
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 103,
-   "trucks": 421
+   "trucks": 422
   },
   {
    "oblast": "chernivtsi",
@@ -98,7 +98,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 130,
-   "trucks": 613
+   "trucks": 612
   },
   {
    "oblast": "chernivtsi",
@@ -106,13 +106,6 @@
    "to": "RO",
    "hours": 91,
    "trucks": 937
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 3.7,
-   "trucks": 24
   },
   {
    "oblast": "chernivtsi",
@@ -141,6 +134,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 1.1,
+   "trucks": 14
   },
   {
    "oblast": "odesa",
@@ -198,6 +198,5 @@
    "hours": 0.0,
    "trucks": 0
   }
- ],
- "error": "HTTPSConnectionPool(host='back.echerha.gov.ua', port=443): Read timed out. (read timeout=20)"
+ ]
 }
