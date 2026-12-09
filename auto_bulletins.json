@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-09T10:54:10Z",
+ "generated_at": "2026-12-09T11:07:01Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 4 / dropped 4, showing 2"
+   "status": "ok: kept 5 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69771",
+   "title": "Ворог атакував Вознесенівський район Запоріжжя",
+   "body": "Поранено одну людину.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69771",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-09T11:05:46Z",
+   "expires_at": "2026-12-09T23:05:46Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Voznesenivskyi district of Zaporizhzhia",
+    "body": "One person was injured.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-luhanskaVTSA-39880",
    "title": "СТАН ЕНЕРГОСИСТЕМИ",
@@ -181,24 +199,6 @@
    "en_mt": {
     "title": "Another group of children from Donetsk Oblast has already started their vacation at the \"Planet of Health\" facility in Lviv Oblast within…",
     "body": "Days here are filled with movement, communication and creativity. Children actively play, get acquainted, find new friends, share emotions and prepare creative performances. Each day gives them new discoveries, positive impressions and the opportunity to express themselves. For children who…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69763",
-   "title": "Вночі Запорізьку область засипало снігом. Комунальники одразу взялися до роботи",
-   "body": "Вже о шостій ранку на дорогах області працювали 65 одиниць спецтехніки, з них 43 – у Запоріжжі. Роботи тривають. Дякую всім, хто з ночі працює, аби зробити наші дороги безпечнішими. Прошу водіїв бути особливо уважними за кермом, дотримуватися безпечної…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69763",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-09T06:57:00Z",
-   "expires_at": "2026-12-09T18:57:00Z",
-   "auto": true,
-   "en_mt": {
-    "title": "At night the Zaporizhzhia region was covered with snow. Communal services immediately got to work",
-    "body": "Already at 6 am 65 units of special equipment were working on the roads of the region, 43 of them in Zaporizhzhia. The work is ongoing. I thank everyone who has been working since night to make our roads safer. I ask drivers to be especially careful behind the wheel, to follow safe…",
     "by": "m2m100"
    }
   }
