@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T17:16:10Z",
- "checked_at": "2026-12-09T17:16:10Z",
+ "updated": "2026-12-09T17:19:40Z",
+ "checked_at": "2026-12-09T17:19:40Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 742 вант. · 7 д 16 год"
+   "note": "Шегині → PL: 741 вант. · 7 д 16 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1291 вант. · 5 д 6 год"
+   "note": "Ягодин → PL: 1288 вант. · 5 д 6 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 994 вант. · 8 д 4 год"
+   "note": "Дякове → RO: 561 вант. · 6 д 4 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -26,6 +26,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 166,
+   "trucks": 1442
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -45,13 +52,13 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 152,
-   "trucks": 1319
+   "trucks": 1322
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 180,
+   "hours": 179,
    "trucks": 551
   },
   {
@@ -65,7 +72,7 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 180,
+   "hours": 179,
    "trucks": 775
   },
   {
@@ -73,7 +80,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 27,
-   "trucks": 99
+   "trucks": 100
   },
   {
    "oblast": "lviv",
@@ -87,14 +94,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 184,
-   "trucks": 742
+   "trucks": 741
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 126,
-   "trucks": 1291
+   "trucks": 1288
   },
   {
    "oblast": "zakarpattia",
@@ -143,7 +150,7 @@
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 5
+   "trucks": 7
   },
   {
    "oblast": "odesa",
@@ -186,13 +193,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Ужгород",
-   "to": "SK",
-   "hours": 196,
-   "trucks": 994
   },
   {
    "oblast": "zakarpattia",
