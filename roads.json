@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09T05:30:50Z",
- "checked_at": "2026-12-09T05:30:50Z",
+ "updated": "2026-12-09T05:34:01Z",
+ "checked_at": "2026-12-09T05:34:01Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 786 вант. · 7 д 14 год"
+   "note": "Угринів → PL: 784 вант. · 7 д 14 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 101 вант. · 1 д 3 год"
+   "status": "outage",
+   "note": "Устилуг → PL: 800 вант. · 7 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -21,8 +21,8 @@
    "note": "Орлівка → RO: 587 вант. · 5 д 5 год"
   },
   "zakarpattia": {
-   "status": "limited",
-   "note": "Лужанка → HU: 145 вант. · 2 д 15 год"
+   "status": "ok",
+   "note": "Лужанка → HU: 18 вант. · 5 год"
   }
  },
  "queue": [
@@ -31,35 +31,35 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 40,
-   "trucks": 191
+   "trucks": 190
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 182,
-   "trucks": 786
+   "trucks": 784
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 27,
-   "trucks": 101
+   "hours": 184,
+   "trucks": 800
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 153,
-   "trucks": 578
+   "trucks": 579
   },
   {
    "oblast": "lviv",
@@ -172,13 +172,6 @@
    "to": "HU",
    "hours": 5.2,
    "trucks": 18
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 63,
-   "trucks": 145
   }
  ]
 }
