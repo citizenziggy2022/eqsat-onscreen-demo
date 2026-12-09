@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T22:33:22Z",
- "checked_at": "2026-12-09T22:33:22Z",
+ "updated": "2026-12-09T22:36:37Z",
+ "checked_at": "2026-12-09T22:36:37Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,12 +9,12 @@
    "note": "Шегині → PL: 739 вант. · 7 д 15 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 109 вант. · 1 д 6 год"
+   "status": "outage",
+   "note": "Устилуг → PL: 833 вант. · 7 д 23 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1693 вант. · 6 д 23 год"
+   "note": "Чоп (Тиса) → HU: 1690 вант. · 6 д 23 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,7 +22,7 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Виноградівка → MD: 2 вант. · 0 год"
+   "note": "Старокозаче → MD: 26 вант. · 5 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -48,7 +48,7 @@
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 178,
+   "hours": 177,
    "trucks": 550
   },
   {
@@ -69,8 +69,15 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 30,
-   "trucks": 109
+   "hours": 29,
+   "trucks": 106
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 191,
+   "trucks": 833
   },
   {
    "oblast": "lviv",
@@ -165,6 +172,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 4.8,
+   "trucks": 26
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -182,7 +196,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 167,
-   "trucks": 1693
+   "trucks": 1690
   }
  ]
 }
