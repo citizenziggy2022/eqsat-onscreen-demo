@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:23:41+00:00",
+ "generated": "2026-12-09T03:26:24+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 829
+     "measured": 828
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 17.2
+   "seconds": 17.5
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,13 +49,13 @@
    "total_domains": 1884548,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 16.4
+   "seconds": 15.2
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 148,
-  "new_vs_ooni": 95,
+  "new_vs_ooni": 96,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -991,6 +991,18 @@
    "well_known": false
   },
   {
+   "domain": "azatliq.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-06",
+   "rate": 0.76,
+   "measurements": 334,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "bitmask.net",
    "country": "RU",
    "source": "censoredplanet",
@@ -1504,18 +1516,6 @@
    "measurements": 252,
    "category": "anon",
    "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "azatliq.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-06",
-   "rate": 0.76,
-   "measurements": 334,
-   "category": "news",
-   "new_vs_ooni": false,
    "well_known": false
   },
   {
