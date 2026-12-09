@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-09T01:58:49Z",
+ "generated_at": "2026-12-09T02:06:43Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 27, showing 1"
+   "status": "ok: kept 2 / dropped 30, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -73,6 +73,24 @@
    "en_mt": {
     "title": "Rescuers eliminated the consequences of enemy shelling",
     "body": "This evening the enemy hit the central part of Kropivnitsky. As a result of the strike, a fire broke out and there is damage to buildings. Rescuers extinguished the flames. Psychologists of the Rescue Service provided assistance to citizens who needed it. Fortunately, it ended…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-73107",
+   "title": "Україна залучила понад 5,5 млрд грн на будівництво цивільних укриттів у громадах",
+   "body": "Таких домовленостей досягли за підсумками роботи Президента України Володимира Зеленського у Фінляндії та саміту Коаліції укриттів, який відбувся за участі Прем’єр-міністра Петтері Орпо. До Коаліції вже увійшли 25 учасників. Фінансові внески та проєктну…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73107",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-08T18:01:48Z",
+   "expires_at": "2026-12-09T06:01:48Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Ukraine has attracted over 5.5 billion hryvnias for the construction of civil shelters in communities",
+    "body": "Such agreements were reached following the results of the work of the President of Ukraine Volodymyr Zelensky in Finland and the Shelter Coalition summit, which was attended by Prime Minister Petteri Orpo. The Coalition already has 25 participants. Financial contributions and project…",
     "by": "m2m100"
    }
   },
