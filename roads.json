@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T21:34:02Z",
- "checked_at": "2026-12-09T21:34:02Z",
+ "updated": "2026-12-09T21:37:33Z",
+ "checked_at": "2026-12-09T21:37:33Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 740 вант. · 7 д 16 год"
+   "note": "Шегині → PL: 741 вант. · 7 д 16 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,11 +14,11 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1277 вант. · 5 д 5 год"
+   "note": "Порубне → RO: 1272 вант. · 5 д 4 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Старокозаче → MD: 32 вант. · 7 год"
+   "note": "Старокозаче → MD: 29 вант. · 6 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "zakarpattia": {
    "status": "limited",
-   "note": "Лужанка → HU: 112 вант. · 1 д 23 год"
+   "note": "Лужанка → HU: 40 вант. · 14 год"
   }
  },
  "queue": [
@@ -35,7 +35,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 166,
-   "trucks": 1446
+   "trucks": 1445
   },
   {
    "oblast": "lviv",
@@ -91,7 +91,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 184,
-   "trucks": 740
+   "trucks": 741
   },
   {
    "oblast": "volyn",
@@ -99,6 +99,13 @@
    "to": "PL",
    "hours": 201,
    "trucks": 1749
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 8
   },
   {
    "oblast": "chernivtsi",
@@ -111,15 +118,15 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 125,
-   "trucks": 1277
+   "hours": 124,
+   "trucks": 1272
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 1.2,
-   "trucks": 14
+   "hours": 0.7,
+   "trucks": 12
   },
   {
    "oblast": "chernivtsi",
@@ -146,8 +153,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 7.7,
-   "trucks": 37
+   "hours": 6.5,
+   "trucks": 34
   },
   {
    "oblast": "vinnytsia",
@@ -188,8 +195,8 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 6.6,
-   "trucks": 32
+   "hours": 6,
+   "trucks": 29
   },
   {
    "oblast": "odesa",
@@ -203,21 +210,14 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 14.4,
-   "trucks": 41
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 47,
-   "trucks": 112
+   "hours": 14,
+   "trucks": 40
   }
  ]
 }
