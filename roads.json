@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T06:56:09Z",
- "checked_at": "2026-12-09T06:59:24Z",
+ "updated": "2026-12-09T07:02:43Z",
+ "checked_at": "2026-12-09T07:02:43Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 787 вант. · 7 д 14 год"
+   "note": "Угринів → PL: 788 вант. · 7 д 14 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 804 вант. · 7 д 17 год"
+   "note": "Устилуг → PL: 803 вант. · 7 д 16 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1458 вант. · 5 д 23 год"
+   "note": "Чоп (Тиса) → HU: 1454 вант. · 5 д 23 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,11 +22,11 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 581 вант. · 5 д 3 год"
+   "note": "Орлівка → RO: 580 вант. · 5 д 3 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -35,14 +35,14 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 2
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 182,
-   "trucks": 787
+   "trucks": 788
   },
   {
    "oblast": "volyn",
@@ -55,15 +55,22 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 185,
-   "trucks": 804
+   "hours": 184,
+   "trucks": 803
+  },
+  {
+   "oblast": "lviv",
+   "name": "Шегині",
+   "to": "PL",
+   "hours": 153,
+   "trucks": 579
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 180,
-   "trucks": 725
+   "trucks": 724
   },
   {
    "oblast": "zakarpattia",
@@ -84,7 +91,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 123,
-   "trucks": 581
+   "trucks": 580
   },
   {
    "oblast": "chernivtsi",
@@ -98,7 +105,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -112,14 +119,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Рені",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 10
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -151,13 +151,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 0.3,
-   "trucks": 5
-  },
-  {
-   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -182,8 +175,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 143,
-   "trucks": 1458
+   "trucks": 1454
   }
- ],
- "error": "500 Server Error: Internal Server Error for url: https://back.echerha.gov.ua/api/v5/workload/1"
+ ]
 }
