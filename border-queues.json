@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T19:52:52Z",
- "checked_at": "2026-12-09T19:52:52Z",
+ "updated": "2026-12-09T19:56:38Z",
+ "checked_at": "2026-12-09T19:56:38Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,12 +9,12 @@
    "note": "Шегині → PL: 744 вант. · 7 д 17 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 109 вант. · 1 д 6 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 1750 вант. · 8 д 9 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 565 вант. · 6 д 5 год"
+   "note": "Дякове → RO: 564 вант. · 6 д 5 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -23,26 +23,15 @@
   "odesa": {
    "status": "ok",
    "note": "Виноградівка → MD: 1 вант. · 0 год"
-  },
-  "vinnytsia": {
-   "status": "ok",
-   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
   }
  },
  "queue": [
   {
    "oblast": "lviv",
-   "name": "Грушів",
-   "to": "PL",
-   "hours": 9.3,
-   "trucks": 48
-  },
-  {
-   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 166,
-   "trucks": 1450
+   "trucks": 1446
   },
   {
    "oblast": "lviv",
@@ -76,7 +65,7 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 30,
+   "hours": 29,
    "trucks": 109
   },
   {
@@ -94,11 +83,25 @@
    "trucks": 744
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 201,
+   "trucks": 1750
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 16
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 149,
-   "trucks": 565
+   "trucks": 564
   },
   {
    "oblast": "chernivtsi",
@@ -106,6 +109,13 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Красноїльськ",
+   "to": "RO",
+   "hours": 0.0,
+   "trucks": 7
   },
   {
    "oblast": "chernivtsi",
@@ -119,7 +129,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -134,13 +144,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "vinnytsia",
-   "name": "Могилів-Подільський",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 3
   },
   {
    "oblast": "odesa",
