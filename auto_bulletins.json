@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-09T21:30:44Z",
+ "generated_at": "2026-12-09T21:31:58Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 14, showing 2"
+   "status": "ok: kept 1 / dropped 14, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -145,24 +145,6 @@
    "en_mt": {
     "title": "STATE OF THE ENERGY SYSTEM",
     "body": "Daily attacks by the enemy on energy infrastructure facilities continue. As a result of the shelling, as of the morning, some consumers are left without electricity in Dnipropetrovsk, Donetsk, Zaporizhzhia, Rivne, Sumy, Kharkiv and Chernivtsi regions. Due to…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73159",
-   "title": "Харківський національний університет Повітряних Сил імені Івана Кожедуба запрошує на навчання",
-   "body": "Провідний військовий навчальний заклад країни готує офіцерів та фахівців для Міністерства оборони, Нацгвардії, СБУ, ДСНС та ДПСУ. Підготовка здійснюється за широким спектром спеціальностей на профільних факультетах: Льотний факультет Інженерно-авіаційний…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73159",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-09T09:30:52Z",
-   "expires_at": "2026-12-09T21:30:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Kharkiv National University of the Air Force named after Ivan Kozhedub invites to study",
-    "body": "The country's leading military educational institution trains officers and specialists for the Ministry of Defence, National Guard, SBU, DSNs and DPSU. Training is carried out in a wide range of specialties at profile faculties: Flight Faculty Engineering and Aviation…",
     "by": "m2m100"
    }
   }
