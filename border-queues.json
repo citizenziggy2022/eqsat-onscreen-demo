@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T05:37:08Z",
- "checked_at": "2026-12-09T05:37:08Z",
+ "updated": "2026-12-09T05:40:22Z",
+ "checked_at": "2026-12-09T05:40:22Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1725 вант. · 8 д 5 год"
+   "note": "Устилуг → PL: 795 вант. · 7 д 14 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,11 +18,11 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 587 вант. · 5 д 5 год"
+   "note": "Орлівка → RO: 585 вант. · 5 д 4 год"
   },
   "zakarpattia": {
    "status": "ok",
-   "note": "Лужанка → HU: 18 вант. · 5 год"
+   "note": "Малий Березний → SK: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -31,7 +31,21 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 136,
+   "trucks": 1190
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 180,
+   "trucks": 546
   },
   {
    "oblast": "lviv",
@@ -51,8 +65,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 183,
-   "trucks": 796
+   "hours": 182,
+   "trucks": 795
   },
   {
    "oblast": "lviv",
@@ -69,13 +83,6 @@
    "trucks": 718
   },
   {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 197,
-   "trucks": 1725
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -86,8 +93,8 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 125,
-   "trucks": 587
+   "hours": 124,
+   "trucks": 585
   },
   {
    "oblast": "chernivtsi",
@@ -157,7 +164,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
@@ -165,13 +172,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 5.2,
-   "trucks": 18
   }
  ]
 }
