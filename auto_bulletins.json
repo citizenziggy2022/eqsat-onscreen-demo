@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-09T05:21:02Z",
+ "generated_at": "2026-12-09T05:39:15Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 0, showing 1"
+   "status": "ok: kept 2 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82784",
+   "title": "внаслідок російської атаки постраждали двоє людей",
+   "body": "Пізно ввечері ворог повторно атакував цивільну інфраструктуру Кропивницького. Внаслідок удару виникла пожежа господарської споруди, пошкоджено прилеглі житлові будинки. Рятувальники ліквідували пожежу. Психологи ДСНС надали допомогу громадянам, які її…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82784",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-09T05:37:28Z",
+   "expires_at": "2026-12-09T17:37:28Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian attack two people were injured",
+    "body": "Late in the evening the enemy again attacked the civilian infrastructure of Kropyvnytskyi. As a result of the strike a fire broke out in a non-residential building, adjacent residential houses were damaged. Rescuers extinguished the fire. Psychologists of the SES provided assistance to citizens who needed it…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69762",
    "title": "Ворог атакував Заводський район Запоріжжя.",
