@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:35:49Z",
- "checked_at": "2026-12-09T06:35:49Z",
+ "updated": "2026-12-09T06:39:02Z",
+ "checked_at": "2026-12-09T06:39:02Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 797 вант. · 7 д 15 год"
+   "note": "Устилуг → PL: 800 вант. · 7 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,15 +18,15 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 581 вант. · 5 д 3 год"
+   "note": "Орлівка → RO: 580 вант. · 5 д 3 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 2 вант. · 0 год"
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1471 вант. · 6 д 1 год"
   }
  },
  "queue": [
@@ -34,8 +34,8 @@
    "oblast": "lviv",
    "name": "Грушів",
    "to": "PL",
-   "hours": 9.8,
-   "trucks": 51
+   "hours": 8.7,
+   "trucks": 46
   },
   {
    "oblast": "lviv",
@@ -48,8 +48,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 39,
-   "trucks": 187
+   "hours": 38,
+   "trucks": 185
   },
   {
    "oblast": "lviv",
@@ -69,8 +69,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 183,
-   "trucks": 797
+   "hours": 184,
+   "trucks": 800
   },
   {
    "oblast": "chernivtsi",
@@ -84,7 +84,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 123,
-   "trucks": 581
+   "trucks": 580
   },
   {
    "oblast": "chernivtsi",
@@ -144,6 +144,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 0.8,
+   "trucks": 5
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -162,6 +169,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 145,
+   "trucks": 1471
   }
  ]
 }
