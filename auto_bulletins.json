@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T14:48:15Z",
+ "generated_at": "2026-12-10T14:51:28Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 7 / dropped 1, showing 2"
+   "status": "ok: kept 6 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82909",
+   "title": "внаслідок російського удару БпЛА травмовані 5 людей",
+   "body": "▪За однією адресою внаслідок влучання в 9-поверхівку сталося загоряння квартир на 8-му та 9-му поверхах. Вогнеборці ліквідували пожежу. Вибуховою хвилею та уламками пошкоджені поруч розташовані будівлі. Психологи ДСНС надали допомогу 16 людям, з них 5 дітей…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82909",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T14:50:23Z",
+   "expires_at": "2026-12-11T02:50:23Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian drone strike 5 people were injured",
+    "body": "▪At one address, as a result of a hit to a 9-storey building, there was a fire in apartments on the 8th and 9th floors. Firefighters extinguished the fire. The blast wave and debris damaged nearby buildings. Psychologists from the SES provided assistance to 16 people, including 5 children…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-33634",
    "title": "На Харківщині за тиждень виявили та знищили понад 700 вибухонебезпечних предметів",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy struck the Dnipro district of Zaporizhzhia.",
     "body": "Previously, one person was injured. The 8th and 9th floors of the high-rise building are on fire.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82897",
-   "title": "російські окупанти атакували БпЛА Малинівську громаду Чугуївського району",
-   "body": "Під ударом опинилася територія недіючої бази відпочинку. Виникли пожежі: горіли конструктивні елементи 4 дерев’яних будинків відпочинку, зруйнованих вибухами, господарчої будівлі та 3-поверхової нежитлової будівлі, загальною площею 400 кв. м. Рятувальники…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82897",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T12:18:14Z",
-   "expires_at": "2026-12-11T00:18:14Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russian occupiers attacked a UAV in Malyivska community of Chuhuiv district",
-    "body": "The territory of the non-operational recreation base was hit. Fires broke out: the structural elements of 4 wooden recreation houses destroyed by explosions, an outbuilding and a 3-storey non-residential building with a total area of 400 sq. m were burning. Rescuers…",
     "by": "m2m100"
    }
   },
