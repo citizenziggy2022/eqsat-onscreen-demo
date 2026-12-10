@@ -3,8 +3,8 @@
   "source": "NASA FIRMS (VIIRS NOAA-20/21, MODIS)",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/",
   "window_hours": 24,
-  "checked_at": "2026-12-10T12:26:41Z",
-  "updated": "2026-12-10T12:26:41Z",
+  "checked_at": "2026-12-10T13:29:20Z",
+  "updated": "2026-12-10T13:29:20Z",
   "newest_detection": null,
   "total": 0,
   "counts": {},
@@ -14,13 +14,11 @@
       "rows": 268
     },
     {
-      "satellite": "VIIRS NOAA-21",
-      "rows": 271
-    },
-    {
       "satellite": "MODIS",
       "rows": 8
     }
   ],
-  "errors": []
+  "errors": [
+    "VIIRS NOAA-21: HTTPError('500 Server Error: Internal Server Error for url: https://firms.modaps"
+  ]
 }
