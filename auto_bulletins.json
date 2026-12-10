@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T15:23:45Z",
+ "generated_at": "2026-12-10T15:26:45Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 1, showing 2"
+   "status": "ok: kept 5 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82919",
+   "title": "внаслідок російського удару виникла пожежа на території цивільного підприємства",
+   "body": "Рятувальники її локалізували, наразі триває ліквідація. Також пошкоджене скління вікон та оздоблення стін трьох приватних житлових будинків. Сапери ДСНС обстежили територію на наявність вибухонебезпечних предметів. На місці також працювали правоохоронці та…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82919",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T15:25:42Z",
+   "expires_at": "2026-12-11T03:25:42Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian strike a fire broke out on the territory of a civilian enterprise",
+    "body": "Rescuers have localised her, currently the elimination is ongoing. Also damaged are the glazing of windows and the decoration of walls of three private residential houses. Sappers of the DSNS inspected the territory for the presence of explosive objects. Law enforcement officers also worked at the scene and…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69805",
    "title": "росіяни атакували Вознесенівський район Запоріжжя",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "In Kharkiv region over 700 explosive objects were detected and destroyed in a week",
     "body": "From 3 to 9 December inclusive, pyrotechnic units in Kharkiv region inspected over 85 ha of territory, detected and defused 706 explosive objects. Systematic organization of demining and safety measures in the region is carried out by the Coordination Centre…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82907",
-   "title": "Погода — це не лише про те, як одягнутися. Це ще й про безпеку!",
-   "body": "Сильний вітер, ожеледиця, значні опади, спека чи різке зниження температури можуть впливати на наші плани, пересування та повсякденне життя. Тому важливо не лише знати прогноз погоди, а й вчасно отримувати попередження про небезпечні та стихійні…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82907",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T13:38:31Z",
-   "expires_at": "2026-12-11T01:38:31Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Weather is not just about what to wear. It is also about safety!",
-    "body": "Strong wind, ice, significant precipitation, heat or sharp drop in temperature can affect our plans, movement and everyday life. Therefore, it is important not only to know the weather forecast, but also to receive timely warnings about hazardous and natural…",
     "by": "m2m100"
    }
   },
