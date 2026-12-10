@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T19:34:20Z",
+ "generated_at": "2026-12-10T19:40:15Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 8 / dropped 7, showing 2"
+   "status": "ok: kept 9 / dropped 7, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69815",
+   "title": "Завершено реверсивний рух Вантовим мостом.",
+   "body": "Рух здійснюється в звичному режимі.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69815",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T19:39:02Z",
+   "expires_at": "2026-12-11T07:39:02Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The reverse traffic on the Bridge of Sighs has been completed.",
+    "body": "The movement is carried out in the usual mode.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82930",
    "title": "внаслідок удару російського БпЛА травмовані 10 людей",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "The number of wounded has increased to 14.",
     "body": "Among the victims are seven men and seven women.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69812",
-   "title": "Кількість поранених збільшилась до 5 людей – 2 чоловіка та 3 жінки.",
-   "body": "Через російську атаку пошкоджені багатоповерхівки, скіління торговельного центру та автівки.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69812",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T17:45:54Z",
-   "expires_at": "2026-12-11T05:45:54Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of injured has increased to 5 people – 2 men and 3 women.",
-    "body": "Through the Russian attack, high-rise buildings, the roof of a shopping center and cars were damaged.",
     "by": "m2m100"
    }
   },
