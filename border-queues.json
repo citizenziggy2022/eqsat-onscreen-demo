@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-10T02:18:03Z",
- "checked_at": "2026-12-10T02:18:03Z",
+ "updated": "2026-12-10T02:21:17Z",
+ "checked_at": "2026-12-10T02:21:17Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 728 вант. · 7 д 12 год"
+   "note": "Шегині → PL: 727 вант. · 7 д 12 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1734 вант. · 8 д 7 год"
+   "note": "Ягодин → PL: 1733 вант. · 8 д 7 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1215 вант. · 4 д 23 год"
+   "note": "Порубне → RO: 1211 вант. · 4 д 22 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Орлівка → RO: 550 вант. · 4 д 19 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -84,7 +84,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 180,
-   "trucks": 728
+   "trucks": 727
   },
   {
    "oblast": "volyn",
@@ -98,14 +98,14 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 199,
-   "trucks": 1734
+   "trucks": 1733
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 8
+   "trucks": 7
   },
   {
    "oblast": "zakarpattia",
@@ -122,11 +122,18 @@
    "trucks": 0
   },
   {
+   "oblast": "odesa",
+   "name": "Орлівка",
+   "to": "RO",
+   "hours": 115,
+   "trucks": 550
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 119,
-   "trucks": 1215
+   "hours": 118,
+   "trucks": 1211
   },
   {
    "oblast": "chernivtsi",
@@ -196,7 +203,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -211,6 +218,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 0.0,
+   "trucks": 2
   }
  ]
 }
