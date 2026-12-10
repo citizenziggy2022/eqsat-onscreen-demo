@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T11:16:01Z",
+ "generated_at": "2026-12-10T11:26:52Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69792",
+   "title": "Ворог вдарив по Дніпровському району Запоріжжя",
+   "body": "Попередньо, поранено одну людину. Горять 8 та 9 поверхи багатоповерхівки.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69792",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T11:25:53Z",
+   "expires_at": "2026-12-10T23:25:53Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy struck the Dnipro district of Zaporizhzhia",
+    "body": "Previously, one person was injured. The 8th and 9th floors of the high-rise building are on fire.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82891",
    "title": "З відключеннями світла кожен перехід дороги може бути небезпечним. Адже у деяких місцях часом не працюють і світлофори",
@@ -145,24 +163,6 @@
    "en_mt": {
     "title": "Russia is killing civilians!",
     "body": "On 9 December, Russians killed 2 residents of Donetchyna: in Slovyansk. Another 10 people in the region received injuries per day. The total number of Russian victims in Donetchyna is given without taking into account Mariupol and Volnovakha.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69784",
-   "title": "У Запоріжжі внаслідок нічної атаки постраждали троє людей, серед них - дитина",
-   "body": "Удар пошкодив приватний житловий будинок у Заводському районі. Вибуховою хвилею та уламками також пошкоджено сусідні оселі. Поранення отримали 13-річний хлопець, жінка та чоловік. Усім надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69784",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T03:53:23Z",
-   "expires_at": "2026-12-10T15:53:23Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Zaporizhzhia, three people were injured as a result of a night attack, including a child",
-    "body": "The strike damaged a private residential building in the Zavodskyi district. The blast wave and debris also damaged neighboring homes. A 13-year-old boy, a woman and a man were injured. All are receiving necessary medical assistance.",
     "by": "m2m100"
    }
   }
