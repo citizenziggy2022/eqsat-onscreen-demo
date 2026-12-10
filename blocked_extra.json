@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:59:16+00:00",
+ "generated": "2026-12-10T15:02:05+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -20,13 +20,13 @@
    "totals": {
     "RU": {
      "confirmed": 0,
-     "likely": 78,
-     "measured": 831
+     "likely": 77,
+     "measured": 819
     },
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 829
+     "measured": 839
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 20.2
+   "seconds": 19.9
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,17 +49,17 @@
    "total_domains": 1892608,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 20.9
+   "seconds": 20.6
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 149,
-  "new_vs_ooni": 100,
+  "items": 148,
+  "new_vs_ooni": 99,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
-   "censoredplanet/RU": 78
+   "censoredplanet/RU": 77
   }
  },
  "items": [
@@ -1087,18 +1087,6 @@
    "well_known": false
   },
   {
-   "domain": "idelreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "kavkazr.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1345,7 +1333,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 336,
+   "measurements": 669,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
