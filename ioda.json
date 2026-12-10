@@ -1,11 +1,12 @@
 {
- "fetched_at": "2026-12-10T02:12:19Z",
+ "fetched_at": "2026-12-10T02:18:51Z",
  "updated_at": "2026-12-10T02:00:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [
   "mykolaiv",
-  "ternopil"
+  "ternopil",
+  "zaporizhzhia"
  ],
  "regions": {
   "crimea": {
@@ -362,11 +363,23 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9937,
+     "ratio": 0.9911,
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1796865900,
+   "critical_sources": [
+    "bgp"
+   ],
+   "alerts": {
+    "bgp": {
+     "level": "critical",
+     "time": 1796865900,
+     "value": 1566,
+     "history": 1582
+    }
+   }
   },
   "kyivcity": {
    "score": 100,
