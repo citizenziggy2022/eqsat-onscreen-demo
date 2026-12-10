@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T13:28:06Z",
+ "generated_at": "2026-12-10T13:39:09Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 1, showing 2"
+   "status": "ok: kept 7 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-82907",
+   "title": "Погода — це не лише про те, як одягнутися. Це ще й про безпеку!",
+   "body": "Сильний вітер, ожеледиця, значні опади, спека чи різке зниження температури можуть впливати на наші плани, пересування та повсякденне життя. Тому важливо не лише знати прогноз погоди, а й вчасно отримувати попередження про небезпечні та стихійні…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/82907",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T13:38:31Z",
+   "expires_at": "2026-12-11T01:38:31Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Weather is not just about what to wear. It is also about safety!",
+    "body": "Strong wind, ice, significant precipitation, heat or sharp drop in temperature can affect our plans, movement and everyday life. Therefore, it is important not only to know the weather forecast, but also to receive timely warnings about hazardous and natural…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69794",
    "title": "Ворог вдарив по Дніпровському району Запоріжжя.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy struck the Dnipro district of Zaporizhzhia",
     "body": "Previously, one person was injured. The 8th and 9th floors of the high-rise building are on fire.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82891",
-   "title": "З відключеннями світла кожен перехід дороги може бути небезпечним. Адже у деяких місцях часом не працюють і світлофори",
-   "body": "Нагадайте собі та дітям, як правильно діяти, коли ви на переході та ще й у темний час доби. Прості поради та використання флікерів допоможуть всім безпечно дістатися на протилежний бік вулиці. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82891",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T11:14:25Z",
-   "expires_at": "2026-12-10T23:14:25Z",
-   "auto": true,
-   "en_mt": {
-    "title": "With power outages, every road crossing can be dangerous, as in some places, traffic lights sometimes do not work either",
-    "body": "Remind yourself and the children how to act correctly when you are at a crossing and also at night. Simple tips and the use of flashers will help everyone to safely reach the other side of the street. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
