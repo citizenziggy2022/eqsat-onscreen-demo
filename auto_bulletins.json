@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-10T18:25:32Z",
+ "generated_at": "2026-12-10T18:27:02Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,13 +12,13 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 17, showing 1"
+   "status": "ok: kept 2 / dropped 19, showing 2"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 7 / dropped 6, showing 2"
+   "status": "ok: kept 7 / dropped 7, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -181,6 +181,24 @@
    "en_mt": {
     "title": "Two residents of Bilozerka who were injured in the Russian drone attack on December 5, appealed to medics for help",
     "body": "A 58-year-old man and an 80-year-old woman were diagnosed with mine-explosive injuries and concussion of the brain. Both victims were hospitalized.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-73197",
+   "title": "До Центру гуманітарної допомоги Чулаківської СВА у Херсоні надійшла нова партія продуктових наборів",
+   "body": "Допомогу від організації Global Empowerment Mission Ukraine (GEM) спільно з фондом Howard G. Buffett Foundation (HGBF) передадуть родинам з лівобережжя Херсонщини. Така підтримка є надзвичайно важливою для сімей, які втратили домівки через війну. Дякуємо…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73197",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-10T08:43:05Z",
+   "expires_at": "2026-12-10T20:43:05Z",
+   "auto": true,
+   "en_mt": {
+    "title": "To the Centre of Humanitarian Aid of Chulakivska SVA in Kherson a new batch of food kits has arrived",
+    "body": "Assistance from the Global Empowerment Mission Ukraine (GEM) organization together with the Howard G. Buffett Foundation (HGBF) will be provided to families from the left bank of the Kherson region. Such support is extremely important for families who have lost their homes due to the war. Thank you…",
     "by": "m2m100"
    }
   }
