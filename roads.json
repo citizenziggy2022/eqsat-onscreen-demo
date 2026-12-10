@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-10T07:06:53Z",
- "checked_at": "2026-12-10T07:06:53Z",
+ "updated": "2026-12-10T07:10:25Z",
+ "checked_at": "2026-12-10T07:10:25Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 736 вант. · 7 д 14 год"
+   "note": "Шегині → PL: 737 вант. · 7 д 14 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1606 вант. · 6 д 14 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1608 вант. · 6 д 14 год"
   }
  },
  "queue": [
@@ -31,21 +31,14 @@
    "name": "Смільниця",
    "to": "PL",
    "hours": 4.8,
-   "trucks": 24
+   "trucks": 25
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 21.7,
+   "hours": 21.9,
    "trucks": 106
-  },
-  {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 174,
-   "trucks": 752
   },
   {
    "oblast": "lviv",
@@ -59,7 +52,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 182,
-   "trucks": 736
+   "trucks": 737
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 142,
+   "trucks": 541
   },
   {
    "oblast": "chernivtsi",
@@ -115,7 +115,7 @@
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "chernivtsi",
@@ -149,8 +149,8 @@
    "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.3,
+   "trucks": 3
   },
   {
    "oblast": "zakarpattia",
@@ -170,7 +170,7 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 2,
+   "hours": 1.2,
    "trucks": 10
   },
   {
@@ -185,7 +185,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 158,
-   "trucks": 1608
+   "trucks": 1606
   }
  ]
 }
