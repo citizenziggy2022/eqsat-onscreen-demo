@@ -1,24 +1,16 @@
 {
- "updated": "2026-12-11T07:12:09Z",
- "checked_at": "2026-12-11T07:12:09Z",
+ "updated": "2026-12-11T07:15:24Z",
+ "checked_at": "2026-12-11T07:15:24Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 723 вант. · 7 д 11 год"
-  },
-  "volyn": {
-   "status": "ok",
-   "note": "Устилуг → PL: 39 вант. · 10 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 544 вант. · 5 д 23 год"
+   "note": "Шегині → PL: 725 вант. · 7 д 11 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Порубне → RO: 1272 вант. · 5 д 4 год"
   },
   "odesa": {
    "status": "outage",
@@ -26,7 +18,11 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "ok",
+   "note": "Малий Березний → SK: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -56,35 +52,21 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 175,
-   "trucks": 754
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
-   "hours": 9.6,
-   "trucks": 39
+   "trucks": 755
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 160,
-   "trucks": 614
+   "trucks": 613
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 179,
-   "trucks": 723
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 143,
-   "trucks": 544
+   "trucks": 725
   },
   {
    "oblast": "chernivtsi",
@@ -99,6 +81,13 @@
    "to": "RO",
    "hours": 111,
    "trucks": 528
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 124,
+   "trucks": 1272
   },
   {
    "oblast": "chernivtsi",
@@ -126,7 +115,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
