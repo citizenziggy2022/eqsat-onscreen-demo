@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T14:15:56Z",
+ "generated_at": "2026-12-11T14:35:50Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 3, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 4, showing 2"
+   "status": "ok: kept 2 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -95,24 +95,6 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-83015",
-   "title": "На Одещині 5 людей отруїлися чадним газом, серед них - 3 дітей",
-   "body": "Надзвичайна подія сталася у селищі Саврань Подільського району. Усі постраждалі у стані середньої тяжкості госпіталізовані до лікарні. Рятувальники обстежили будинок і не виявили ознак пожежі. Попередньо, причиною отруєння могло стати порушення тяги та…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83015",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-11T12:32:37Z",
-   "expires_at": "2026-12-12T00:32:37Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Odesa region 5 people were poisoned with carbon monoxide, among them - 3 children",
-    "body": "An emergency occurred in the village of Savran of Podilskyi district. All victims in a state of moderate severity were hospitalized to the hospital. Rescuers inspected the house and did not find signs of a fire. Preliminarily, the cause of poisoning could be a violation of traction and…",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-khersonskaODA-73273",
    "title": "Стало відомо про ще одну постраждалу внаслідок російської ракетної атаки на Великоолександрівську громаду",
    "body": "Меддопомога знадобилась 39-річній жінці. Вона отримала мінно-вибухову травму та контузію. Потерпілій призначили амбулаторне лікування.",
@@ -181,6 +163,24 @@
    "en_mt": {
     "title": "The enemy attacked Zaporizhzhia",
     "body": "In the Khortytskyi district one man was injured and a car was damaged.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-83001",
+   "title": "Як говорити з молоддю про мінну безпеку так, щоб тебе не просто почули, а й дослухалися?",
+   "body": "Вийти за межі звичних форматів і говорити мовою своєї аудиторії! Про це розповіли на конференції Effie Awards Ukraine заступник Голови ДСНС України Роман Примуш та засновник і СЕО Rockets. Growth R&D Владислав Полонський, презентуючи кейс Anomalous…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83001",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T09:36:41Z",
+   "expires_at": "2026-12-11T21:36:41Z",
+   "auto": true,
+   "en_mt": {
+    "title": "How to talk to young people about mine safety so that they not only hear you, but also listen?",
+    "body": "Exit the boundaries of familiar formats and speak the language of your audience! This was discussed at the Effie Awards Ukraine conference by Deputy Head of the State Emergency Service of Ukraine Roman Prymush and founder and CEO of Rockets. Growth R&D Vladyslav Polonskyi, presenting the Anomalous case…",
     "by": "m2m100"
    }
   }
