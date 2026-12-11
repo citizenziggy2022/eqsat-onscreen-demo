@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:36:18Z",
- "checked_at": "2026-12-11T06:36:18Z",
+ "updated": "2026-12-11T06:39:24Z",
+ "checked_at": "2026-12-11T06:39:24Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -11,6 +11,10 @@
   "volyn": {
    "status": "ok",
    "note": "Устилуг → PL: 37 вант. · 9 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1628 вант. · 6 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -23,10 +27,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1629 вант. · 6 д 16 год"
   }
  },
  "queue": [
@@ -71,6 +71,13 @@
    "to": "PL",
    "hours": 9,
    "trucks": 37
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 143,
+   "trucks": 544
   },
   {
    "oblast": "chernivtsi",
@@ -175,7 +182,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 160,
-   "trucks": 1629
+   "trucks": 1628
   }
  ]
 }
