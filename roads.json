@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11T18:18:11Z",
- "checked_at": "2026-12-11T18:18:11Z",
+ "updated": "2026-12-11T18:21:29Z",
+ "checked_at": "2026-12-11T18:21:29Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 675 вант. · 7 д 10 год"
+   "note": "Краківець → PL: 1452 вант. · 7 д 22 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 839 вант. · 8 д 1 год"
+   "note": "Устилуг → PL: 840 вант. · 8 д 1 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -22,10 +22,24 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 547 вант. · 4 д 20 год"
+   "note": "Орлівка → RO: 548 вант. · 4 д 20 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 2.2,
+   "trucks": 10
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 190,
+   "trucks": 1452
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -38,21 +52,21 @@
    "name": "Смільниця",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
-  },
-  {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 0.0,
    "trucks": 2
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
+   "hours": 0.0,
+   "trucks": 1
+  },
+  {
+   "oblast": "lviv",
+   "name": "Угринів",
+   "to": "PL",
    "hours": 171,
-   "trucks": 743
+   "trucks": 744
   },
   {
    "oblast": "volyn",
@@ -66,14 +80,14 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 193,
-   "trucks": 839
+   "trucks": 840
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 178,
-   "trucks": 675
+   "trucks": 674
   },
   {
    "oblast": "lviv",
@@ -86,8 +100,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 162,
-   "trucks": 1649
+   "hours": 161,
+   "trucks": 1646
   },
   {
    "oblast": "volyn",
@@ -122,7 +136,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 116,
-   "trucks": 547
+   "trucks": 548
   },
   {
    "oblast": "chernivtsi",
