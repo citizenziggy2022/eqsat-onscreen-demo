@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11T06:52:48Z",
- "checked_at": "2026-12-11T06:52:48Z",
+ "updated": "2026-12-11T06:56:00Z",
+ "checked_at": "2026-12-11T06:56:00Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Рава-Руська → PL: 532 вант. · 7 д 7 год"
+   "note": "Рава-Руська → PL: 533 вант. · 7 д 7 год"
   },
   "volyn": {
    "status": "ok",
-   "note": "Устилуг → PL: 38 вант. · 9 год"
+   "note": "Устилуг → PL: 39 вант. · 10 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1619 вант. · 6 д 15 год"
+   "note": "Чоп (Тиса) → HU: 1616 вант. · 6 д 15 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 1 вант. · 0 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 525 вант. · 4 д 15 год"
+   "note": "Орлівка → RO: 526 вант. · 4 д 15 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -32,31 +32,38 @@
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 2.8,
+   "trucks": 17
+  },
+  {
+   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 164,
-   "trucks": 1426
+   "trucks": 1427
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 139,
-   "trucks": 504
+   "trucks": 505
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 164,
-   "trucks": 1435
+   "hours": 163,
+   "trucks": 1428
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 175,
-   "trucks": 532
+   "trucks": 533
   },
   {
    "oblast": "lviv",
@@ -69,7 +76,7 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 7.4,
+   "hours": 7.2,
    "trucks": 37
   },
   {
@@ -83,8 +90,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 9.3,
-   "trucks": 38
+   "hours": 9.6,
+   "trucks": 39
   },
   {
    "oblast": "zakarpattia",
@@ -105,13 +112,13 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 111,
-   "trucks": 525
+   "trucks": 526
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.2,
+   "hours": 0.0,
    "trucks": 1
   },
   {
@@ -140,7 +147,7 @@
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "chernivtsi",
@@ -196,7 +203,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 159,
-   "trucks": 1619
+   "trucks": 1616
   }
  ]
 }
