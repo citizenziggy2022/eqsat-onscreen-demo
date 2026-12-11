@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T05:19:56Z",
- "checked_at": "2026-12-11T05:19:56Z",
+ "updated": "2026-12-11T05:23:16Z",
+ "checked_at": "2026-12-11T05:23:16Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,15 +10,15 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 627 вант. · 7 д 16 год"
+   "note": "Ягодин → PL: 1735 вант. · 9 д 10 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Мамалига → MD: 31 вант. · 6 год"
+   "note": "Мамалига → MD: 29 вант. · 5 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 4 вант. · 0 год"
+   "status": "outage",
+   "note": "Орлівка → RO: 536 вант. · 4 д 17 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -83,6 +83,20 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
+   "hours": 226,
+   "trucks": 1735
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 24
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
    "hours": 184,
    "trucks": 627
   },
@@ -99,6 +113,13 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "odesa",
+   "name": "Орлівка",
+   "to": "RO",
+   "hours": 113,
+   "trucks": 536
   },
   {
    "oblast": "chernivtsi",
@@ -125,8 +146,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 6.0,
-   "trucks": 31
+   "hours": 5.4,
+   "trucks": 29
   },
   {
    "oblast": "vinnytsia",
@@ -175,7 +196,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
@@ -195,7 +216,7 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 21.1,
+   "hours": 20.7,
    "trucks": 51
   }
  ]
