@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11T16:21:18Z",
- "checked_at": "2026-12-11T16:21:18Z",
+ "updated": "2026-12-11T16:24:29Z",
+ "checked_at": "2026-12-11T16:24:29Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 677 вант. · 7 д 11 год"
+   "note": "Краківець → PL: 1454 вант. · 7 д 22 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1625 вант. · 6 д 15 год"
+   "note": "Ягодин → PL: 1623 вант. · 6 д 15 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -22,11 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 554 вант. · 4 д 21 год"
-  },
-  "vinnytsia": {
-   "status": "ok",
-   "note": "Могилів-Подільський → MD: 6 вант. · 1 год"
+   "note": "Орлівка → RO: 557 вант. · 4 д 22 год"
   }
  },
  "queue": [
@@ -36,6 +32,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 1
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 190,
+   "trucks": 1454
   },
   {
    "oblast": "lviv",
@@ -56,7 +59,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 170,
-   "trucks": 736
+   "trucks": 737
   },
   {
    "oblast": "volyn",
@@ -84,7 +87,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 159,
-   "trucks": 1625
+   "trucks": 1623
   },
   {
    "oblast": "zakarpattia",
@@ -111,8 +114,8 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 117,
-   "trucks": 554
+   "hours": 118,
+   "trucks": 557
   },
   {
    "oblast": "chernivtsi",
@@ -134,13 +137,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 1
-  },
-  {
-   "oblast": "vinnytsia",
-   "name": "Могилів-Подільський",
-   "to": "MD",
-   "hours": 0.6,
-   "trucks": 6
   },
   {
    "oblast": "odesa",
@@ -174,8 +170,8 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 3.1,
-   "trucks": 20
+   "hours": 3.4,
+   "trucks": 21
   },
   {
    "oblast": "odesa",
@@ -197,13 +193,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 11.7,
-   "trucks": 37
   }
  ]
 }
