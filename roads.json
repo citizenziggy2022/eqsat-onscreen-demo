@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T05:03:33Z",
- "checked_at": "2026-12-11T05:03:33Z",
+ "updated": "2026-12-11T05:06:50Z",
+ "checked_at": "2026-12-11T05:06:50Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 718 вант. · 7 д 9 год"
+   "note": "Шегині → PL: 717 вант. · 7 д 9 год"
   },
   "volyn": {
    "status": "outage",
@@ -25,8 +25,8 @@
    "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Лужанка → HU: 53 вант. · 22 год"
   }
  },
  "queue": [
@@ -56,7 +56,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 172,
-   "trucks": 743
+   "trucks": 744
   },
   {
    "oblast": "lviv",
@@ -70,14 +70,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 177,
-   "trucks": 718
+   "trucks": 717
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 138,
-   "trucks": 1415
+   "trucks": 1412
   },
   {
    "oblast": "volyn",
@@ -98,7 +98,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "chernivtsi",
@@ -189,7 +189,14 @@
    "name": "Лужанка",
    "to": "HU",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 21.6,
+   "trucks": 53
   }
  ]
 }
