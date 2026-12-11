@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T09:24:55Z",
+ "generated_at": "2026-12-11T09:38:02Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83001",
+   "title": "Як говорити з молоддю про мінну безпеку так, щоб тебе не просто почули, а й дослухалися?",
+   "body": "Вийти за межі звичних форматів і говорити мовою своєї аудиторії! Про це розповіли на конференції Effie Awards Ukraine заступник Голови ДСНС України Роман Примуш та засновник і СЕО Rockets. Growth R&D Владислав Полонський, презентуючи кейс Anomalous…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83001",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T09:36:41Z",
+   "expires_at": "2026-12-11T21:36:41Z",
+   "auto": true,
+   "en_mt": {
+    "title": "How to talk to young people about mine safety so that they not only hear you, but also listen?",
+    "body": "Exit the boundaries of familiar formats and speak the language of your audience! This was discussed at the Effie Awards Ukraine conference by Deputy Head of the State Emergency Service of Ukraine Roman Prymush and founder and CEO of Rockets. Growth R&D Vladyslav Polonskyi, presenting the Anomalous case…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-82984",
    "title": "У Запоріжжі та передмісті впродовж минулої доби через російські обстріли постраждали 22 людини, серед них…",
    "body": "Виникли 18 пожеж В обласному центрі рятувальники ліквідували загоряння двоповерхового та приватного житлових будинків, 2 автомобілів, 3 гаражів і залишків БпЛА. У передмісті горів легковик. Сапери ДСНС вилучили та знищили 3 вибухонебезпечні предмети. На…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "In Zaporizhzhia and the suburbs, 22 people were injured due to Russian shelling over the past day, among them…",
     "body": "18 fires broke out. In the regional center, rescuers eliminated the burning of a two-story and a private residential building, 2 cars, 3 garages and the remains of a UAV. In the suburb, a passenger car was on fire. Sappers of the DSNS extracted and destroyed 3 explosive objects. On…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-82977",
-   "title": "внаслідок російської атаки пошкоджене підприємство з виготовлення меблів",
-   "body": "Виникло загоряння, яке через значне пожежне навантаження та наявність горючих матеріалів швидко поширювалося. Ліквідація ускладнювалася повторними повітряними тривогами. Вогнеборці приборкали пожежу. На місці працювали понад 40 рятувальників. Інформації про…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/82977",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-11T08:18:09Z",
-   "expires_at": "2026-12-11T20:18:09Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack, a furniture manufacturing enterprise was damaged",
-    "body": "A fire broke out, which due to significant fire load and the presence of flammable materials quickly spread. Elimination was complicated by repeated air alarms. Firefighters extinguished the fire. More than 40 rescuers worked at the scene. Information about…",
     "by": "m2m100"
    }
   },
