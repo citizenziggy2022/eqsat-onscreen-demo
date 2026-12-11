@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T06:42:52Z",
+ "generated_at": "2026-12-11T06:44:21Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 3, showing 2"
+   "status": "ok: kept 3 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69833",
+   "title": "Ворог вдарив по приватному сектору Дніпровського району Запоріжжя",
+   "body": "Поранено 61-річного чоловіка. Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69833",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T06:42:18Z",
+   "expires_at": "2026-12-11T18:42:18Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy struck the private sector of the Dnipro district of Zaporizhzhia",
+    "body": "A 61-year-old man was injured. Medics are providing all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-82960",
    "title": "через атаки росіян загинули 3 людей, ще 10 - постраждали, серед них 2 дітей",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The reverse traffic on the Bridge of Sighs has been completed.",
     "body": "The movement is carried out in the usual mode.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69814",
-   "title": "Кількість поранених зросла до 14.",
-   "body": "Серед постраждалих — семеро чоловіків та семеро жінок.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69814",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-10T18:59:42Z",
-   "expires_at": "2026-12-11T06:59:42Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of wounded has increased to 14.",
-    "body": "Among the victims are seven men and seven women.",
     "by": "m2m100"
    }
   }
