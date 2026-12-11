@@ -1,18 +1,18 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T10:28:04Z",
+ "generated_at": "2026-12-11T10:31:38Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 0, showing 2"
+   "status": "ok: kept 5 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 0 / dropped 19, showing 0"
+   "status": "ok: kept 1 / dropped 18, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 0 / dropped 4, showing 0"
+   "status": "ok: kept 1 / dropped 4, showing 1"
   },
   {
    "name": "Харківська ОВА",
@@ -40,6 +40,42 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-73262",
+   "title": "До лікарні звернулись дві жінки, які сьогодні постраждали через російські дронові удари по Білозерці",
+   "body": "У 72-річної потерпілої діагностували мінно-вибухову травму та струс головного мозку. Інша 63-річна жителька отримала мінно-вибухову травму та осколкові поранення обличчя. Наразі медики надають потерпілим необхідну допомогу.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73262",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T10:30:54Z",
+   "expires_at": "2026-12-11T22:30:54Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two women who were injured today by Russian drone strikes on Bilozerka have appealed to the hospital",
+    "body": "A 72-year-old victim was diagnosed with a mine-blast injury and a concussion, another 63-year-old resident received a mine-blast injury and shrapnel wounds to the face. Currently, medics are providing the victims with necessary assistance.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-luhanskaVTSA-39924",
+   "title": "СТАН ЕНЕРГОСИСТЕМИ",
+   "body": "Протягом минулої ночі ворог здійснював масовані ракетні та дронові атаки. Внаслідок обстрілів станом на ранок знеструмлена частина споживачів у м. Києві, Київській, Волинській, Дніпропетровській, Донецькій, Запорізькій, Миколаївській, Рівненській, Черкаській…",
+   "source": "Луганська ОВА",
+   "source_url": "https://t.me/luhanskaVTSA/39924",
+   "region": "Луганщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T10:30:22Z",
+   "expires_at": "2026-12-11T22:30:22Z",
+   "auto": true,
+   "en_mt": {
+    "title": "STATE OF THE ENERGY SYSTEM",
+    "body": "Throughout the last night the enemy carried out massive rocket and drone attacks. As a result of the shelling, as of the morning, some consumers in Kyiv, Kyiv, Volyn, Dnipropetrovsk, Donetsk, Zaporizhzhia, Mykolaiv, Rivne, Cherkasy… are left without power",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69844",
    "title": "Ворог атакував Запоріжжя",
