@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T23:33:36Z",
- "checked_at": "2026-12-11T23:33:36Z",
+ "updated": "2026-12-11T23:37:04Z",
+ "checked_at": "2026-12-11T23:37:04Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,11 +10,15 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1810 вант. · 9 д 21 год"
+   "note": "Устилуг → PL: 831 вант. · 7 д 22 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1645 вант. · 6 д 17 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1438 вант. · 5 д 21 год"
+   "note": "Порубне → RO: 1437 вант. · 5 д 21 год"
   },
   "odesa": {
    "status": "ok",
@@ -23,10 +27,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1648 вант. · 6 д 17 год"
   }
  },
  "queue": [
@@ -41,8 +41,8 @@
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 168.9,
-   "trucks": 1471
+   "hours": 168.3,
+   "trucks": 1466
   },
   {
    "oblast": "lviv",
@@ -101,18 +101,11 @@
    "trucks": 705
   },
   {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 237,
-   "trucks": 1810
-  },
-  {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 0.0,
-   "trucks": 17
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 140,
+   "trucks": 546
   },
   {
    "oblast": "chernivtsi",
@@ -133,14 +126,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 141,
-   "trucks": 1438
+   "trucks": 1437
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 5
+   "trucks": 4
   },
   {
    "oblast": "chernivtsi",
@@ -224,7 +217,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 161,
-   "trucks": 1648
+   "trucks": 1645
   }
  ]
 }
