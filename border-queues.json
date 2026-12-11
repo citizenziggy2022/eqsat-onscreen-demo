@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T06:46:25Z",
- "checked_at": "2026-12-11T06:46:25Z",
+ "updated": "2026-12-11T06:49:34Z",
+ "checked_at": "2026-12-11T06:49:34Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 750 вант. · 7 д 6 год"
+   "note": "Рава-Руська → PL: 532 вант. · 7 д 7 год"
   },
   "volyn": {
    "status": "ok",
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1624 вант. · 6 д 16 год"
+   "note": "Чоп (Тиса) → HU: 1622 вант. · 6 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -32,17 +32,17 @@
  "queue": [
   {
    "oblast": "lviv",
-   "name": "Краківець",
+   "name": "Рава-Руська",
    "to": "PL",
-   "hours": 164,
-   "trucks": 1426
+   "hours": 165,
+   "trucks": 1439
   },
   {
    "oblast": "lviv",
-   "name": "Краківець",
+   "name": "Рава-Руська",
    "to": "PL",
-   "hours": 139,
-   "trucks": 506
+   "hours": 175,
+   "trucks": 532
   },
   {
    "oblast": "lviv",
@@ -63,7 +63,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 174,
-   "trucks": 750
+   "trucks": 751
   },
   {
    "oblast": "volyn",
@@ -151,6 +151,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 0.3,
+   "trucks": 6
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -175,7 +182,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 160,
-   "trucks": 1624
+   "trucks": 1622
   }
  ]
 }
