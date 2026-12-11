@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T17:26:36Z",
+ "generated_at": "2026-12-11T17:27:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 7 / dropped 10, showing 2"
+   "status": "ok: kept 8 / dropped 10, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69873",
+   "title": "33-річна жінка поранена внаслідок ворожої атаки на Дніпровський район Запоріжжя.",
+   "body": "",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69873",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T17:27:16Z",
+   "expires_at": "2026-12-12T05:27:16Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 33-year-old woman was injured as a result of an enemy attack on the Dnipro district of Zaporizhzhia.",
+    "body": "",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83058",
    "title": "80 років — заради кожної дитини, захисту її прав, безпеки та гідного майбутнього!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Another large family from Donetchyna received a new home in Zakarpattia thanks to the initiative of the first lady…",
     "body": "The Churilin family, evacuated from the village of Bilbasivka, settled in the village of Ardanovo of the Kamyan community. Parents, three children and grandmothers will live in one of the houses built at the initiative of the first lady Elena Zelenskaya, for the funds of the regional budget of the Transcarpathian region.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69865",
-   "title": "33-річна жінка поранена внаслідок ворожої атаки на Дніпровський район Запоріжжя.",
-   "body": "",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69865",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-11T15:49:23Z",
-   "expires_at": "2026-12-12T03:49:23Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A 33-year-old woman was injured as a result of an enemy attack on the Dnipro district of Zaporizhzhia.",
-    "body": "",
     "by": "m2m100"
    }
   },
