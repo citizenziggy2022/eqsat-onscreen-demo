@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-11T16:58:44Z",
+ "generated_at": "2026-12-11T17:01:50Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 3, showing 1"
+   "status": "ok: kept 2 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83058",
+   "title": "80 років — заради кожної дитини, захисту її прав, безпеки та гідного майбутнього!",
+   "body": "Від початку повномасштабного вторгнення росії в Україну ЮНІСЕФ залишається надійним партнером рятувальників ДСНС, українських родин і громад, допомагаючи долати виклики сьогодення та дбати про добробут дітей. Дякуємо ЮНІСЕФ за багаторічне партнерство…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83058",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-11T17:01:01Z",
+   "expires_at": "2026-12-12T05:01:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "80 years — for the sake of every child, protection of her rights, safety and a worthy future!",
+    "body": "Since the beginning of the full-scale invasion of Russia in Ukraine, UNICEF has remained a reliable partner for the rescuers of the SES, Ukrainian families and communities, helping to overcome today's challenges and take care of the well-being of children. Thank you UNICEF for the long-term partnership…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69868",
    "title": "Четверо людей постраждали внаслідок російської атаки на Вознесенівський район Запоріжжя",
