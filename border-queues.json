@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T07:42:18Z",
- "checked_at": "2026-12-11T07:42:18Z",
+ "updated": "2026-12-11T07:45:49Z",
+ "checked_at": "2026-12-11T07:45:49Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,8 +9,8 @@
    "note": "Краківець → PL: 1420 вант. · 7 д 18 год"
   },
   "volyn": {
-   "status": "ok",
-   "note": "Ягодин → PL: 39 вант. · 3 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 1747 вант. · 9 д 12 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1268 вант. · 5 д 4 год"
+   "note": "Порубне → RO: 1269 вант. · 5 д 4 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 524 вант. · 4 д 14 год"
+   "note": "Орлівка → RO: 523 вант. · 4 д 14 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -41,7 +41,14 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 130,
+   "hours": 0.0,
+   "trucks": 9
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 131,
    "trucks": 504
   },
   {
@@ -56,27 +63,34 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 176,
-   "trucks": 760
+   "trucks": 759
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 162,
-   "trucks": 615
+   "trucks": 613
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 180,
-   "trucks": 727
+   "trucks": 726
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 2.7,
+   "hours": 228,
+   "trucks": 1747
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
    "trucks": 39
   },
   {
@@ -98,14 +112,14 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 110,
-   "trucks": 524
+   "trucks": 523
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 124,
-   "trucks": 1268
+   "trucks": 1269
   },
   {
    "oblast": "chernivtsi",
@@ -119,7 +133,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
