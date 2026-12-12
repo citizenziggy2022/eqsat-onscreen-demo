@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-12T10:32:25Z",
+ "generated_at": "2026-12-12T10:36:35Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 4 / dropped 4, showing 2"
+   "status": "ok: kept 5 / dropped 4, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-73313",
+   "title": "До медиків по допомогу звернулась ще одна херсонка, яка постраждала через російські авіаудари по місту 10 грудня",
+   "body": "У 51-річної жінки діагностували мінно-вибухову травму, контузію та гостру реакцію на стрес. Потерпілій призначили амбулаторне лікування.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73313",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-12T10:36:06Z",
+   "expires_at": "2026-12-12T22:36:06Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Another Kherson resident who suffered from Russian air strikes on the city on December 10 turned to medics for help",
+    "body": "A 51-year-old woman was diagnosed with a mine-explosive injury, concussion and acute stress reaction. The victim was prescribed outpatient treatment.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-33673",
    "title": "За сприяння Харківської ОВА в Університетській лікарні ХНМУ відновили майже 300 вікон",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "A 44-year-old man was injured as a result of the enemy strike on the Voznesenivskyi district of Zaporizhzhia",
     "body": "Medics provide all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73299",
-   "title": "До лікарні звернувся 46-річний чоловік, який вчора вдень потрапив під удар російського БпЛА у Дніпровському…",
-   "body": "У потерпілого діагностували мінно-вибухову травму та контузію. Він лікуватиметься амбулаторно.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73299",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-12T09:22:58Z",
-   "expires_at": "2026-12-12T21:22:58Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital a 46-year-old man turned who yesterday in the daytime came under attack of the Russian UAV in Dniprovske…",
-    "body": "The victim was diagnosed with a mine-blast injury and a concussion. He will be treated on an outpatient basis.",
     "by": "m2m100"
    }
   },
