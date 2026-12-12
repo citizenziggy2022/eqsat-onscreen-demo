@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-12T15:50:13Z",
+ "generated_at": "2026-12-12T16:41:54Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 5, showing 2"
+   "status": "ok: kept 3 / dropped 5, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69891",
+   "title": "36-річну жінку поранено внаслідок ворожого удару по Шевченківському району Запоріжжя",
+   "body": "Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69891",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-12T16:41:41Z",
+   "expires_at": "2026-12-13T04:41:41Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 36-year-old woman was injured as a result of the enemy strike on the Shevchenkivskyi district of Zaporizhzhia",
+    "body": "Medics provide all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83091",
    "title": "під час пожежі у квартирі в місті Південне рятувальники врятували 4 людей, серед них 3 дітей",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Rescuers of Donetsk region risk their lives every day, rescuing people and eliminating the consequences of Russian shelling.",
     "body": "Our task is to provide them with everything necessary for this work. Today, together with the head of the Main Department of the State Emergency Service of Ukraine in the Donetsk region, Yakov Nemykin, we inspected the new equipment purchased with funds from the subvention from the regional budget. Rescuers…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69879",
-   "title": "44-річний чоловік поранений внаслідок ворожого удару по Вознесенівському району Запоріжжя",
-   "body": "Медики надають усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69879",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-12T09:27:39Z",
-   "expires_at": "2026-12-12T21:27:39Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A 44-year-old man was injured as a result of the enemy strike on the Voznesenivskyi district of Zaporizhzhia",
-    "body": "Medics provide all necessary assistance.",
     "by": "m2m100"
    }
   },
