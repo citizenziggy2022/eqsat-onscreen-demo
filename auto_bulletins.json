@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-12T02:41:50Z",
+ "generated_at": "2026-12-12T02:45:01Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 9, showing 2"
+   "status": "ok: kept 1 / dropped 9, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -127,24 +127,6 @@
    "en_mt": {
     "title": "10 people who were injured as a result of yesterday's Russian airstrikes on Kherson have appealed to the hospital",
     "body": "Among them are six men aged from 27 to 66 years, as well as four women aged from 43 to 80 years. The victims were diagnosed with mine-blast injuries and concussions. They are being provided with necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73281",
-   "title": "До медиків по допомогу звернулась 67-річна працівниця одного з об’єктів критичної інфраструктури, яка…",
-   "body": "Через ворожу атаку вона отримала мінно-вибухову травму. Нині їй надають необхідну допомогу.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73281",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-11T14:44:52Z",
-   "expires_at": "2026-12-12T02:44:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Medical workers were approached for help by a 67-year-old employee of one of the critical infrastructure facilities, who…",
-    "body": "Through an enemy attack she received a mine-explosive injury. Currently she is being provided with the necessary assistance.",
     "by": "m2m100"
    }
   }
