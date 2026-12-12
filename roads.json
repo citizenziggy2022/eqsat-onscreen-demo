@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:43:24Z",
- "checked_at": "2026-12-12T20:43:24Z",
+ "updated": "2026-12-12T20:47:16Z",
+ "checked_at": "2026-12-12T20:47:16Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,13 +8,9 @@
    "status": "outage",
    "note": "Угринів → PL: 829 вант. · 7 д 22 год"
   },
-  "volyn": {
-   "status": "outage",
-   "note": "Устилуг → PL: 872 вант. · 8 д 9 год"
-  },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 540 вант. · 5 д 22 год"
+   "note": "Ужгород → SK: 927 вант. · 8 д 6 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -30,6 +26,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 178,
+   "trucks": 1356
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -50,20 +53,6 @@
    "to": "PL",
    "hours": 190,
    "trucks": 829
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
-   "hours": 69,
-   "trucks": 239
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
-   "hours": 201,
-   "trucks": 872
   },
   {
    "oblast": "lviv",
@@ -151,13 +140,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 2
-  },
-  {
-   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -169,6 +151,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 198,
+   "trucks": 927
   },
   {
    "oblast": "zakarpattia",
@@ -189,7 +178,7 @@
    "name": "Лужанка",
    "to": "HU",
    "hours": 121,
-   "trucks": 287
+   "trucks": 288
   }
  ]
 }
