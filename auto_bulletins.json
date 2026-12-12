@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-12T19:46:27Z",
+ "generated_at": "2026-12-12T20:03:04Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 7, showing 2"
+   "status": "ok: kept 4 / dropped 7, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-69894",
+   "title": "Ворог атакував Космічний район Запоріжжя",
+   "body": "Попередньо, поранення отримали двоє людей. Внаслідок атаки пошкоджені приватні будинки.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/69894",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-12T20:01:54Z",
+   "expires_at": "2026-12-13T08:01:54Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Kosmichnyi district of Zaporizhzhia",
+    "body": "Previously, two people were injured. As a result of the attack, private houses were damaged.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73358",
    "title": "До медиків по допомогу звернувся 63-річний чоловік, який сьогодні близько 11:00 потрапив під російський…",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "during a fire in an apartment in the city of Pivdenne rescuers saved 4 people, including 3 children",
     "body": "This morning on Budivelnikiv Street a fire broke out in the kitchen of an apartment located on the 7th floor of a 9-storey residential building. During the extinguishing firefighters rescued four residents, including three children. All rescued suffered from poisoning by products…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-69888",
-   "title": "Внаслідок ворожої атаки поранено 19-річну дівчину та 53-річного чоловіка у Вознесенівському районі Запоріжжя",
-   "body": "Травмованим надали усю необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/69888",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-12T12:35:08Z",
-   "expires_at": "2026-12-13T00:35:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "As a result of the enemy attack, a 19-year-old girl and a 53-year-old man were injured in the Voynezensky district of Zaporizhzhia",
-    "body": "The injured were provided with all necessary medical assistance.",
     "by": "m2m100"
    }
   },
