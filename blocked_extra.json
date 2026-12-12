@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:19:38+00:00",
+ "generated": "2026-12-12T07:22:11+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 831
+     "measured": 829
     },
     "BY": {
      "confirmed": 0,
@@ -49,13 +49,13 @@
    "total_domains": 1903635,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 15.0
+   "seconds": 15.2
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 149,
-  "new_vs_ooni": 96,
+  "new_vs_ooni": 99,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -536,7 +536,7 @@
    "status": "listed",
    "last_seen": "2026-12-12",
    "category": "rights",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -1099,6 +1099,30 @@
    "well_known": false
   },
   {
+   "domain": "idelreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 341,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "kavkazr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 340,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "lemonde.fr",
    "country": "RU",
    "source": "censoredplanet",
@@ -1627,18 +1651,6 @@
    "well_known": false
   },
   {
-   "domain": "idelreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
    "domain": "instagram.fsaw1-13.fna.fbcdn.net",
    "country": "RU",
    "source": "censoredplanet",
@@ -1647,18 +1659,6 @@
    "rate": 0.77,
    "measurements": 342,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "kavkazr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 340,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
