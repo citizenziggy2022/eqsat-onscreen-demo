@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T08:41:52Z",
- "checked_at": "2026-12-12T08:41:52Z",
+ "updated": "2026-12-12T08:45:12Z",
+ "checked_at": "2026-12-12T08:45:12Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 531 вант. · 5 д 18 год"
+   "note": "Чоп (Тиса) → HU: 1567 вант. · 6 д 10 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -23,6 +23,10 @@
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 527 вант. · 4 д 15 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -44,15 +48,15 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 137,
-   "trucks": 526
+   "hours": 136,
+   "trucks": 523
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 167,
-   "trucks": 1454
+   "trucks": 1452
   },
   {
    "oblast": "lviv",
@@ -63,10 +67,17 @@
   },
   {
    "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 2
+  },
+  {
+   "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 59,
-   "trucks": 279
+   "trucks": 280
   },
   {
    "oblast": "lviv",
@@ -79,13 +90,6 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 68,
-   "trucks": 237
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
    "hours": 196,
    "trucks": 855
   },
@@ -93,8 +97,8 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 166,
-   "trucks": 634
+   "hours": 167,
+   "trucks": 636
   },
   {
    "oblast": "lviv",
@@ -142,15 +146,15 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 5.2,
-   "trucks": 28
+   "hours": 5,
+   "trucks": 27
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -163,7 +167,14 @@
    "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
-   "hours": 0.2,
+   "hours": 0.0,
+   "trucks": 1
+  },
+  {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
    "trucks": 1
   },
   {
@@ -227,7 +238,14 @@
    "name": "Лужанка",
    "to": "HU",
    "hours": 104,
-   "trucks": 236
+   "trucks": 237
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 154,
+   "trucks": 1567
   }
  ]
 }
