@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T09:28:42Z",
- "checked_at": "2026-12-12T09:28:42Z",
+ "updated": "2026-12-12T09:31:47Z",
+ "checked_at": "2026-12-12T09:31:47Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 702 вант. · 7 д 6 год"
+   "note": "Краківець → PL: 1370 вант. · 7 д 12 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -22,10 +22,17 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 180,
+   "trucks": 1370
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -52,7 +59,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 61,
-   "trucks": 288
+   "trucks": 289
   },
   {
    "oblast": "lviv",
@@ -94,7 +101,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -128,22 +135,22 @@
    "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
-   "hours": 0.5,
+   "hours": 0.0,
    "trucks": 2
   },
   {
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 0
+   "hours": 0.3,
+   "trucks": 1
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 38,
-   "trucks": 164
+   "trucks": 165
   },
   {
    "oblast": "odesa",
