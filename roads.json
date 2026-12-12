@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T14:15:42Z",
- "checked_at": "2026-12-12T14:15:42Z",
+ "updated": "2026-12-12T14:18:52Z",
+ "checked_at": "2026-12-12T14:18:52Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,11 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1824 вант. · 9 д 23 год"
+   "note": "Ягодин → PL: 1825 вант. · 9 д 23 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1583 вант. · 6 д 11 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,25 +22,14 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 516 вант. · 4 д 11 год"
+   "note": "Орлівка → RO: 515 вант. · 4 д 11 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1583 вант. · 6 д 11 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
-  {
-   "oblast": "lviv",
-   "name": "Грушів",
-   "to": "PL",
-   "hours": 13,
-   "trucks": 58
-  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -59,32 +52,25 @@
    "trucks": 780
   },
   {
-   "oblast": "lviv",
-   "name": "Шегині",
+   "oblast": "volyn",
+   "name": "Устилуг",
    "to": "PL",
-   "hours": 167,
-   "trucks": 632
-  },
-  {
-   "oblast": "lviv",
-   "name": "Шегині",
-   "to": "PL",
-   "hours": 175,
-   "trucks": 707
+   "hours": 71,
+   "trucks": 249
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 159,
-   "trucks": 1619
+   "trucks": 1622
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 239,
-   "trucks": 1824
+   "trucks": 1825
   },
   {
    "oblast": "volyn",
@@ -92,6 +78,13 @@
    "to": "PL",
    "hours": 192.3,
    "trucks": 651
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 145,
+   "trucks": 553
   },
   {
    "oblast": "chernivtsi",
@@ -112,7 +105,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 107,
-   "trucks": 516
+   "trucks": 515
   },
   {
    "oblast": "chernivtsi",
@@ -140,7 +133,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
