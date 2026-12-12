@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T18:48:27Z",
- "checked_at": "2026-12-12T18:48:27Z",
+ "updated": "2026-12-12T18:52:56Z",
+ "checked_at": "2026-12-12T18:52:56Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1606 вант. · 6 д 14 год"
+   "note": "Чоп (Тиса) → HU: 1602 вант. · 6 д 13 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1333 вант. · 5 д 11 год"
+   "note": "Порубне → RO: 1331 вант. · 5 д 11 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Рені → MD: 182 вант. · 1 д 21 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -49,7 +49,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 157,
-   "trucks": 1598
+   "trucks": 1595
   },
   {
    "oblast": "volyn",
@@ -69,8 +69,8 @@
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 144.8,
-   "trucks": 549
+   "hours": 144.5,
+   "trucks": 548
   },
   {
    "oblast": "chernivtsi",
@@ -84,7 +84,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 131,
-   "trucks": 1333
+   "trucks": 1331
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 6.2,
+   "trucks": 32
   },
   {
    "oblast": "chernivtsi",
@@ -98,7 +105,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -111,8 +118,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 2.8,
-   "trucks": 20
+   "hours": 2.5,
+   "trucks": 18
   },
   {
    "oblast": "vinnytsia",
@@ -120,6 +127,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 45,
+   "trucks": 182
   },
   {
    "oblast": "odesa",
@@ -174,8 +188,8 @@
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
-   "hours": 158,
-   "trucks": 1606
+   "hours": 157,
+   "trucks": 1602
   }
  ]
 }
