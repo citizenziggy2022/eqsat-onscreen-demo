@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:27:20+00:00",
+ "generated": "2026-12-12T10:29:24+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 831
+     "measured": 829
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 17.2
+   "seconds": 16.8
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -55,7 +55,7 @@
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 149,
-  "new_vs_ooni": 98,
+  "new_vs_ooni": 96,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 26,
@@ -536,7 +536,7 @@
    "status": "listed",
    "last_seen": "2026-12-12",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -1099,18 +1099,6 @@
    "well_known": false
   },
   {
-   "domain": "idelreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "lemonde.fr",
    "country": "RU",
    "source": "censoredplanet",
@@ -1635,6 +1623,18 @@
    "rate": 0.77,
    "measurements": 343,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "idelreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 341,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
