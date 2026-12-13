@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-13T04:25:47Z",
+ "updated": "2026-12-13T04:27:11Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
    "regions": [
     "cherkasy",
+    "chernihiv",
     "crimea",
     "dnipro",
     "donetsk",
@@ -13,7 +14,7 @@
     "vinnytsia",
     "zhytomyr"
    ],
-   "areas": 26
+   "areas": 28
   },
   "ARTILLERY": {
    "regions": [
@@ -1853,12 +1854,15 @@
      },
      "kyivobl": {
       "AIR": 1
+     },
+     "chernihiv": {
+      "AIR": 1
      }
     },
     "partial": true,
     "first_at": "2026-12-12T22:00:53Z",
-    "samples": 247,
-    "last_at": "2026-12-13T04:25:47Z",
+    "samples": 248,
+    "last_at": "2026-12-13T04:27:11Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -1890,9 +1894,10 @@
     "gap_count": 4
    }
   },
-  "last_at": "2026-12-13T04:25:47Z",
+  "last_at": "2026-12-13T04:27:11Z",
   "active": [
    "cherkasy:AIR",
+   "chernihiv:AIR",
    "crimea:AIR",
    "dnipro:AIR",
    "dnipro:ARTILLERY",
