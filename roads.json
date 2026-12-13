@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-13T19:56:43Z",
- "checked_at": "2026-12-13T19:56:43Z",
+ "updated": "2026-12-13T20:01:24Z",
+ "checked_at": "2026-12-13T20:01:24Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 825 вант. · 7 д 23 год"
+   "note": "Угринів → PL: 827 вант. · 8 д 0 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 909 вант. · 8 д 18 год"
+   "note": "Ягодин → PL: 1823 вант. · 9 д 23 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1459 вант. · 5 д 23 год"
+   "note": "Чоп (Тиса) → HU: 1457 вант. · 5 д 23 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1144 вант. · 4 д 16 год"
+   "note": "Порубне → RO: 1141 вант. · 4 д 16 год"
   },
   "odesa": {
    "status": "outage",
@@ -32,6 +32,20 @@
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 160,
+   "trucks": 1225
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 111,
+   "trucks": 423
+  },
+  {
+   "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 73,
@@ -41,15 +55,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 191,
-   "trucks": 825
+   "hours": 192.0,
+   "trucks": 827
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
    "hours": 210,
-   "trucks": 909
+   "trucks": 910
   },
   {
    "oblast": "lviv",
@@ -63,7 +77,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 188,
-   "trucks": 755
+   "trucks": 758
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 239,
+   "trucks": 1823
   },
   {
    "oblast": "zakarpattia",
@@ -91,7 +112,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 112,
-   "trucks": 1144
+   "trucks": 1141
   },
   {
    "oblast": "chernivtsi",
@@ -189,7 +210,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 143,
-   "trucks": 1459
+   "trucks": 1457
   }
  ]
 }
