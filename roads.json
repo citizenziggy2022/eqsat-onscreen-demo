@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T10:20:01Z",
- "checked_at": "2026-12-13T10:20:01Z",
+ "updated": "2026-12-13T10:23:43Z",
+ "checked_at": "2026-12-13T10:23:43Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,11 +10,15 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 899 вант. · 8 д 15 год"
+   "note": "Устилуг → PL: 900 вант. · 8 д 16 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Дякове → RO: 502 вант. · 5 д 11 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1198 вант. · 4 д 21 год"
+   "note": "Порубне → RO: 1199 вант. · 4 д 22 год"
   },
   "odesa": {
    "status": "outage",
@@ -22,11 +26,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -35,14 +35,14 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 1
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 121,
-   "trucks": 461
+   "trucks": 460
   },
   {
    "oblast": "lviv",
@@ -76,15 +76,15 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 207,
-   "trucks": 899
+   "hours": 208,
+   "trucks": 900
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 156,
-   "trucks": 590
+   "trucks": 589
   },
   {
    "oblast": "lviv",
@@ -99,6 +99,13 @@
    "to": "PL",
    "hours": 178,
    "trucks": 607
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 131,
+   "trucks": 502
   },
   {
    "oblast": "chernivtsi",
@@ -118,8 +125,8 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 117,
-   "trucks": 1198
+   "hours": 118,
+   "trucks": 1199
   },
   {
    "oblast": "chernivtsi",
@@ -140,14 +147,14 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 30,
-   "trucks": 129
+   "trucks": 131
   },
   {
    "oblast": "odesa",
@@ -189,7 +196,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   }
  ]
 }
