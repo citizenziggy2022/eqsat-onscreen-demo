@@ -1,24 +1,20 @@
 {
- "updated": "2026-12-13T23:39:31Z",
- "checked_at": "2026-12-13T23:39:31Z",
+ "updated": "2026-12-13T23:43:20Z",
+ "checked_at": "2026-12-13T23:43:20Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 744 вант. · 7 д 17 год"
+   "note": "Угринів → PL: 824 вант. · 7 д 23 год"
   },
   "volyn": {
    "status": "outage",
    "note": "Ягодин → PL: 1796 вант. · 9 д 20 год"
   },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 474 вант. · 5 д 4 год"
-  },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1104 вант. · 4 д 12 год"
+   "note": "Порубне → RO: 1101 вант. · 4 д 12 год"
   },
   "odesa": {
    "status": "outage",
@@ -27,9 +23,20 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "ok",
+   "note": "Малий Березний → SK: 0 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 13,
+   "trucks": 57
+  },
   {
    "oblast": "lviv",
    "name": "Смільниця",
@@ -41,15 +48,15 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 73,
-   "trucks": 344
+   "hours": 191,
+   "trucks": 824
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
    "hours": 71,
-   "trucks": 246
+   "trucks": 243
   },
   {
    "oblast": "lviv",
@@ -69,8 +76,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 159,
-   "trucks": 1391
+   "hours": 158,
+   "trucks": 1388
   },
   {
    "oblast": "volyn",
@@ -85,13 +92,6 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 2
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 124,
-   "trucks": 474
   },
   {
    "oblast": "chernivtsi",
@@ -112,7 +112,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 108,
-   "trucks": 1104
+   "trucks": 1101
   },
   {
    "oblast": "chernivtsi",
@@ -141,13 +141,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Рені",
-   "to": "MD",
-   "hours": 25,
-   "trucks": 104
   },
   {
    "oblast": "odesa",
