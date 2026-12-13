@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T05:11:15Z",
- "checked_at": "2026-12-13T05:11:15Z",
+ "updated": "2026-12-13T05:14:37Z",
+ "checked_at": "2026-12-13T05:14:37Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 818 вант. · 7 д 20 год"
+   "note": "Угринів → PL: 819 вант. · 7 д 20 год"
   },
   "volyn": {
    "status": "outage",
@@ -26,10 +26,17 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 903 вант. · 8 д 1 год"
+   "note": "Ужгород → SK: 901 вант. · 8 д 1 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 14.2,
+   "trucks": 62
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -39,24 +46,38 @@
   },
   {
    "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 169,
+   "trucks": 1471
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 175,
+   "trucks": 533
+  },
+  {
+   "oblast": "lviv",
    "name": "Смільниця",
    "to": "PL",
-   "hours": 0.0,
-   "trucks": 2
+   "hours": 0.2,
+   "trucks": 3
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 63,
-   "trucks": 299
+   "trucks": 300
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 188,
-   "trucks": 818
+   "trucks": 819
   },
   {
    "oblast": "volyn",
@@ -119,7 +140,7 @@
    "name": "Мамалига",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "vinnytsia",
@@ -189,7 +210,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 193,
-   "trucks": 903
+   "trucks": 901
   },
   {
    "oblast": "zakarpattia",
