@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-13T10:00:17Z",
+ "generated_at": "2026-12-13T10:33:55Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 0, showing 2"
+   "status": "ok: kept 4 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83126",
+   "title": "внаслідок російського обстрілу травмувалася жінка",
+   "body": "Сталося часткове руйнування та загоряння квартири у багатоповерхівці. Рятувальники вивели із осередку небезпеки постраждалу та передали її лікарям \"швидкої\". Вогнеборці ліквідували пожежу. ▪ Кількість постраждалих уточнюється. На місці працювали усі екстрені…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83126",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-13T10:31:07Z",
+   "expires_at": "2026-12-13T22:31:07Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of Russian shelling a woman was injured",
+    "body": "A partial destruction and ignition of an apartment occurred in a high-rise building. Rescuers evacuated the victim from the danger zone and handed her over to the doctors of the emergency service. Firefighters extinguished the fire. ▪ The number of victims is being clarified. All emergency services worked at the scene…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-83119",
    "title": "внаслідок російського удару виникли руйнування та пожежа на трьох локаціях.",
    "body": "Надзвичайники врятували 2 людей, 1 з яких отримала травми Пошкоджені приватні й багатоквартирні житлові будинки, господарчі споруди та автомобілі. Рятувальники оперативно ліквідували загоряння. Сайт • Fb • X • IG • YT • TT",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of the Russian strike, destruction and fire occurred at three locations.",
     "body": "Rescuers saved 2 people, 1 of whom was injured. Damaged private and multi-apartment residential buildings, outbuildings and cars. Rescuers quickly extinguished the fire. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83115",
-   "title": "вночі в одному з районів внаслідок російського удару загорівся житловий будинок, постраждала 1 людина",
-   "body": "Рятувальники ліквідували пожежу. На місці події працювали підрозділи ДСНС та інші служби. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83115",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-13T07:19:29Z",
-   "expires_at": "2026-12-13T19:19:29Z",
-   "auto": true,
-   "en_mt": {
-    "title": "at night in one of the districts as a result of the Russian strike a residential building caught fire, 1 person was injured",
-    "body": "Rescuers have extinguished the fire. Units of the State Emergency Service and other services worked at the scene. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
