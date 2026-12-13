@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T17:51:22Z",
- "checked_at": "2026-12-13T17:51:22Z",
+ "updated": "2026-12-13T17:55:52Z",
+ "checked_at": "2026-12-13T17:55:52Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -12,17 +12,17 @@
    "status": "outage",
    "note": "Устилуг → PL: 909 вант. · 8 д 18 год"
   },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Дякове → RO: 493 вант. · 5 д 9 год"
-  },
   "chernivtsi": {
    "status": "ok",
-   "note": "Красноїльськ → RO: 25 вант. · 4 год"
+   "note": "Красноїльськ → RO: 25 вант. · 3 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 453 вант. · 3 д 23 год"
+   "note": "Орлівка → RO: 452 вант. · 3 д 23 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Лужанка → HU: 281 вант. · 5 д 4 год"
   }
  },
  "queue": [
@@ -35,24 +35,17 @@
   },
   {
    "oblast": "lviv",
-   "name": "Краківець",
+   "name": "Рава-Руська",
    "to": "PL",
-   "hours": 109,
-   "trucks": 420
+   "hours": 168.8,
+   "trucks": 1462
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 169,
-   "trucks": 1463
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 166,
-   "trucks": 503
+   "hours": 165,
+   "trucks": 501
   },
   {
    "oblast": "lviv",
@@ -97,13 +90,6 @@
    "trucks": 746
   },
   {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 129,
-   "trucks": 493
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -114,7 +100,7 @@
    "oblast": "chernivtsi",
    "name": "Красноїльськ",
    "to": "RO",
-   "hours": 3.6,
+   "hours": 3,
    "trucks": 25
   },
   {
@@ -122,7 +108,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 95,
-   "trucks": 453
+   "trucks": 452
   },
   {
    "oblast": "chernivtsi",
@@ -149,8 +135,15 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 9
+   "hours": 0.3,
+   "trucks": 10
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 32,
+   "trucks": 133
   },
   {
    "oblast": "odesa",
@@ -214,6 +207,13 @@
    "to": "HU",
    "hours": 22.5,
    "trucks": 59
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 124,
+   "trucks": 281
   }
  ]
 }
