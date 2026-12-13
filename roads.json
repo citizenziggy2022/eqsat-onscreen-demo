@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T11:38:51Z",
- "checked_at": "2026-12-13T11:38:51Z",
+ "updated": "2026-12-13T11:43:00Z",
+ "checked_at": "2026-12-13T11:43:00Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 839 вант. · 8 д 2 год"
+   "note": "Угринів → PL: 838 вант. · 8 д 2 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1821 вант. · 9 д 23 год"
+   "note": "Устилуг → PL: 909 вант. · 8 д 18 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,7 +18,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 476 вант. · 4 д 4 год"
+   "note": "Орлівка → RO: 479 вант. · 4 д 4 год"
   },
   "zakarpattia": {
    "status": "ok",
@@ -26,13 +26,6 @@
   }
  },
  "queue": [
-  {
-   "oblast": "lviv",
-   "name": "Краківець",
-   "to": "PL",
-   "hours": 167,
-   "trucks": 1271
-  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -66,14 +59,21 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 194,
-   "trucks": 839
+   "trucks": 838
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 71,
-   "trucks": 245
+   "hours": 70,
+   "trucks": 243
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 210,
+   "trucks": 909
   },
   {
    "oblast": "lviv",
@@ -88,20 +88,6 @@
    "to": "PL",
    "hours": 184,
    "trucks": 743
-  },
-  {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 239,
-   "trucks": 1821
-  },
-  {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 0.2,
-   "trucks": 23
   },
   {
    "oblast": "volyn",
@@ -122,7 +108,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 100,
-   "trucks": 476
+   "trucks": 479
   },
   {
    "oblast": "chernivtsi",
@@ -135,8 +121,8 @@
    "oblast": "odesa",
    "name": "Виноградівка",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 8
+   "hours": 0.3,
+   "trucks": 10
   },
   {
    "oblast": "odesa",
