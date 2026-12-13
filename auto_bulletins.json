@@ -1,18 +1,18 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-13T14:37:12Z",
+ "generated_at": "2026-12-13T14:38:56Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 1, showing 2"
+   "status": "ok: kept 5 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 0 / dropped 10, showing 0"
+   "status": "ok: kept 0 / dropped 9, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -95,20 +95,20 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-83119",
-   "title": "внаслідок російського удару виникли руйнування та пожежа на трьох локаціях.",
-   "body": "Надзвичайники врятували 2 людей, 1 з яких отримала травми Пошкоджені приватні й багатоквартирні житлові будинки, господарчі споруди та автомобілі. Рятувальники оперативно ліквідували загоряння. Сайт • Fb • X • IG • YT • TT",
+   "id": "auto-dsns_telegram-83131",
+   "title": "Розбите скло, обпалений метал і тиша, у якій чути лише сирени та швидкі кроки рятувальників.",
+   "body": "Звичайний міський автобус у Запоріжжі, де ще кілька хвилин тому вирувало просте людське життя, цинічно обстріляли росіяни… Для рятувальників ДСНС найважче в таких виїздах – бачити сліди мирної буденності там, куди прицільно вдарила війна. І працювати під…",
    "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83119",
+   "source_url": "https://t.me/dsns_telegram/83131",
    "region": "Україна",
    "category": "Офіційно / Official",
    "severity": "info",
-   "issued_at": "2026-12-13T08:28:30Z",
-   "expires_at": "2026-12-13T20:28:30Z",
+   "issued_at": "2026-12-13T11:30:39Z",
+   "expires_at": "2026-12-13T23:30:39Z",
    "auto": true,
    "en_mt": {
-    "title": "as a result of the Russian strike, destruction and fire occurred at three locations.",
-    "body": "Rescuers saved 2 people, 1 of whom was injured. Damaged private and multi-apartment residential buildings, outbuildings and cars. Rescuers quickly extinguished the fire. Site • Fb • X • IG • YT • TT",
+    "title": "Broken glass, scorched metal and the silence, in which you can only hear sirens and the quick steps of rescuers.",
+    "body": "An ordinary city bus in Zaporizhzhia, where just a few minutes ago ordinary human life was in full swing, was cynically shelled by Russians… For rescuers of the DSNs, the hardest thing in such trips is to see the signs of peaceful everyday life where war has struck deliberately. And to work under…",
     "by": "m2m100"
    }
   }
