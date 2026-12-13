@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:54:02+00:00",
+ "generated": "2026-12-13T17:55:31+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.4
+   "seconds": 19.5
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -204,7 +204,7 @@
    "status": "listed",
    "last_seen": "2026-12-13",
    "category": "news",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -536,7 +536,7 @@
    "status": "listed",
    "last_seen": "2026-12-13",
    "category": "rights",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -647,7 +647,7 @@
    "status": "listed",
    "last_seen": "2026-12-13",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -1171,18 +1171,6 @@
    "well_known": false
   },
   {
-   "domain": "severreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "speedify.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1695,6 +1683,18 @@
    "rate": 0.77,
    "measurements": 341,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "severreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 341,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
