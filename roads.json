@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T10:01:24Z",
- "checked_at": "2026-12-14T10:01:24Z",
+ "updated": "2026-12-14T10:05:20Z",
+ "checked_at": "2026-12-14T10:05:20Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,11 +10,11 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 551 вант. · 7 д 3 год"
+   "note": "Ягодин → PL: 1703 вант. · 9 д 7 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 471 вант. · 5 д 3 год"
+   "note": "Ужгород → SK: 802 вант. · 7 д 2 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -26,6 +26,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 152,
+   "trucks": 1164
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -62,32 +69,53 @@
    "trucks": 817
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 63,
+   "trucks": 221
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 136,
-   "trucks": 515
+   "hours": 137,
+   "trucks": 516
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 186,
-   "trucks": 754
+   "trucks": 753
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 148,
-   "trucks": 1300
+   "trucks": 1301
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 223,
+   "trucks": 1703
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 18
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 171,
-   "trucks": 551
+   "trucks": 552
   },
   {
    "oblast": "zakarpattia",
@@ -126,13 +154,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Виноградівка",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 2
-  },
-  {
-   "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
    "hours": 0.0,
@@ -142,8 +163,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 14.1,
-   "trucks": 66
+   "hours": 13.3,
+   "trucks": 62
   },
   {
    "oblast": "odesa",
@@ -193,6 +214,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 170,
+   "trucks": 802
   },
   {
    "oblast": "zakarpattia",
