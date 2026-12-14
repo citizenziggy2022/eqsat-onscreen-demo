@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-13T23:40:05+00:00",
+ "generated": "2026-12-14T00:41:29+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
    "endpoint": "https://data.censoredplanet.org/query",
    "protocol": "HTTPS (Hyperquack)",
    "window": {
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-13"
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-14"
    },
    "domains_tested": 869,
    "query_errors": 2,
    "baseline_unexpected_share": {
     "RU": 0.0,
     "UA": 0.0,
-    "BY": 0.0,
+    "BY": 0.541,
     "MD": 0.0
    },
    "totals": {
     "RU": {
      "confirmed": 0,
      "likely": 78,
-     "measured": 829
+     "measured": 830
     },
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 829
+     "measured": 830
     },
     "BY": {
      "confirmed": 0,
-     "likely": 26,
+     "likely": 1,
      "measured": 839
     },
     "MD": {
@@ -40,26 +40,26 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 16.9
+   "seconds": 19.7
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
    "endpoint": "https://antifilter.download/list/domains.lst",
-   "updated": "2026-12-13T07:44:43+00:00",
-   "total_domains": 1903639,
+   "updated": "2026-12-13T23:43:45+00:00",
+   "total_domains": 1903654,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 12.6
+   "seconds": 34.0
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 149,
-  "new_vs_ooni": 95,
+  "items": 124,
+  "new_vs_ooni": 70,
   "by_source_country": {
    "rkn/RU": 45,
-   "censoredplanet/BY": 26,
-   "censoredplanet/RU": 78
+   "censoredplanet/RU": 78,
+   "censoredplanet/BY": 1
   }
  },
  "items": [
@@ -95,40 +95,16 @@
   },
   {
    "domain": "svoboda.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "svoboda.org",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 343,
+   "measurements": 170,
    "category": "news",
    "also": [
     "rkn"
    ],
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "currenttime.tv",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": true
   },
@@ -139,12 +115,12 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 338,
+   "measurements": 168,
    "category": "news",
    "also": [
     "rkn"
    ],
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -343,8 +319,8 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.9,
-   "measurements": 87,
+   "rate": 0.89,
+   "measurements": 37,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -356,24 +332,12 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 687,
+   "measurements": 342,
    "category": "news",
    "also": [
     "rkn"
    ],
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "dw.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -382,25 +346,13 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 344,
+   "rate": 0.76,
+   "measurements": 169,
    "category": "news",
    "also": [
     "rkn"
    ],
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "rferl.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -410,7 +362,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 334,
+   "measurements": 170,
    "category": "news",
    "also": [
     "rkn"
@@ -424,25 +376,13 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 331,
+   "rate": 0.77,
+   "measurements": 167,
    "category": "news",
    "also": [
     "rkn"
    ],
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "euronews.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -467,36 +407,12 @@
   },
   {
    "domain": "occrp.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "occrp.org",
    "country": "RU",
    "source": "rkn",
    "status": "listed",
    "last_seen": "2026-12-13",
    "category": "news",
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "hrw.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "rights",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -551,41 +467,17 @@
   },
   {
    "domain": "rsf.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "rights",
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "rsf.org",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 339,
+   "rate": 0.76,
+   "measurements": 169,
    "category": "rights",
    "also": [
     "rkn"
    ],
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "cpj.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.75,
-   "measurements": 88,
-   "category": "rights",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -596,18 +488,6 @@
    "last_seen": "2026-12-13",
    "category": "rights",
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "freedomhouse.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "rights",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -657,7 +537,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 344,
+   "measurements": 173,
    "category": "vpn",
    "also": [
     "rkn"
@@ -697,36 +577,12 @@
   },
   {
    "domain": "psiphon.ca",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "vpn",
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "psiphon.ca",
    "country": "RU",
    "source": "rkn",
    "status": "listed",
    "last_seen": "2026-12-13",
    "category": "vpn",
    "new_vs_ooni": false,
-   "well_known": true
-  },
-  {
-   "domain": "surfshark.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "vpn",
-   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -746,7 +602,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.74,
-   "measurements": 339,
+   "measurements": 168,
    "category": "vpn",
    "also": [
     "rkn"
@@ -771,7 +627,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 696,
+   "measurements": 347,
    "category": "vpn",
    "also": [
     "rkn"
@@ -785,8 +641,8 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 691,
+   "rate": 0.79,
+   "measurements": 352,
    "category": "platform",
    "also": [
     "rkn"
@@ -826,18 +682,6 @@
   },
   {
    "domain": "patreon.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "platform",
-   "new_vs_ooni": true,
-   "well_known": true
-  },
-  {
-   "domain": "patreon.com",
    "country": "RU",
    "source": "rkn",
    "status": "listed",
@@ -852,131 +696,11 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 332,
+   "rate": 0.75,
+   "measurements": 167,
    "category": "platform",
    "new_vs_ooni": true,
    "well_known": true
-  },
-  {
-   "domain": "svaboda.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 1.0,
-   "measurements": 45,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "azattyq.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "change.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "humr",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "fidh.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "humr",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "hornet.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "lgbt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "ndi.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "polr",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "radiosvoboda.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "rfi.fr",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "safervpn.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.89,
-   "measurements": 37,
-   "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "article19.org",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.86,
-   "measurements": 36,
-   "category": "humr",
-   "new_vs_ooni": true,
-   "well_known": false
   },
   {
    "domain": "tx.me",
@@ -984,57 +708,9 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.79,
-   "measurements": 356,
+   "rate": 0.81,
+   "measurements": 182,
    "category": "grp",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "bitmask.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 343,
-   "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "media.fevn1-1.fna.whatsapp.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 349,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "mmg.whatsapp.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 350,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "sibreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 342,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1044,8 +720,8 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.78,
-   "measurements": 343,
+   "rate": 0.8,
+   "measurements": 176,
    "category": "grp",
    "new_vs_ooni": true,
    "well_known": false
@@ -1056,9 +732,45 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 351,
+   "rate": 0.79,
+   "measurements": 177,
    "category": "grp",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "privatevpn.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.79,
+   "measurements": 177,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "sibreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.79,
+   "measurements": 175,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "votvot.tv",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.79,
+   "measurements": 175,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1068,8 +780,128 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
+   "rate": 0.78,
+   "measurements": 171,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "bitmask.net",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 172,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "mmg.whatsapp.net",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 175,
+   "category": "comt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "pps.whatsapp.net",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 173,
+   "category": "comt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "ru.krymr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 174,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "severreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 174,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "speedify.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 171,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "threema.ch",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 174,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "thunder.free-signal.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 174,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "tuta.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 176,
+   "category": "comt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "zeit.de",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 170,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1081,8 +913,20 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 345,
+   "measurements": 171,
    "category": "comt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "grindr.mobi",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 169,
+   "category": "lgbt",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1093,7 +937,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 341,
+   "measurements": 174,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1105,7 +949,19 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 340,
+   "measurements": 173,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "ktat.krymr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 172,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1117,7 +973,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 341,
+   "measurements": 168,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1129,68 +985,32 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 341,
+   "measurements": 171,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "pps.whatsapp.net",
+   "domain": "media.fevn1-1.fna.whatsapp.net",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 341,
+   "measurements": 172,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "privatevpn.com",
+   "domain": "pbs.twimg.com",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 349,
-   "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "speedify.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 338,
-   "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "spiegel.de",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "tuta.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "comt",
+   "measurements": 172,
+   "category": "grp",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1201,7 +1021,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 335,
+   "measurements": 168,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1213,20 +1033,20 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 344,
+   "measurements": 172,
    "category": "anon",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "votvot.tv",
+   "domain": "vector.im",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 337,
-   "category": "news",
+   "measurements": 171,
+   "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1237,20 +1057,8 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 678,
+   "measurements": 334,
    "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "zeit.de",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 339,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1261,20 +1069,8 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 344,
+   "measurements": 172,
    "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "azatliq.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 338,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1285,32 +1081,8 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 679,
+   "measurements": 331,
    "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "dit.whatsapp.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 339,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "grindr.mobi",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 338,
-   "category": "lgbt",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1321,7 +1093,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 338,
+   "measurements": 168,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
@@ -1333,43 +1105,31 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 669,
+   "measurements": 332,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "pbs.twimg.com",
+   "domain": "perplexity.ai",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 339,
-   "category": "grp",
+   "measurements": 174,
+   "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "radiomarsho.com",
+   "domain": "spiegel.de",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 334,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "ru.krymr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 339,
+   "measurements": 171,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1381,20 +1141,8 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 343,
+   "measurements": 173,
    "category": "grp",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "threema.ch",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 340,
-   "category": "anon",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1405,20 +1153,8 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 337,
+   "measurements": 167,
    "category": "anon",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "vector.im",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 340,
-   "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1429,7 +1165,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 342,
+   "measurements": 172,
    "category": "grp",
    "new_vs_ooni": true,
    "well_known": false
@@ -1441,20 +1177,20 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 331,
+   "measurements": 165,
    "category": "anon",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "ktat.krymr.com",
+   "domain": "dit.whatsapp.net",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.75,
-   "measurements": 336,
-   "category": "news",
+   "measurements": 168,
+   "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1465,56 +1201,32 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.75,
-   "measurements": 337,
+   "measurements": 165,
    "category": "comt",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "thunder.free-signal.com",
+   "domain": "radiomarsho.com",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.75,
-   "measurements": 336,
-   "category": "anon",
+   "measurements": 167,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
   {
-   "domain": "startmail.com",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.54,
-   "measurements": 24,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "perplexity.ai",
+   "domain": "azatliq.org",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.53,
-   "measurements": 253,
-   "category": "comt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "posteo.de",
-   "country": "BY",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.52,
-   "measurements": 23,
-   "category": "comt",
+   "rate": 0.74,
+   "measurements": 165,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1525,7 +1237,31 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.79,
-   "measurements": 349,
+   "measurements": 174,
+   "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "i.instagram.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.79,
+   "measurements": 175,
+   "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "web.facebook.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.79,
+   "measurements": 171,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
@@ -1537,20 +1273,32 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 348,
+   "measurements": 171,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "riseup.net",
+   "domain": "hornet.com",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 347,
-   "category": "anon",
+   "measurements": 170,
+   "category": "lgbt",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "lookaside.facebook.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.78,
+   "measurements": 175,
+   "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
@@ -1561,7 +1309,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 349,
+   "measurements": 176,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
@@ -1573,32 +1321,32 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 349,
+   "measurements": 174,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "web.facebook.com",
+   "domain": "static.xx.fbcdn.net",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.78,
-   "measurements": 341,
+   "measurements": 174,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "cyberghostvpn.com",
+   "domain": "staticxx.facebook.com",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 342,
-   "category": "anon",
+   "rate": 0.78,
+   "measurements": 171,
+   "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
@@ -1609,32 +1357,20 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 347,
+   "measurements": 174,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "hornet.com",
+   "domain": "hola.org",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 343,
-   "category": "lgbt",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "i.instagram.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 343,
-   "category": "grp",
+   "measurements": 171,
+   "category": "anon",
    "new_vs_ooni": false,
    "well_known": false
   },
@@ -1645,20 +1381,20 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 342,
+   "measurements": 174,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "lookaside.facebook.com",
+   "domain": "riseup.net",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 346,
-   "category": "grp",
+   "measurements": 172,
+   "category": "anon",
    "new_vs_ooni": false,
    "well_known": false
   },
@@ -1669,7 +1405,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 346,
+   "measurements": 173,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
@@ -1681,67 +1417,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.77,
-   "measurements": 341,
-   "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "severreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 341,
-   "category": "news",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "static.xx.fbcdn.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.77,
-   "measurements": 343,
-   "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "external.xx.fbcdn.net",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 339,
-   "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "hola.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 338,
-   "category": "anon",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "scontent-frt3-2.cdninstagram.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 339,
+   "measurements": 171,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
@@ -1752,20 +1428,56 @@
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
-   "rate": 0.76,
-   "measurements": 334,
+   "rate": 0.77,
+   "measurements": 170,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
   },
   {
-   "domain": "staticxx.facebook.com",
+   "domain": "cyberghostvpn.com",
    "country": "RU",
    "source": "censoredplanet",
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.76,
-   "measurements": 339,
+   "measurements": 168,
+   "category": "anon",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "external.xx.fbcdn.net",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.76,
+   "measurements": 170,
+   "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "scontent-frt3-2.cdninstagram.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.76,
+   "measurements": 168,
+   "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "video.cdninstagram.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.76,
+   "measurements": 171,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
@@ -1777,19 +1489,7 @@
    "status": "likely",
    "last_seen": "2026-12-09",
    "rate": 0.75,
-   "measurements": 337,
-   "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "video.cdninstagram.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-09",
-   "rate": 0.75,
-   "measurements": 338,
+   "measurements": 168,
    "category": "grp",
    "new_vs_ooni": false,
    "well_known": false
