@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-14T06:52:22Z",
- "checked_at": "2026-12-14T06:52:22Z",
+ "updated": "2026-12-14T06:56:18Z",
+ "checked_at": "2026-12-14T06:56:18Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
    "note": "Угринів → PL: 809 вант. · 7 д 19 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Ужгород → SK: 802 вант. · 7 д 2 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Ужгород → SK: 802 вант. · 7 д 2 год"
   }
  },
  "queue": [
@@ -31,7 +31,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 100,
-   "trucks": 386
+   "trucks": 387
   },
   {
    "oblast": "lviv",
@@ -53,6 +53,13 @@
    "to": "PL",
    "hours": 187,
    "trucks": 809
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 119,
+   "trucks": 456
   },
   {
    "oblast": "chernivtsi",
