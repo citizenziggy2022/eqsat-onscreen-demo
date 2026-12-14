@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T03:33:00Z",
- "checked_at": "2026-12-14T03:33:00Z",
+ "updated": "2026-12-14T03:36:41Z",
+ "checked_at": "2026-12-14T03:36:41Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
-   "status": "ok",
-   "note": "Смільниця → PL: 4 вант. · 0 год"
+   "status": "outage",
+   "note": "Угринів → PL: 806 вант. · 7 д 19 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1366 вант. · 5 д 13 год"
+   "note": "Дякове → RO: 458 вант. · 4 д 23 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -38,6 +38,13 @@
    "trucks": 4
   },
   {
+   "oblast": "lviv",
+   "name": "Угринів",
+   "to": "PL",
+   "hours": 187,
+   "trucks": 806
+  },
+  {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
@@ -56,7 +63,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 153,
-   "trucks": 1340
+   "trucks": 1336
   },
   {
    "oblast": "zakarpattia",
@@ -105,7 +112,7 @@
    "name": "Мамалига",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "vinnytsia",
@@ -126,7 +133,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -183,13 +190,6 @@
    "to": "HU",
    "hours": 116,
    "trucks": 264
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Чоп (Тиса)",
-   "to": "HU",
-   "hours": 133,
-   "trucks": 1366
   }
  ]
 }
