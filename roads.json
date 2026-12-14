@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T02:50:46Z",
- "checked_at": "2026-12-14T02:50:46Z",
+ "updated": "2026-12-14T02:54:35Z",
+ "checked_at": "2026-12-14T02:54:35Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
-   "status": "limited",
-   "note": "Угринів → PL: 324 вант. · 2 д 21 год"
+   "status": "outage",
+   "note": "Краківець → PL: 1175 вант. · 6 д 10 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 231 вант. · 2 д 19 год"
+   "status": "outage",
+   "note": "Устилуг → PL: 899 вант. · 8 д 16 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 821 вант. · 7 д 7 год"
+   "note": "Ужгород → SK: 820 вант. · 7 д 7 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -30,6 +30,20 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 154,
+   "trucks": 1175
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 105,
+   "trucks": 399
+  },
   {
    "oblast": "lviv",
    "name": "Смільниця",
@@ -48,14 +62,21 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 67,
-   "trucks": 231
+   "hours": 66,
+   "trucks": 227
+  },
+  {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 208,
+   "trucks": 899
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 120.8,
+   "hours": 120.5,
    "trucks": 460
   },
   {
@@ -161,7 +182,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 175,
-   "trucks": 821
+   "trucks": 820
   },
   {
    "oblast": "zakarpattia",
@@ -175,7 +196,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 135,
-   "trucks": 1377
+   "trucks": 1374
   }
  ]
 }
