@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T17:52:18Z",
- "checked_at": "2026-12-14T17:52:18Z",
+ "updated": "2026-12-14T17:56:07Z",
+ "checked_at": "2026-12-14T17:56:07Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,19 +10,19 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 555 вант. · 7 д 4 год"
+   "note": "Ягодин → PL: 556 вант. · 7 д 4 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "note": "Дяківці → RO: 1 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 438 вант. · 3 д 19 год"
+   "note": "Орлівка → RO: 440 вант. · 3 д 19 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Лужанка → HU: 241 вант. · 4 д 10 год"
+   "note": "Лужанка → HU: 239 вант. · 4 д 9 год"
   }
  },
  "queue": [
@@ -32,6 +32,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 174,
+   "trucks": 1512
   },
   {
    "oblast": "lviv",
@@ -80,21 +87,21 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 172,
-   "trucks": 555
+   "trucks": 556
   },
   {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
    "hours": 91,
-   "trucks": 438
+   "trucks": 440
   },
   {
    "oblast": "chernivtsi",
@@ -129,7 +136,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -163,15 +170,15 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 13.3,
-   "trucks": 37
+   "hours": 13.8,
+   "trucks": 38
   },
   {
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 106,
-   "trucks": 241
+   "hours": 105,
+   "trucks": 239
   }
  ]
 }
