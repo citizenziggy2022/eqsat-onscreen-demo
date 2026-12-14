@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T06:30:07Z",
- "checked_at": "2026-12-14T06:30:07Z",
+ "updated": "2026-12-14T06:33:54Z",
+ "checked_at": "2026-12-14T06:33:54Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 411 вант. · 3 д 14 год"
+   "note": "Орлівка → RO: 410 вант. · 3 д 14 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 2 вант. · 0 год"
+   "status": "outage",
+   "note": "Чоп (Тиса) → HU: 1362 вант. · 5 д 13 год"
   }
  },
  "queue": [
@@ -59,7 +59,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 86,
-   "trucks": 411
+   "trucks": 410
   },
   {
    "oblast": "chernivtsi",
@@ -143,7 +143,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
@@ -151,6 +151,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 133,
+   "trucks": 1362
   }
  ]
 }
