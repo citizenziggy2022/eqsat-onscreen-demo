@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:31:21+00:00",
+ "generated": "2026-12-14T08:02:48+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2026-12-14"
    },
    "domains_tested": 869,
-   "query_errors": 1,
+   "query_errors": 2,
    "baseline_unexpected_share": {
     "RU": 0.0,
     "UA": 0.0,
@@ -20,8 +20,8 @@
    "totals": {
     "RU": {
      "confirmed": 0,
-     "likely": 77,
-     "measured": 829
+     "likely": 78,
+     "measured": 819
     },
     "UA": {
      "confirmed": 0,
@@ -40,25 +40,25 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.9
+   "seconds": 19.5
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
    "endpoint": "https://antifilter.download/list/domains.lst",
-   "updated": "2026-12-13T23:43:45+00:00",
+   "updated": "2026-12-14T07:47:01+00:00",
    "total_domains": 1903654,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 20.2
+   "seconds": 13.0
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 123,
-  "new_vs_ooni": 69,
+  "items": 124,
+  "new_vs_ooni": 70,
   "by_source_country": {
    "rkn/RU": 45,
-   "censoredplanet/RU": 77,
+   "censoredplanet/RU": 78,
    "censoredplanet/BY": 1
   }
  },
@@ -68,7 +68,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -78,7 +78,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -88,7 +88,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -128,7 +128,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -138,7 +138,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -148,7 +148,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -158,7 +158,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -168,7 +168,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -178,7 +178,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -188,7 +188,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -198,7 +198,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -208,7 +208,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -218,7 +218,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -228,7 +228,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -238,7 +238,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -248,7 +248,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -258,7 +258,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -268,7 +268,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -278,7 +278,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -288,7 +288,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -298,7 +298,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -308,7 +308,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": true,
    "well_known": true
@@ -390,7 +390,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -400,7 +400,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -410,7 +410,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "news",
    "new_vs_ooni": false,
    "well_known": true
@@ -420,7 +420,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -430,7 +430,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -440,7 +440,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": true,
    "well_known": true
@@ -450,7 +450,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": true,
    "well_known": true
@@ -460,7 +460,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -485,7 +485,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -495,7 +495,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -505,7 +505,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": true,
    "well_known": true
@@ -515,7 +515,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -525,7 +525,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "rights",
    "new_vs_ooni": false,
    "well_known": true
@@ -550,7 +550,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": false,
    "well_known": true
@@ -560,7 +560,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": false,
    "well_known": true
@@ -570,7 +570,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": false,
    "well_known": true
@@ -580,7 +580,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": false,
    "well_known": true
@@ -590,7 +590,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": false,
    "well_known": true
@@ -615,7 +615,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "vpn",
    "new_vs_ooni": true,
    "well_known": true
@@ -655,7 +655,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "platform",
    "new_vs_ooni": false,
    "well_known": true
@@ -665,7 +665,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "platform",
    "new_vs_ooni": false,
    "well_known": true
@@ -675,7 +675,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "platform",
    "new_vs_ooni": true,
    "well_known": true
@@ -685,7 +685,7 @@
    "country": "RU",
    "source": "rkn",
    "status": "listed",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "category": "platform",
    "new_vs_ooni": false,
    "well_known": true
@@ -927,6 +927,18 @@
    "rate": 0.77,
    "measurements": 169,
    "category": "lgbt",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "idelreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-09",
+   "rate": 0.77,
+   "measurements": 174,
+   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
