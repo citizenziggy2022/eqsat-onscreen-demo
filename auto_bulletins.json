@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-14T23:21:15Z",
+ "generated_at": "2026-12-14T23:29:40Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 10, showing 1"
+   "status": "ok: kept 0 / dropped 10, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -127,24 +127,6 @@
    "en_mt": {
     "title": "In Kharkiv region they honored the memory of participants in the liquidation of the consequences of the accident at the Chernobyl Nuclear Power Plant",
     "body": "Head of Kharkiv OVA Oleg Synyehubov together with the chairman of the regional council Tetiana Yehorova-Lutsenko, the head of the regional GSChS Artem Astakhov, the head of the GUNP of the region Petro Tokar and the acting head of the regional prosecutor's office Ivan…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73438",
-   "title": "Щотижневий брифінг начальника Херсонської ОВА Олександра Прокудіна",
-   "body": "00:04 – російські авіаудари завдали значних руйнувань Херсонській ТЕЦ; 00:35 – ситуація в енергосистемі Херсонщини; 01:23 – «Нафтогаз» передасть для Херсона 7 тисяч «пакунків тепла»; 01:42 – динаміка розмінування регіону; 01:57 – для потреб оборонців…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73438",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-14T11:29:08Z",
-   "expires_at": "2026-12-14T23:29:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Weekly briefing of the head of the Kherson OVA Oleksandr Prokudin",
-    "body": "00:04 – Russian airstrikes inflicted significant damage on the Kherson TPP; 00:35 – the situation in the energy system of Kherson region; 01:23 – Naftogaz will transfer 7 thousand \"warmth packages\" for Kherson; 01:42 – dynamics of demining the region; 01:57 – for the needs of the defenders…",
     "by": "m2m100"
    }
   }
