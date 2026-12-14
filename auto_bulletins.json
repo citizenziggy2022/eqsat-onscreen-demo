@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-14T09:30:05Z",
+ "generated_at": "2026-12-14T09:31:03Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83178",
+   "title": "рятувальники ліквідували 2 пожежі, спричинені російськими атаками у Краматорському районі!",
+   "body": "◾У Краматорську через влучання ударного БпЛА по приватному сектору виникла пожежа в житловому будинку та господарській споруді. Вогнеборці оперативно прибули на місце атаки та приборкали займання. ◾В Олександрівській громаді, у селі Петрівка Перша, ворог…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83178",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-14T09:30:04Z",
+   "expires_at": "2026-12-14T21:30:04Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Rescuers have eliminated 2 fires caused by Russian attacks in the Kramatorsk district!",
+    "body": "In Kramatorsk, a fire broke out in a residential building and an outbuilding due to a strike by a shock UAV in the private sector. Firefighters quickly arrived at the scene of the attack and extinguished the flames. In the Oleksandrivska community, in the village of Petrivka Persha, the enemy…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-khersonskaODA-73421",
    "title": "До лікарні звернувся житель Білозерки, який постраждав через російський обстріл зранку 11 грудня",
    "body": "У момент ворожого удару 76-річний чоловік перебував у будинку. Він дістав вибухову травму та струс головного мозку. Потерпілого шпиталізували.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Without the right to make a mistake: when a message about a dangerous find comes in, sappers of the DSNS rush to help",
     "body": "Their work requires not only courage, but also patience, attention and the ability to remain calm. In winter, snow and frozen ground limit search operations, however, specialists continue to respond to reports of ammunition found on the surface. The war continues, and even…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83170",
-   "title": "Голова ДСНС України Андрій Даник: \"Чорнобиль…",
-   "body": "Біль, який назавжди залишився в пам’яті мільйонів людей. Імена тих, хто першим став на захист життя перед невидимою радіаційною загрозою, назавжди вписані в історію України та всього світу. У перші години й дні після вибуху на четвертому енергоблоці…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83170",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-14T07:12:07Z",
-   "expires_at": "2026-12-14T19:12:07Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Head of the SES of Ukraine Andriy Danyk: \"Chornobyl…",
-    "body": "Pain that has forever remained in the memory of millions of people. The names of those who first stood up to defend life against the invisible radiation threat, are forever inscribed in the history of Ukraine and the whole world. In the first hours and days after the explosion at the fourth power unit…",
     "by": "m2m100"
    }
   },
