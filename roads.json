@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T12:45:13Z",
- "checked_at": "2026-12-15T12:45:13Z",
+ "updated": "2026-12-15T12:48:23Z",
+ "checked_at": "2026-12-15T12:48:23Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 885 вант. · 8 д 12 год"
+   "note": "Устилуг → PL: 882 вант. · 8 д 12 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -21,8 +21,8 @@
    "note": "Орлівка → RO: 434 вант. · 3 д 18 год"
   },
   "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Лужанка → HU: 228 вант. · 4 д 4 год"
   }
  },
  "queue": [
@@ -30,28 +30,21 @@
    "oblast": "lviv",
    "name": "Грушів",
    "to": "PL",
-   "hours": 11.5,
-   "trucks": 58
+   "hours": 11.7,
+   "trucks": 59
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
-  },
-  {
-   "oblast": "lviv",
-   "name": "Краківець",
-   "to": "PL",
-   "hours": 89,
-   "trucks": 345
+   "trucks": 0
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 57,
+   "hours": 56,
    "trucks": 252
   },
   {
@@ -73,7 +66,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 204,
-   "trucks": 885
+   "trucks": 882
   },
   {
    "oblast": "lviv",
@@ -93,8 +86,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 161,
-   "trucks": 520
+   "hours": 160,
+   "trucks": 516
   },
   {
    "oblast": "chernivtsi",
@@ -149,8 +142,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 14.7,
-   "trucks": 65
+   "hours": 15.2,
+   "trucks": 67
   },
   {
    "oblast": "odesa",
@@ -193,6 +186,20 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 1
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 5,
+   "trucks": 17
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 100,
+   "trucks": 228
   }
  ]
 }
