@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T22:11:46Z",
- "checked_at": "2026-12-15T22:11:46Z",
+ "updated": "2026-12-15T22:14:55Z",
+ "checked_at": "2026-12-15T22:14:55Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1382 вант. · 5 д 16 год"
+   "note": "Чоп (Тиса) → HU: 1380 вант. · 5 д 15 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -23,13 +23,16 @@
   "odesa": {
    "status": "ok",
    "note": "Виноградівка → MD: 1 вант. · 0 год"
-  },
-  "vinnytsia": {
-   "status": "ok",
-   "note": "Могилів-Подільський → MD: 18 вант. · 0 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 16.7,
+   "trucks": 81
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -41,22 +44,15 @@
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 169,
-   "trucks": 1469
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
    "hours": 130,
-   "trucks": 401
+   "trucks": 400
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 53,
-   "trucks": 235
+   "trucks": 234
   },
   {
    "oblast": "lviv",
@@ -70,7 +66,7 @@
    "name": "Устилуг",
    "to": "PL",
    "hours": 46,
-   "trucks": 163
+   "trucks": 164
   },
   {
    "oblast": "volyn",
@@ -97,8 +93,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 144.9,
-   "trucks": 1267
+   "hours": 144.7,
+   "trucks": 1265
   },
   {
    "oblast": "volyn",
@@ -106,6 +102,13 @@
    "to": "PL",
    "hours": 235,
    "trucks": 1597
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
@@ -157,13 +160,6 @@
    "trucks": 0
   },
   {
-   "oblast": "vinnytsia",
-   "name": "Могилів-Подільський",
-   "to": "MD",
-   "hours": 0.3,
-   "trucks": 18
-  },
-  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -209,7 +205,7 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 1
   },
   {
@@ -223,8 +219,8 @@
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
-   "hours": 136,
-   "trucks": 1382
+   "hours": 135,
+   "trucks": 1380
   }
  ]
 }
