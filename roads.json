@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-15T15:43:45Z",
- "checked_at": "2026-12-15T15:43:45Z",
+ "updated": "2026-12-15T15:47:13Z",
+ "checked_at": "2026-12-15T15:47:13Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
-   "status": "limited",
-   "note": "Угринів → PL: 244 вант. · 2 д 7 год"
+   "status": "outage",
+   "note": "Угринів → PL: 795 вант. · 7 д 16 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 872 вант. · 8 д 23 год"
+   "note": "Устилуг → PL: 869 вант. · 8 д 23 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 500 вант. · 5 д 9 год"
+   "note": "Дякове → RO: 501 вант. · 5 д 10 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Дяківці → RO: 1 вант. · 0 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 441 вант. · 3 д 19 год"
+   "note": "Орлівка → RO: 442 вант. · 3 д 19 год"
   }
  },
  "queue": [
@@ -30,8 +30,22 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
+   "hours": 155,
+   "trucks": 1181
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 91,
+   "trucks": 375
   },
   {
    "oblast": "lviv",
@@ -45,42 +59,49 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 55,
-   "trucks": 244
+   "trucks": 245
+  },
+  {
+   "oblast": "lviv",
+   "name": "Угринів",
+   "to": "PL",
+   "hours": 184,
+   "trucks": 795
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 50,
-   "trucks": 174
+   "hours": 49,
+   "trucks": 175
   },
   {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
    "hours": 215,
-   "trucks": 872
+   "trucks": 869
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 129,
-   "trucks": 500
+   "hours": 130,
+   "trucks": 501
   },
   {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
    "hours": 91,
-   "trucks": 441
+   "trucks": 442
   },
   {
    "oblast": "chernivtsi",
