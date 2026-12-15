@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T06:19:22Z",
+ "generated_at": "2026-12-15T06:23:28Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 0 / dropped 1, showing 0"
+   "status": "ok: kept 1 / dropped 1, showing 1"
   },
   {
    "name": "Херсонська ОВА",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 0 / dropped 1, showing 0"
+   "status": "ok: kept 0 / dropped 2, showing 0"
   },
   {
    "name": "Харківська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83215",
+   "title": "На Чернігівщині рятувальники ліквідували пожежу після ворожої атаки!",
+   "body": "Вночі російські війська завдали удару по Новгород-Сіверському району - виникла пожежа у складській будівлі на території одного з підприємств. Підрозділи ДСНС оперативно ліквідували загоряння. Інформація про постраждалих не надходила. Сайт •Fb •X •IG •YT •TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83215",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-15T06:21:46Z",
+   "expires_at": "2026-12-15T18:21:46Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Chernihiv region rescuers have extinguished a fire after an enemy attack!",
+    "body": "At night Russian troops struck Novhorod-Siverskyi district - a fire broke out in a warehouse building on the territory of one of the enterprises. Units of the State Emergency Service quickly extinguished the fire. There was no information about casualties. Site •Fb •X •IG •YT •TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-69991",
    "title": "Ворог завдав ударів по Шевченківському та Космічному районах Запоріжжя",
