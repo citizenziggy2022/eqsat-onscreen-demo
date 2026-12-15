@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T18:24:39Z",
- "checked_at": "2026-12-15T18:24:39Z",
+ "updated": "2026-12-15T18:27:57Z",
+ "checked_at": "2026-12-15T18:27:57Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,11 +14,11 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 508 вант. · 5 д 12 год"
+   "note": "Чоп (Тиса) → HU: 1424 вант. · 5 д 20 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Порубне → RO: 161 вант. · 1 д 17 год"
   },
   "odesa": {
    "status": "outage",
@@ -26,7 +26,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 37 вант. · 7 год"
+   "note": "Могилів-Подільський → MD: 38 вант. · 7 год"
   }
  },
  "queue": [
@@ -97,6 +97,13 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
+   "hours": 41,
+   "trucks": 161
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
    "hours": 0.0,
    "trucks": 1
   },
@@ -125,8 +132,8 @@
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 7.0,
-   "trucks": 37
+   "hours": 7.3,
+   "trucks": 38
   },
   {
    "oblast": "odesa",
@@ -146,8 +153,8 @@
    "oblast": "chernivtsi",
    "name": "Росошани",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 4
+   "hours": 0.3,
+   "trucks": 5
   },
   {
    "oblast": "odesa",
@@ -172,10 +179,10 @@
   },
   {
    "oblast": "zakarpattia",
-   "name": "Лужанка",
+   "name": "Чоп (Тиса)",
    "to": "HU",
-   "hours": 90,
-   "trucks": 222
+   "hours": 140,
+   "trucks": 1424
   }
  ]
 }
