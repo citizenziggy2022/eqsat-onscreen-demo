@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T13:39:58Z",
+ "generated_at": "2026-12-15T13:42:17Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 11, showing 2"
+   "status": "ok: kept 1 / dropped 11, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -91,24 +91,6 @@
    "en_mt": {
     "title": "Even after the air alert has been lifted the danger may remain.",
     "body": "On the familiar route home or to work, you can come across the remains of rockets or drones. At first glance, they may seem like ordinary pieces of metal, but they hide a serious threat. In the carousel, we remind you of the algorithm that will help you react correctly in case…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73463",
-   "title": "До лікарні звернулась жителька Білозерки, яка постраждала через російський обстріл зранку 12 грудня",
-   "body": "У 86-річної жінки, яка в момент атаки перебувала вдома, діагностували вибухову травму та струс головного мозку. Потерпілу шпиталізували.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73463",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-15T08:59:09Z",
-   "expires_at": "2026-12-15T20:59:09Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To the hospital a resident of Bilozerka turned who was injured due to Russian shelling in the morning of 12 December",
-    "body": "An 86-year-old woman who was at home at the time of the attack was diagnosed with a blast injury and a concussion, the victim was hospitalized.",
     "by": "m2m100"
    }
   },
