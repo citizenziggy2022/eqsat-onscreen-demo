@@ -1,24 +1,28 @@
 {
- "updated": "2026-12-15T18:52:25Z",
- "checked_at": "2026-12-15T18:52:25Z",
+ "updated": "2026-12-15T18:56:07Z",
+ "checked_at": "2026-12-15T18:56:07Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 784 вант. · 8 д 3 год"
+   "note": "Шегині → PL: 783 вант. · 8 д 3 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 719 вант. · 5 д 21 год"
+   "note": "Ужгород → SK: 718 вант. · 5 д 21 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1156 вант. · 4 д 17 год"
+   "note": "Порубне → RO: 1153 вант. · 4 д 17 год"
   },
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 451 вант. · 3 д 22 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 38 вант. · 7 год"
   }
  },
  "queue": [
@@ -34,7 +38,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 56,
-   "trucks": 248
+   "trucks": 247
   },
   {
    "oblast": "lviv",
@@ -48,14 +52,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 144.5,
-   "trucks": 545
+   "trucks": 544
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 195,
-   "trucks": 784
+   "trucks": 783
   },
   {
    "oblast": "zakarpattia",
@@ -83,7 +87,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 113,
-   "trucks": 1156
+   "trucks": 1153
   },
   {
    "oblast": "chernivtsi",
@@ -104,7 +108,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -119,6 +123,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 6.7,
+   "trucks": 38
   },
   {
    "oblast": "odesa",
@@ -167,14 +178,14 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 141,
-   "trucks": 719
+   "trucks": 718
   },
   {
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 138,
-   "trucks": 1408
+   "trucks": 1407
   }
  ]
 }
