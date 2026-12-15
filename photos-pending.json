@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T15:42:47Z",
+ "fetched_at": "2026-12-15T15:54:12Z",
  "every_s": 600,
  "note": "Conflict photo candidates, NOT on air. Fetched by scripts/fetch_conflict_photos.py in the live-runner every 10 min. An item goes on air only when the Editor's Approve moves it to photos-conflict.json.",
  "check": "none in the runner (no vision model): nothing is approved automatically",
@@ -19,7 +19,7 @@
    "active": false,
    "id": "cf_f7788d69cf2c",
    "kind": "conflict",
-   "date_added": "2026-12-15T15:42:50Z",
+   "date_added": "2026-12-15T15:54:14Z",
    "taken_at": "2026-12-11",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_in_Zaporizhia_after_Russian_attack_on_public_transport,_11-12-2026_(5).jpg",
@@ -34,7 +34,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-14T20:19:20Z",
    "uploader": "Апатея",
-   "retrieved_at": "2026-12-15T15:42:50Z",
+   "retrieved_at": "2026-12-15T15:54:14Z",
    "date_status": "conflict",
    "date_claims": [
     "2026-11-11",
@@ -59,7 +59,7 @@
    "active": false,
    "id": "cf_c40eac79ba80",
    "kind": "conflict",
-   "date_added": "2026-12-15T15:42:50Z",
+   "date_added": "2026-12-15T15:54:14Z",
    "taken_at": "2026-12-11",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_in_Zaporizhia_after_Russian_attack_on_public_transport,_11-12-2026_(3).jpg",
@@ -74,7 +74,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-14T20:12:10Z",
    "uploader": "Апатея",
-   "retrieved_at": "2026-12-15T15:42:50Z",
+   "retrieved_at": "2026-12-15T15:54:14Z",
    "date_status": "conflict",
    "date_claims": [
     "2026-11-11",
@@ -99,7 +99,7 @@
    "active": false,
    "id": "cf_4401ab7c6e72",
    "kind": "conflict",
-   "date_added": "2026-12-15T15:42:50Z",
+   "date_added": "2026-12-15T15:54:14Z",
    "taken_at": "2026-12-11",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_in_Zaporizhia_after_Russian_attack_on_public_transport,_11-12-2026_(1).jpg",
@@ -114,7 +114,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-14T20:09:45Z",
    "uploader": "Апатея",
-   "retrieved_at": "2026-12-15T15:42:50Z",
+   "retrieved_at": "2026-12-15T15:54:14Z",
    "date_status": "conflict",
    "date_claims": [
     "2026-11-11",
@@ -139,7 +139,7 @@
    "active": false,
    "id": "cf_5df1dc9f015c",
    "kind": "conflict",
-   "date_added": "2026-12-15T15:42:50Z",
+   "date_added": "2026-12-15T15:54:14Z",
    "taken_at": "2026-12-11",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_in_Zaporizhia_after_Russian_attack_on_public_transport,_11-12-2026_(2).jpg",
@@ -154,7 +154,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-14T20:09:45Z",
    "uploader": "Апатея",
-   "retrieved_at": "2026-12-15T15:42:50Z",
+   "retrieved_at": "2026-12-15T15:54:14Z",
    "date_status": "conflict",
    "date_claims": [
     "2026-11-11",
@@ -2981,6 +2981,24 @@
  "fetch_rejects": [
   {
    "source": "commons",
+   "title": "File:Destructions in Kyiv after Russian attack, 2026-11-23 (01).jpg",
+   "reason": "taken 2026-11-23, older than 7 days",
+   "stage": "fetch"
+  },
+  {
+   "source": "commons",
+   "title": "File:Disposal of a missile in Kyiv, 2026-11-21 (01).jpg",
+   "reason": "not landscape (960x1112)",
+   "stage": "fetch"
+  },
+  {
+   "source": "commons",
+   "title": "File:Disposal of a missile in Kyiv, 2026-11-21 (02).jpg",
+   "reason": "not landscape (922x1112)",
+   "stage": "fetch"
+  },
+  {
+   "source": "commons",
    "title": "File:Destructions in Kyiv after Russian attack, 2026-11-20 (001).webm",
    "reason": "not a photo file (video/webm)",
    "stage": "fetch"
@@ -3440,26 +3458,8 @@
    "title": "File:Destruction in Zaporizhia after Russian attack on public transport, 11-12-2026 (4).jpg",
    "reason": "not landscape (1200x1600)",
    "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:The Russo-Turkish War-comprising an account of the Servian Insurrection, the dreadful massacre of Christians in Bulgaria and other Turkish atrocities, with the transaction (IA russoturkishwarc00barn 0).pdf",
-   "reason": "not a photo file (application/pdf)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:Теракт у Києві 11 грудня 2026 (4).jpg",
-   "reason": "too small (800 px wide < 1280)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:Operators omega 4th det.webp",
-   "reason": "not landscape (1639x2048)",
-   "stage": "fetch"
   }
  ],
  "promotion_notes": [],
- "took_s": 3.6
+ "took_s": 2.4
 }
