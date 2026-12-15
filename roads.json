@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T23:20:03Z",
- "checked_at": "2026-12-15T23:20:03Z",
+ "updated": "2026-12-15T23:23:16Z",
+ "checked_at": "2026-12-15T23:23:16Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,19 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 688 вант. · 5 д 15 год"
+   "note": "Ужгород → SK: 685 вант. · 5 д 15 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1127 вант. · 4 д 14 год"
+   "note": "Порубне → RO: 1125 вант. · 4 д 14 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Старокозаче → MD: 13 вант. · 1 год"
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 12 вант. · 0 год"
   }
  },
  "queue": [
@@ -31,7 +35,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 150,
-   "trucks": 1149
+   "trucks": 1150
   },
   {
    "oblast": "lviv",
@@ -59,7 +63,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 179,
-   "trucks": 776
+   "trucks": 775
   },
   {
    "oblast": "volyn",
@@ -93,8 +97,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 154,
-   "trucks": 499
+   "hours": 153,
+   "trucks": 497
   },
   {
    "oblast": "zakarpattia",
@@ -115,7 +119,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 110,
-   "trucks": 1127
+   "trucks": 1125
   },
   {
    "oblast": "chernivtsi",
@@ -153,6 +157,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 12
+  },
+  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -182,13 +193,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 0.8,
-   "trucks": 13
-  },
-  {
-   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -206,7 +210,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 135,
-   "trucks": 688
+   "trucks": 685
   },
   {
    "oblast": "zakarpattia",
