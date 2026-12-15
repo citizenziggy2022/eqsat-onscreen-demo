@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T14:36:29Z",
+ "generated_at": "2026-12-15T14:41:22Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83249",
+   "title": "Російські окупанти завдали удару по підприємству в Полтавському районі",
+   "body": "Виникла пожежа. На місці працювали підрозділи ДСНС Полтавщини. Інформації про постраждалих немає. Сайт •Fb •X •IG •YT •TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83249",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-15T14:40:16Z",
+   "expires_at": "2026-12-16T02:40:16Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Russian occupiers struck an enterprise in Poltavskyi district",
+    "body": "A fire broke out. Units of the State Emergency Service of Poltavshchyna worked at the scene. There is no information about the victims. Site •Fb •X •IG •YT •TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70004",
    "title": "Ворог вдарив по Хортицькому, Заводському та Вознесенівському районах Запоріжжя",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "How to keep warmth in a dwelling during heating or electricity outages?",
     "body": "A few simple household solutions will help maintain a comfortable temperature in the room without additional heaters. It is enough to properly prepare the windows, organize a common space for the family and equip a sleeping place so as to minimize heat loss. ℹ…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83237",
-   "title": "Навіть після відбою повітряної тривоги небезпека може залишатися.",
-   "body": "На звичному маршруті додому чи на роботу можна натрапити на залишки ракет або дронів. На перший погляд вони можуть здаватися звичайними шматками металу, але приховують серйозну загрозу У каруселі нагадуємо алгоритм, що допоможе правильно зреагувати у разі…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83237",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-15T11:05:23Z",
-   "expires_at": "2026-12-15T23:05:23Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Even after the air alert has been lifted the danger may remain.",
-    "body": "On the familiar route home or to work, you can come across the remains of rockets or drones. At first glance, they may seem like ordinary pieces of metal, but they hide a serious threat. In the carousel, we remind you of the algorithm that will help you react correctly in case…",
     "by": "m2m100"
    }
   },
