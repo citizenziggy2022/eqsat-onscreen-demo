@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T03:23:16Z",
+ "generated_at": "2026-12-15T03:28:46Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -36,7 +36,7 @@
    "name": "Харківська ОВА",
    "url": "https://t.me/s/kharkivoda",
    "verified": "linked from kharkivoda.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 0 / dropped 1, showing 0"
   }
  ],
  "bulletins": [
@@ -91,24 +91,6 @@
    "en_mt": {
     "title": "Throughout the past week Russian attacks did not stop in different parts of Ukraine - from Zaporizhzhia to…",
     "body": "Every new strike is another challenge for the rescuers, work among damaged structures, extinguishing fires, searching for people under the rubble and helping the victims. Rescuers went to where the explosions had just sounded. They cleared the rubble, eliminated the consequences…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-kharkivoda-33723",
-   "title": "⏺Упродовж тижня підрозділи ДСНС знешкодили на Харківщині понад 200 вибухонебезпечних предметів",
-   "body": "Про це під час брифінгу в Офіційному медіацентрі ХОВА повідомив речник ГУ ДСНС України у Харківській області Євген Василенко. З лютого 2022 року піротехніки ДСНС обстежили 16 225 га територій, зокрема 4 912 кілометрів доріг та лінійних мереж, 355 об’єктів та…",
-   "source": "Харківська ОВА",
-   "source_url": "https://t.me/kharkivoda/33723",
-   "region": "Харківщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-14T15:27:52Z",
-   "expires_at": "2026-12-15T03:27:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "During the week, units of the DSNS defused over 200 explosive objects in Kharkiv region",
-    "body": "About this during a briefing at the Official Media Center of KhOVA, the spokesman of the Main Directorate of the State Emergency Service of Ukraine in the Kharkiv region, Yevhen Vasylenko, reported. Since February 2022, pyrotechnicians of the State Emergency Service have inspected 16,225 hectares of territories, including 4,912 kilometers of roads and linear networks, 355 facilities and…",
     "by": "m2m100"
    }
   }
