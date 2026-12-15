@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T08:31:11Z",
+ "generated_at": "2026-12-15T08:39:54Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 2, showing 1"
+   "status": "ok: kept 2 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83223",
+   "title": "Обличчя рятувальників з Чернігівщини!",
+   "body": "Надзвичайників, які роблять все можливе, щоб допомогти кожному, хто того потребує. Хто попри втому й небезпеку продовжує бути там, де потрібен найбільше",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83223",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-15T08:39:18Z",
+   "expires_at": "2026-12-15T20:39:18Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Faces of rescuers from Chernihivshchyna!",
+    "body": "Emergency workers who do everything possible to help everyone who needs it, who despite fatigue and danger continue to be where they are needed most",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83215",
    "title": "вночі російські війська завдали удару по Новгород-Сіверському району - виникла пожежа у складській будівлі…",
