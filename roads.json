@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T21:12:29Z",
- "checked_at": "2026-12-15T21:12:29Z",
+ "updated": "2026-12-15T21:15:39Z",
+ "checked_at": "2026-12-15T21:15:39Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,15 +10,11 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 861 вант. · 8 д 21 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Ужгород → SK: 700 вант. · 5 д 18 год"
+   "note": "Ягодин → PL: 1613 вант. · 9 д 21 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1135 вант. · 4 д 15 год"
+   "note": "Порубне → RO: 1134 вант. · 4 д 15 год"
   },
   "odesa": {
    "status": "ok",
@@ -27,6 +23,10 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 25 вант. · 3 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Ужгород → SK: 698 вант. · 5 д 17 год"
   }
  },
  "queue": [
@@ -87,11 +87,18 @@
    "trucks": 783
   },
   {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 130,
-   "trucks": 501
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 237,
+   "trucks": 1613
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 4
   },
   {
    "oblast": "chernivtsi",
@@ -105,14 +112,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 111,
-   "trucks": 1135
+   "trucks": 1134
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 40,
-   "trucks": 157
+   "hours": 39,
+   "trucks": 156
   },
   {
    "oblast": "chernivtsi",
@@ -167,8 +174,8 @@
    "oblast": "chernivtsi",
    "name": "Росошани",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 1
+   "hours": 0.3,
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -181,7 +188,7 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 3.4,
+   "hours": 2.8,
    "trucks": 21
   },
   {
@@ -202,8 +209,8 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 138,
-   "trucks": 700
+   "hours": 137,
+   "trucks": 698
   }
  ]
 }
