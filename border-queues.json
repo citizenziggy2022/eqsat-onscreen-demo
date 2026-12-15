@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15T07:47:30Z",
- "checked_at": "2026-12-15T07:47:30Z",
+ "updated": "2026-12-15T07:52:12Z",
+ "checked_at": "2026-12-15T07:52:12Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 767 вант. · 7 д 22 год"
+   "note": "Шегині → PL: 768 вант. · 7 д 22 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 456 вант. · 4 д 21 год"
+   "note": "Дякове → RO: 454 вант. · 4 д 21 год"
   },
   "chernivtsi": {
    "status": "outage",
@@ -18,7 +18,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 420 вант. · 3 д 16 год"
+   "note": "Орлівка → RO: 423 вант. · 3 д 17 год"
   }
  },
  "queue": [
@@ -28,6 +28,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 85,
+   "trucks": 333
   },
   {
    "oblast": "lviv",
@@ -48,14 +55,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 190,
-   "trucks": 767
+   "trucks": 768
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 117,
-   "trucks": 456
+   "trucks": 454
   },
   {
    "oblast": "chernivtsi",
@@ -68,8 +75,8 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 88,
-   "trucks": 420
+   "hours": 89,
+   "trucks": 423
   },
   {
    "oblast": "chernivtsi",
@@ -83,7 +90,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 20.8,
-   "trucks": 90
+   "trucks": 88
   },
   {
    "oblast": "chernivtsi",
@@ -143,17 +150,24 @@
   },
   {
    "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 4.6,
-   "trucks": 16
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 0.0,
+   "trucks": 4
   },
   {
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 100,
-   "trucks": 228
+   "hours": 3.8,
+   "trucks": 15
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 99,
+   "trucks": 227
   }
  ]
 }
