@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T23:13:18Z",
- "checked_at": "2026-12-15T23:13:18Z",
+ "updated": "2026-12-15T23:17:00Z",
+ "checked_at": "2026-12-15T23:17:00Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,19 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 490 вант. · 5 д 7 год"
+   "note": "Дякове → RO: 489 вант. · 5 д 6 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1129 вант. · 4 д 14 год"
+   "note": "Порубне → RO: 1128 вант. · 4 д 14 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Старокозаче → MD: 18 вант. · 2 год"
+   "note": "Старокозаче → MD: 17 вант. · 2 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 13 вант. · 0 год"
   }
  },
  "queue": [
@@ -46,20 +50,6 @@
    "to": "PL",
    "hours": 87,
    "trucks": 360
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 169,
-   "trucks": 1466
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 129,
-   "trucks": 394
   },
   {
    "oblast": "lviv",
@@ -104,11 +94,18 @@
    "trucks": 770
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 154,
+   "trucks": 499
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 127,
-   "trucks": 490
+   "hours": 126,
+   "trucks": 489
   },
   {
    "oblast": "chernivtsi",
@@ -122,14 +119,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 110,
-   "trucks": 1129
+   "trucks": 1128
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 40,
-   "trucks": 157
+   "hours": 39,
+   "trucks": 155
   },
   {
    "oblast": "chernivtsi",
@@ -160,6 +157,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 13
+  },
+  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -178,7 +182,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -192,7 +196,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 2.0,
-   "trucks": 18
+   "trucks": 17
   },
   {
    "oblast": "odesa",
