@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-15T09:33:43Z",
+ "generated_at": "2026-12-15T09:44:31Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 2, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83231",
+   "title": "Ахіл — майбутній рятувальник, а поки що — старанне службове цуценя Мобільного рятувального центру швидкого…",
+   "body": "Малюк уважно ловить кожну команду, вчиться бути слухняним, старанно відпрацьовує вправи й уже впевнено демонструє перші досягнення. Саме на таких тренуваннях між кінологом і чотирилапим напарником народжується особливий зв’язок. Адже справжній тандем…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83231",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-15T09:44:03Z",
+   "expires_at": "2026-12-15T21:44:03Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Achil is a future rescuer, and for now he is a diligent service puppy of the Mobile Rescue Center of Emergency…",
+    "body": "The kid carefully catches every command, learns to be obedient, diligently works out exercises and already confidently demonstrates the first achievements. It is during such trainings that a special bond is born between the cynologist and the four-legged partner. Because a real tandem…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73463",
    "title": "До лікарні звернулась жителька Білозерки, яка постраждала через російський обстріл зранку 12 грудня",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Faces of rescuers from Chernihivshchyna!",
     "body": "Emergency workers who do everything possible to help everyone in need. Who despite fatigue and danger continue to be where they are needed most Site •Fb •X •IG •YT •TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83215",
-   "title": "вночі російські війська завдали удару по Новгород-Сіверському району - виникла пожежа у складській будівлі…",
-   "body": "Інформація про постраждалих не надходила. Сайт •Fb •X •IG •YT •TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83215",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-15T06:21:46Z",
-   "expires_at": "2026-12-15T18:21:46Z",
-   "auto": true,
-   "en_mt": {
-    "title": "at night Russian troops struck Novhorod-Siverskyi district - a fire broke out in a warehouse building…",
-    "body": "Information about the victims has not been received. Site •Fb •X •IG •YT •TT",
     "by": "m2m100"
    }
   }
