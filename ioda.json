@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T17:01:31Z",
+ "fetched_at": "2026-12-15T17:08:53Z",
  "updated_at": "2026-12-15T16:50:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
@@ -152,15 +152,7 @@
      "score": 99
     }
    },
-   "level": "normal",
-   "alerts": {
-    "merit-nt": {
-     "level": "normal",
-     "time": 1797267780,
-     "value": 9,
-     "history": 20
-    }
-   }
+   "level": "normal"
   },
   "zakarpattia": {
    "score": 100,
@@ -338,7 +330,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 1.001,
+     "ratio": 1.0012,
      "score": 100
     }
    },
@@ -352,7 +344,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.993,
+     "ratio": 0.9931,
      "score": 100
     }
    },
