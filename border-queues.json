@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T22:03:26Z",
- "checked_at": "2026-12-16T22:03:26Z",
+ "updated": "2026-12-16T22:06:42Z",
+ "checked_at": "2026-12-16T22:06:42Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 719 вант. · 7 д 11 год"
+   "note": "Шегині → PL: 718 вант. · 7 д 11 год"
   },
   "volyn": {
    "status": "outage",
@@ -23,6 +23,10 @@
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 486 вант. · 4 д 6 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 6 вант. · 0 год"
   }
  },
  "queue": [
@@ -44,8 +48,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 155,
-   "trucks": 721
+   "hours": 154,
+   "trucks": 720
   },
   {
    "oblast": "volyn",
@@ -66,7 +70,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 179,
-   "trucks": 719
+   "trucks": 718
   },
   {
    "oblast": "volyn",
@@ -132,6 +136,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 6
+  },
+  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -191,6 +202,13 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
+   "hours": 123,
+   "trucks": 631
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
    "hours": 0.0,
    "trucks": 0
   },
@@ -198,7 +216,7 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 117,
+   "hours": 116,
    "trucks": 285
   },
   {
@@ -206,7 +224,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 132,
-   "trucks": 1346
+   "trucks": 1345
   }
  ]
 }
