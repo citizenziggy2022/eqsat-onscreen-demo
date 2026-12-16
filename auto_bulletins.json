@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T13:41:18Z",
+ "generated_at": "2026-12-16T13:44:11Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 0 / dropped 0, showing 0"
   },
   {
    "name": "Донецька ОВА",
@@ -91,42 +91,6 @@
    "en_mt": {
     "title": "STATE OF THE ENERGY SYSTEM",
     "body": "The enemy continues to attack the energy infrastructure of Ukraine. As a result of the shelling, as of the morning, some consumers are left without electricity in Vinnytska, Volynska, Dnipropetrovska, Donetsk, Sumy, Kharkiv, and Chernihiv regions. Restoration work…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70046",
-   "title": "56-річний чоловік загинув від російської атаки на село Марʼївка Запорізького району",
-   "body": "Ворог вдарив по приватному домоволодінню. Щирі співчуття рідним та близьким загиблого.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70046",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T10:16:14Z",
-   "expires_at": "2026-12-16T22:16:14Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A 56-year-old man died from a Russian attack on the village of Marivka in the Zaporizhzhia district",
-    "body": "The enemy struck a private household. Sincere condolences to the relatives and loved ones of the deceased.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70045",
-   "title": "1500 людей мають виїхати з населених пунктів Запорізького району",
-   "body": "Через безпекову ситуацію обов’язкову евакуацію оголосили в 11 населених пунктах Комишуваської громади, зокрема в самій Комишувасі. Також вона стосується жителів Кушугума та Біленьківської громади. Організувати виїзд допомагають громади, поліцейські та…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70045",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T09:53:36Z",
-   "expires_at": "2026-12-16T21:53:36Z",
-   "auto": true,
-   "en_mt": {
-    "title": "1500 people must leave the settlements of the Zaporizhzhia district",
-    "body": "Due to the security situation, mandatory evacuation was announced in 11 settlements of the Komyshuvaska community, including Komyshuvaska itself. It also affects the residents of Kushuhum and Bilenkivska community. The communities, police and…",
     "by": "m2m100"
    }
   }
