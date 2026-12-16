@@ -1,16 +1,12 @@
 {
- "updated": "2026-12-16T06:42:00Z",
- "checked_at": "2026-12-16T06:42:00Z",
+ "updated": "2026-12-16T06:46:25Z",
+ "checked_at": "2026-12-16T06:46:25Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
    "note": "Шегині → PL: 748 вант. · 7 д 18 год"
-  },
-  "volyn": {
-   "status": "outage",
-   "note": "Устилуг → PL: 830 вант. · 8 д 13 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -32,10 +28,24 @@
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 13.4,
+   "trucks": 67
+  },
+  {
+   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 17.3,
+   "trucks": 66
   },
   {
    "oblast": "lviv",
@@ -50,20 +60,6 @@
    "to": "PL",
    "hours": 175,
    "trucks": 758
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
-   "hours": 38,
-   "trucks": 136
-  },
-  {
-   "oblast": "volyn",
-   "name": "Устилуг",
-   "to": "PL",
-   "hours": 205,
-   "trucks": 830
   },
   {
    "oblast": "lviv",
@@ -98,7 +94,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 4
   },
   {
    "oblast": "odesa",
@@ -136,6 +132,13 @@
    "trucks": 0
   },
   {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 0
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Росошани",
    "to": "MD",
@@ -148,13 +151,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 6
   },
   {
    "oblast": "odesa",
@@ -176,13 +172,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 9.6,
-   "trucks": 29
   }
  ]
 }
