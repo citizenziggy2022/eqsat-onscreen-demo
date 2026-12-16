@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T00:53:49Z",
- "checked_at": "2026-12-16T00:53:49Z",
+ "updated": "2026-12-16T00:57:05Z",
+ "checked_at": "2026-12-16T00:57:05Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 765 вант. · 7 д 22 год"
+   "note": "Шегині → PL: 764 вант. · 7 д 22 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1559 вант. · 9 д 13 год"
+   "note": "Ягодин → PL: 1558 вант. · 9 д 13 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1367 вант. · 5 д 14 год"
+   "note": "Чоп (Тиса) → HU: 1366 вант. · 5 д 14 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,7 +22,11 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Рені → MD: 37 вант. · 6 год"
+   "note": "Рені → MD: 36 вант. · 6 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 4 вант. · 0 год"
   }
  },
  "queue": [
@@ -80,14 +84,21 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 190,
-   "trucks": 765
+   "trucks": 764
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 142,
+   "trucks": 1248
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 229,
-   "trucks": 1559
+   "trucks": 1558
   },
   {
    "oblast": "volyn",
@@ -97,18 +108,11 @@
    "trucks": 2
   },
   {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 149,
-   "trucks": 483
-  },
-  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 126,
-   "trucks": 489
+   "trucks": 487
   },
   {
    "oblast": "chernivtsi",
@@ -129,7 +133,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -146,6 +150,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 4
+  },
+  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -156,8 +167,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 6.5,
-   "trucks": 37
+   "hours": 5.8,
+   "trucks": 36
   },
   {
    "oblast": "odesa",
@@ -213,7 +224,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 134,
-   "trucks": 1367
+   "trucks": 1366
   }
  ]
 }
