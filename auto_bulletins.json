@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T10:26:33Z",
+ "generated_at": "2026-12-16T10:30:04Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 0 / dropped 5, showing 0"
+   "status": "ok: kept 1 / dropped 5, showing 1"
   },
   {
    "name": "Харківська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-luhanskaVTSA-40095",
+   "title": "СТАН ЕНЕРГОСИСТЕМИ",
+   "body": "Ворог продовжує атакувати енергетичну інфраструктуру України. Внаслідок обстрілів станом на ранок знеструмлена частина споживачів у Вінницькій, Волинській, Дніпропетровській, Донецькій, Сумській, Харківській та Чернігівській областях. Відновлювальні роботи…",
+   "source": "Луганська ОВА",
+   "source_url": "https://t.me/luhanskaVTSA/40095",
+   "region": "Луганщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T10:29:50Z",
+   "expires_at": "2026-12-16T22:29:50Z",
+   "auto": true,
+   "en_mt": {
+    "title": "STATE OF THE ENERGY SYSTEM",
+    "body": "The enemy continues to attack the energy infrastructure of Ukraine. As a result of the shelling, as of the morning, some consumers are left without electricity in Vinnytska, Volynska, Dnipropetrovska, Donetsk, Sumy, Kharkiv, and Chernihiv regions. Restoration work…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70046",
    "title": "56-річний чоловік загинув від російської атаки на село Марʼївка Запорізького району",
