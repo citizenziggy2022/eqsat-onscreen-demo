@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T00:00:44Z",
- "checked_at": "2026-12-16T00:00:44Z",
+ "updated": "2026-12-16T00:04:38Z",
+ "checked_at": "2026-12-16T00:04:38Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 768 вант. · 7 д 23 год"
+   "note": "Шегині → PL: 766 вант. · 7 д 23 год"
   },
   "volyn": {
    "status": "outage",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1108 вант. · 4 д 12 год"
+   "note": "Порубне → RO: 1106 вант. · 4 д 12 год"
   },
   "odesa": {
-   "status": "outage",
-   "note": "Орлівка → RO: 443 вант. · 3 д 21 год"
+   "status": "ok",
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -37,8 +37,15 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 87,
-   "trucks": 359
+   "hours": 86,
+   "trucks": 358
+  },
+  {
+   "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 20.4,
+   "trucks": 77
   },
   {
    "oblast": "lviv",
@@ -51,8 +58,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 179,
-   "trucks": 774
+   "hours": 178,
+   "trucks": 772
   },
   {
    "oblast": "volyn",
@@ -80,7 +87,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 191,
-   "trucks": 768
+   "trucks": 766
   },
   {
    "oblast": "volyn",
@@ -111,18 +118,11 @@
    "trucks": 0
   },
   {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 93,
-   "trucks": 443
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 108,
-   "trucks": 1108
+   "trucks": 1106
   },
   {
    "oblast": "chernivtsi",
@@ -156,8 +156,8 @@
    "oblast": "chernivtsi",
    "name": "Мамалига",
    "to": "MD",
-   "hours": 0.2,
-   "trucks": 19
+   "hours": 0.0,
+   "trucks": 16
   },
   {
    "oblast": "odesa",
@@ -192,7 +192,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 9
+   "trucks": 7
   },
   {
    "oblast": "odesa",
