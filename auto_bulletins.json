@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T14:44:35Z",
+ "generated_at": "2026-12-16T14:57:19Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 3, showing 2"
+   "status": "ok: kept 7 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83328",
+   "title": "внаслідок чергового ракетного удару по житловому сектору постраждали 3 людини",
+   "body": "Російська ракета влучила по території приватного домоволодіння у Холодногірському районі міста. Зруйнований житловий будинок та виникла пожежа. Також пошкоджені сусідні житлові будинки, адмінбудівлю та легкові автомобілі. До ліквідації наслідків ворожого…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83328",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T14:53:56Z",
+   "expires_at": "2026-12-17T02:53:56Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of another missile strike on the residential sector, 3 people were injured",
+    "body": "A Russian rocket hit the territory of a private home in the Cold Mountain area of the city. A residential house was destroyed and a fire occurred. Neighboring residential buildings, administrative buildings and light cars were also damaged. To eliminate the effects of the enemy...",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70068",
    "title": "росіяни вбили 10-річну дівчинку, а її 45-річна мати поранена внаслідок цинічної атаки на Запорізький район",
    "body": "Ворог атакував цивільний автомобіль у селі Степне. Щирі співчуття рідним і близьким загиблої дівчинки.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russians massively attacked Kharkiv: preliminary one person died, another 13 were injured, including one child!",
     "body": "Kyiv district: a reactive UAV hit a three-story building — a fire broke out. After the arrival of emergency services at the scene, the enemy struck again. There are destructions, a fire broke out in apartments on the upper floors of a residential nine-story building. Damaged…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83314",
-   "title": "Психоемоційна підтримка за участю собак: нові можливості фахівців ДСНС",
-   "body": "Психологиня та кінологічний розрахунок Мобільного рятувального центру швидкого реагування «Суми» пройшли двотижневий курс у Житомирській академії поліції за напрямом психоемоційної підтримки людей за участю службових собак. Під час навчання відпрацьовували…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83314",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T12:55:12Z",
-   "expires_at": "2026-12-17T00:55:12Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Psychoemotional support involving dogs: new opportunities for SES specialists",
-    "body": "The psychologist and canine unit of the Mobile Rescue Center of Rapid Response \"Sumy\" completed a two-week course at the Zhytomyr Police Academy in the direction of psychoemotional support for people with the participation of service dogs. During the training, they worked out…",
     "by": "m2m100"
    }
   },
