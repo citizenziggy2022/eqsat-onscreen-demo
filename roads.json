@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T09:07:38Z",
- "checked_at": "2026-12-16T09:07:38Z",
+ "updated": "2026-12-16T09:11:39Z",
+ "checked_at": "2026-12-16T09:11:39Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -17,19 +17,26 @@
    "note": "Дякове → RO: 483 вант. · 5 д 6 год"
   },
   "chernivtsi": {
-   "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Красноїльськ → RO: 65 вант. · 15 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 428 вант. · 3 д 17 год"
+   "note": "Орлівка → RO: 429 вант. · 3 д 17 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 5 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 7 вант. · 1 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 13.9,
+   "trucks": 69
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -42,14 +49,14 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 163,
-   "trucks": 1420
+   "trucks": 1416
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 122,
-   "trucks": 374
+   "trucks": 373
   },
   {
    "oblast": "lviv",
@@ -90,7 +97,7 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 132,
+   "hours": 131,
    "trucks": 496
   },
   {
@@ -143,11 +150,18 @@
    "trucks": 0
   },
   {
+   "oblast": "chernivtsi",
+   "name": "Красноїльськ",
+   "to": "RO",
+   "hours": 15,
+   "trucks": 65
+  },
+  {
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
    "hours": 89,
-   "trucks": 428
+   "trucks": 429
   },
   {
    "oblast": "chernivtsi",
@@ -161,7 +175,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 5
   },
   {
    "oblast": "odesa",
@@ -181,8 +195,8 @@
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 0.0,
-   "trucks": 5
+   "hours": 0.6,
+   "trucks": 7
   },
   {
    "oblast": "odesa",
