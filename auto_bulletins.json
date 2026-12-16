@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T13:52:09Z",
+ "generated_at": "2026-12-16T13:57:24Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 6 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70068",
+   "title": "росіяни вбили 10-річну дівчинку, а її 45-річна мати поранена внаслідок цинічної атаки на Запорізький район",
+   "body": "Ворог атакував цивільний автомобіль у селі Степне. Щирі співчуття рідним і близьким загиблої дівчинки.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70068",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T13:55:44Z",
+   "expires_at": "2026-12-17T01:55:44Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Russians killed a 10-year-old girl, and her 45-year-old mother was injured as a result of a cynical attack on the Zaporizhzhia district",
+    "body": "The enemy attacked a civilian car in the village of Stepne. Sincere condolences to the family and loved ones of the deceased girl.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83318",
    "title": "росіяни масовано атакували Харків: попередньо одна людина загинула, ще 13 постраждали, з них одна дитина!",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "A 56-year-old man died from a Russian attack on the village of Marivka in the Zaporizhzhia district",
     "body": "The enemy struck a private household. Sincere condolences to the relatives and loved ones of the deceased.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70045",
-   "title": "1500 людей мають виїхати з населених пунктів Запорізького району",
-   "body": "Через безпекову ситуацію обов’язкову евакуацію оголосили в 11 населених пунктах Комишуваської громади, зокрема в самій Комишувасі. Також вона стосується жителів Кушугума та Біленьківської громади. Організувати виїзд допомагають громади, поліцейські та…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70045",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T09:53:36Z",
-   "expires_at": "2026-12-16T21:53:36Z",
-   "auto": true,
-   "en_mt": {
-    "title": "1500 people must leave the settlements of the Zaporizhzhia district",
-    "body": "Due to the security situation, mandatory evacuation was announced in 11 settlements of the Komyshuvaska community, including Komyshuvaska itself. It also affects the residents of Kushuhum and Bilenkivska community. The communities, police and…",
     "by": "m2m100"
    }
   }
