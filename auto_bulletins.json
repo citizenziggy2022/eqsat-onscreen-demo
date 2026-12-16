@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T15:13:06Z",
+ "generated_at": "2026-12-16T15:54:37Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 7 / dropped 3, showing 2"
+   "status": "ok: kept 6 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83332",
+   "title": "росія атакувала цивільну інфраструктуру, є постраждалі!",
+   "body": "Під ворожий удар потрапив житловий сектор. В Одесі пошкоджений житловий будинок в центрі міста, внаслідок чого виникла пожежа на площі 1000 кв. м. Вогнеборці оперативно її ліквідували. У Білгороді-Дністровському внаслідок влучання зруйнована літня кухня та…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83332",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T15:52:16Z",
+   "expires_at": "2026-12-17T03:52:16Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Russia attacked the civilian infrastructure, there are casualties!",
+    "body": "Under enemy fire was the residential sector. In Odesa, a residential building was damaged in the city center, resulting in a fire on an area of 1000 sq. m. Firefighters quickly extinguished it. In Bilhorod-Dnistrovskyi, a summer kitchen was destroyed as a result of the hit and…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-83328",
    "title": "внаслідок чергового ракетного удару по житловому сектору постраждали 3 людини",
    "body": "Російська ракета влучила по території приватного домоволодіння у Холодногірському районі міста. Зруйнований житловий будинок та виникла пожежа. Також пошкоджені сусідні житлові будинки, адмінбудівлю та легкові автомобілі. До ліквідації наслідків ворожого…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russians killed a 10-year-old girl, and her 45-year-old mother was injured as a result of a cynical attack on the Zaporizhzhia district",
     "body": "The enemy attacked a civilian car in the village of Stepne. Sincere condolences to the family and loved ones of the deceased girl.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83318",
-   "title": "росіяни масовано атакували Харків: попередньо одна людина загинула, ще 13 постраждали, з них одна дитина!",
-   "body": "Київський район: реактивний БпЛА влучив у триповерхову будівлю — виникла пожежа. Після прибуття на місце події оперативних служб ворог завдав повторного удару. Є руйнації, виникла пожежа у квартирах на верхніх поверхах житлової дев’ятиповерхівки. Пошкоджені…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83318",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T13:30:47Z",
-   "expires_at": "2026-12-17T01:30:47Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russians massively attacked Kharkiv: preliminary one person died, another 13 were injured, including one child!",
-    "body": "Kyiv district: a reactive UAV hit a three-story building — a fire broke out. After the arrival of emergency services at the scene, the enemy struck again. There are destructions, a fire broke out in apartments on the upper floors of a residential nine-story building. Damaged…",
     "by": "m2m100"
    }
   },
