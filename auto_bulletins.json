@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T09:38:44Z",
+ "generated_at": "2026-12-16T09:54:06Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 2, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70045",
+   "title": "1500 людей мають виїхати з населених пунктів Запорізького району",
+   "body": "Через безпекову ситуацію обов’язкову евакуацію оголосили в 11 населених пунктах Комишуваської громади, зокрема в самій Комишувасі. Також вона стосується жителів Кушугума та Біленьківської громади. Організувати виїзд допомагають громади, поліцейські та…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70045",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T09:53:36Z",
+   "expires_at": "2026-12-16T21:53:36Z",
+   "auto": true,
+   "en_mt": {
+    "title": "1500 people must leave the settlements of the Zaporizhzhia district",
+    "body": "Due to the security situation, mandatory evacuation was announced in 11 settlements of the Komyshuvaska community, including Komyshuvaska itself. It also affects the residents of Kushuhum and Bilenkivska community. The communities, police and…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83306",
    "title": "На горі Піп Іван – туман та ожеледь!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "In our tailed team there is a replenishment – these are the first malinois puppies born in the DSNS!",
     "body": "The puppies appeared a few days ago. Their mom, a Belgian Shepherd Malinois, was given to us by the Howard G. Buffett Foundation. It's nice to see how this story continues in a new generation. We sincerely thank you for supporting our rescuers and…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70039",
-   "title": "Одного чоловіка поранено внаслідок атаки ворога на Шевченківський район Запоріжжя",
-   "body": "Медики надають усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70039",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T07:40:41Z",
-   "expires_at": "2026-12-16T19:40:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "One man was injured as a result of the enemy's attack on the Shevchenkivskyi district of Zaporizhzhia",
-    "body": "Medics provide all necessary assistance.",
     "by": "m2m100"
    }
   }
