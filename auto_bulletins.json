@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T20:29:19Z",
+ "generated_at": "2026-12-16T20:38:48Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 1, showing 2"
+   "status": "ok: kept 6 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83363",
+   "title": "рятувальники врятували двох людей з-під завалів будинку після російського авіаудару",
+   "body": "Сьогодні внаслідок російського авіаудару по селу Прилісне Краматорського району пошкоджено шість приватних і два багатоквартирні житлові будинки. З-під завалів одного з будинків надзвичайники врятували чоловіка та жінку, яких передали медикам. Загалом…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83363",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T20:38:10Z",
+   "expires_at": "2026-12-17T08:38:10Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Rescuers saved two people from under the rubble of a house after a Russian air strike",
+    "body": "Today, as a result of a Russian air strike on the village of Prylisne in Kramatorsk district, six private and two multi-apartment residential buildings were damaged. Rescuers pulled a man and a woman from the rubble of one of the houses, who were handed over to medics. In total…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-83347",
    "title": "внаслідок російської атаки виникла пожежа на території ринку У Київському районі міста внаслідок удару…",
    "body": "Площа пожежі — 300 кв. м. Також пошкоджено інші торговельні об’єкти. За попередньою…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of the Russian attack a fire broke out on the territory of the market in the Kyiv district of the city as a result of the strike…",
     "body": "The area of the fire is 300 sq. m. Other commercial facilities have also been damaged. According to preliminary…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83342",
-   "title": "внаслідок російської атаки виникла пожежа на території ринку",
-   "body": "У Київському районі міста внаслідок удару реактивного БпЛА загорілися торговельні павільйони та автомобіль. Площа пожежі — 300 кв. м. Також пошкоджено інші торговельні об’єкти. За попередньою інформацією, загиблих і постраждалих немає. На місці працюють…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83342",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T18:25:43Z",
-   "expires_at": "2026-12-17T06:25:43Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack a fire broke out on the territory of the market",
-    "body": "In the Kyiv district of the city, as a result of the strike by a reactive UAV, trade pavilions and a car caught fire. The area of the fire is 300 sq. m. Other trade objects were also damaged. According to preliminary information, there are no dead or injured. Rescuers are working at the scene…",
     "by": "m2m100"
    }
   },
