@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T12:52:23Z",
+ "generated_at": "2026-12-16T12:55:41Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 3, showing 2"
+   "status": "ok: kept 5 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83314",
+   "title": "Психоемоційна підтримка за участю собак: нові можливості фахівців ДСНС",
+   "body": "Психологиня та кінологічний розрахунок Мобільного рятувального центру швидкого реагування «Суми» пройшли двотижневий курс у Житомирській академії поліції за напрямом психоемоційної підтримки людей за участю службових собак. Під час навчання відпрацьовували…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83314",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T12:55:12Z",
+   "expires_at": "2026-12-17T00:55:12Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Psychoemotional support involving dogs: new opportunities for SES specialists",
+    "body": "The psychologist and canine unit of the Mobile Rescue Center of Rapid Response \"Sumy\" completed a two-week course at the Zhytomyr Police Academy in the direction of psychoemotional support for people with the participation of service dogs. During the training, they worked out…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-luhanskaVTSA-40095",
    "title": "СТАН ЕНЕРГОСИСТЕМИ",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "1500 people must leave the settlements of the Zaporizhzhia district",
     "body": "Due to the security situation, mandatory evacuation was announced in 11 settlements of the Komyshuvaska community, including Komyshuvaska itself. It also affects the residents of Kushuhum and Bilenkivska community. The communities, police and…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83306",
-   "title": "На горі Піп Іван – туман та ожеледь!",
-   "body": "Сьогодні на вершині хмарно, видимість обмежена. Через високу вологість і мороз швидко намерзає лід. Північно-західний вітер – 12 м/с, температура повітря – мінус 8 °C. У таких умовах легко збитися зі шляху навіть на знайомому маршруті, а на слизьких ділянках…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83306",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T09:10:39Z",
-   "expires_at": "2026-12-16T21:10:39Z",
-   "auto": true,
-   "en_mt": {
-    "title": "On Mount Pip Ivan – fog and frost!",
-    "body": "Today at the top it is cloudy, visibility is limited. Due to high humidity and frost ice forms quickly. The northwest wind is 12 m/s, the air temperature is minus 8 °C. In such conditions it is easy to get off the path even on a familiar route, and on slippery sections…",
     "by": "m2m100"
    }
   }
