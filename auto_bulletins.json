@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-16T08:13:47Z",
+ "generated_at": "2026-12-16T08:20:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 2, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70044",
+   "title": "Двоє людей - 32-річна жінка та 35-річний чоловік - поранені внаслідок ворожої атаки на Вознесенівський район Запоріжжя",
+   "body": "Їм надається уся необхідна допомога.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70044",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-16T08:18:54Z",
+   "expires_at": "2026-12-16T20:18:54Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people - a 32-year-old woman and a 35-year-old man - were injured as a result of an enemy attack on the Voznesenivskyi district of Zaporizhzhia",
+    "body": "They are provided with all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83305",
    "title": "У нашій хвостатій команді поповнення – це перші цуценята малінуа, які народилися в ДСНС!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "in the morning, 16 December, Russian troops struck with a UAV, 2 people were injured",
     "body": "As a result of the hit, a fire broke out in a trading kiosk. The building of the supermarket was damaged. The number of victims is being clarified. All emergency services of the city worked at the scene of the incident. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70036",
-   "title": "Троє людей поранено внаслідок ворожої атаки на Олександрівський район",
-   "body": "Один з постраждалих - у тяжкому стані. Всім надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70036",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T05:14:45Z",
-   "expires_at": "2026-12-16T17:14:45Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Three people were injured as a result of the enemy attack on Oleksandrivskyi district",
-    "body": "One of the victims is in serious condition. All are being provided with necessary medical assistance.",
     "by": "m2m100"
    }
   }
