@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T22:54:21Z",
- "checked_at": "2026-12-16T22:54:21Z",
+ "updated": "2026-12-16T22:57:36Z",
+ "checked_at": "2026-12-16T22:57:36Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 504 вант. · 5 д 12 год"
+   "note": "Дякове → RO: 503 вант. · 5 д 12 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -23,6 +23,10 @@
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 486 вант. · 4 д 6 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
   }
  },
  "queue": [
@@ -39,20 +43,6 @@
    "to": "PL",
    "hours": 88,
    "trucks": 361
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 157,
-   "trucks": 1368
-  },
-  {
-   "oblast": "lviv",
-   "name": "Рава-Руська",
-   "to": "PL",
-   "hours": 115,
-   "trucks": 352
   },
   {
    "oblast": "lviv",
@@ -80,7 +70,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 128,
-   "trucks": 484
+   "trucks": 483
   },
   {
    "oblast": "lviv",
@@ -108,7 +98,7 @@
    "name": "Дякове",
    "to": "RO",
    "hours": 132,
-   "trucks": 504
+   "trucks": 503
   },
   {
    "oblast": "chernivtsi",
@@ -153,6 +143,13 @@
    "trucks": 0
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 3
+  },
+  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -163,8 +160,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 4,
-   "trucks": 25
+   "hours": 3.5,
+   "trucks": 23
   },
   {
    "oblast": "odesa",
@@ -198,7 +195,7 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 1
   },
   {
