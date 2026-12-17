@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T11:50:16Z",
+ "generated_at": "2026-12-17T11:52:27Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,13 +12,13 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 25, showing 2"
+   "status": "ok: kept 2 / dropped 20, showing 2"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 6 / dropped 1, showing 2"
+   "status": "ok: kept 7 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70087",
+   "title": "Ворог атакував Вознесенівський район Запоріжжя.",
+   "body": "Поранено одну людину. Знову цинічний удар по людях. Житловий квартал. Пошкоджені будинки. Встановлюємо наслідки атаки.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70087",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T11:51:12Z",
+   "expires_at": "2026-12-17T23:51:12Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Voznesenivskyi district of Zaporizhzhia.",
+    "body": "One person was injured. Another cynical blow to people. Residential area. Damaged houses. We are establishing the consequences of the attack.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70084",
    "title": "Ворог атакував Вознесенівський район Запоріжжя. Поранено одну людину",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Approximately at 10:00 Russian occupiers attacked a postal vehicle with a drone in the village of Vyske of Tyahynka community",
     "body": "As a result of the strike, a 50-year-old employee and a 48-year-old postal worker were injured. They received concussions, explosive and closed craniocerebral injuries. The victims were taken to the hospital in a state of moderate severity. Currently, doctors are conducting an examination and providing them…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70083",
-   "title": "67-річну жінку поранено через російську атаку на Запоріжжя",
-   "body": "Удар прийшовся по Хортицькому району. Медики надаю усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70083",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T10:20:01Z",
-   "expires_at": "2026-12-17T22:20:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A 67-year-old woman was injured due to a Russian attack on Zaporizhzhia",
-    "body": "The strike hit the Khortytskyi district. Medics are providing all necessary assistance.",
     "by": "m2m100"
    }
   },
