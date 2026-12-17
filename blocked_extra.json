@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:52:17+00:00",
+ "generated": "2026-12-17T19:54:12+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -20,7 +20,7 @@
    "totals": {
     "RU": {
      "confirmed": 0,
-     "likely": 77,
+     "likely": 76,
      "measured": 829
     },
     "UA": {
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 20.4
+   "seconds": 20.2
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -54,11 +54,11 @@
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 123,
+  "items": 122,
   "new_vs_ooni": 65,
   "by_source_country": {
    "rkn/RU": 45,
-   "censoredplanet/RU": 77,
+   "censoredplanet/RU": 76,
    "censoredplanet/BY": 1
   }
  },
@@ -739,18 +739,6 @@
    "well_known": false
   },
   {
-   "domain": "kavkazr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-16",
-   "rate": 0.76,
-   "measurements": 312,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "matrix-client.matrix.org",
    "country": "RU",
    "source": "censoredplanet",
@@ -782,6 +770,18 @@
    "last_seen": "2026-12-16",
    "rate": 0.76,
    "measurements": 307,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "severreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-16",
+   "rate": 0.76,
+   "measurements": 317,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
@@ -1299,18 +1299,6 @@
    "rate": 0.76,
    "measurements": 322,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "severreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-16",
-   "rate": 0.76,
-   "measurements": 317,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
