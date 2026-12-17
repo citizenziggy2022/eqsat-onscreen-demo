@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T13:59:38Z",
+ "generated_at": "2026-12-17T14:08:49Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 10 / dropped 1, showing 2"
+   "status": "ok: kept 11 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70112",
+   "title": "Кількість поранених зросла до трьох людей.",
+   "body": "Травмовано дві жінки 70 та 38 років і 35-річний чоловік.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70112",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T14:07:10Z",
+   "expires_at": "2026-12-18T02:07:10Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of injured has increased to three people.",
+    "body": "Two women aged 70 and 38 and a 35-year-old man were injured.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70111",
    "title": "Попередньо, одна людина постраждала внаслідок російської атаки на Дніпровський район Запоріжжя.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "‼ as a result of the shelling by the rf 6 people were injured, also a kindergarten was damaged",
     "body": "There was a hit at one address near a 2-storey multi-apartment building, as a result of which the glazing and its facade were damaged. Rescuers extinguished the fire. 2 men and 4 women were injured. During the elimination of the consequences of the attack, the enemy struck…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70108",
-   "title": "Попередньо, одна людина постраждала внаслідок російської атаки на Дніпровський район Запоріжжя",
-   "body": "На двох локаціях району пошкоджено багатоповерхові житлові будинки – вибито вікна та понівечено фасади. У двох квартирах виникли пожежі. Одну з них рятувальники вже локалізували.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70108",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T13:06:20Z",
-   "expires_at": "2026-12-18T01:06:20Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Previously, one person was injured as a result of the Russian attack on the Dnipro district of Zaporizhzhia",
-    "body": "In two locations of the district, high-rise residential buildings were damaged - windows were smashed and facades were damaged. Fires broke out in two apartments, one of which rescuers have already localized.",
     "by": "m2m100"
    }
   },
