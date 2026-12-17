@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:57:26Z",
- "checked_at": "2026-12-17T13:57:26Z",
+ "updated": "2026-12-17T14:00:53Z",
+ "checked_at": "2026-12-17T14:00:53Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1097 вант. · 5 д 4 год"
+   "note": "Ягодин → PL: 425 вант. · 5 д 11 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -21,8 +21,8 @@
    "note": "Порубне → RO: 1013 вант. · 4 д 3 год"
   },
   "odesa": {
-   "status": "outage",
-   "note": "Орлівка → RO: 483 вант. · 4 д 4 год"
+   "status": "ok",
+   "note": "Рені → MD: 11 вант. · 0 год"
   }
  },
  "queue": [
@@ -38,13 +38,13 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 83,
-   "trucks": 345
+   "trucks": 344
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 19.5,
+   "hours": 19.7,
    "trucks": 96
   },
   {
@@ -76,6 +76,13 @@
    "trucks": 1097
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 131,
+   "trucks": 425
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
@@ -90,13 +97,6 @@
    "trucks": 2
   },
   {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 100,
-   "trucks": 483
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
@@ -107,7 +107,7 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 20.8,
+   "hours": 20.3,
    "trucks": 93
   },
   {
@@ -122,7 +122,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 5
   },
   {
    "oblast": "odesa",
@@ -149,6 +149,13 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
+   "hours": 0.5,
+   "trucks": 11
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
    "hours": 0.0,
    "trucks": 0
   },
@@ -156,7 +163,7 @@
    "oblast": "chernivtsi",
    "name": "Росошани",
    "to": "MD",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 1
   },
   {
