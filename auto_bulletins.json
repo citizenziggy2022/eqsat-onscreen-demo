@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T06:07:20Z",
+ "generated_at": "2026-12-17T06:16:21Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 2, showing 2"
+   "status": "ok: kept 4 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83375",
+   "title": "внаслідок масованої атаки російських БпЛА травмовано 23 людей, серед них — двоє дітей.",
+   "body": "Рятувальники врятували трьох людей Ввечері 16 грудня російські війська атакували різні райони міста. Усім травмованим надають медичну допомогу. Кількість постраждалих уточнюється. Рятувальники врятували двох людей та деблокували з-під завалів жінку.…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83375",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T06:14:57Z",
+   "expires_at": "2026-12-17T18:14:57Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of a massive attack by Russian UAVs, 23 people were injured, including two children.",
+    "body": "Rescuers saved three people. In the evening of December 16, Russian troops attacked various areas of the city. All the injured are being provided with medical assistance. The number of victims is being clarified. Rescuers saved two people and deblocked a woman from under the rubble.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-VadymFilashkin-20185",
    "title": "Росія вбиває цивільних!",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Rescuers saved two people from under the rubble of a house after a Russian air strike",
     "body": "Today, as a result of a Russian air strike on the village of Prylisne in Kramatorsk district, six private and two multi-apartment residential buildings were damaged. Rescuers pulled a man and a woman from the rubble of one of the houses, who were handed over to medics. In total…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83347",
-   "title": "внаслідок російської атаки виникла пожежа на території ринку У Київському районі міста внаслідок удару…",
-   "body": "Площа пожежі — 300 кв. м. Також пошкоджено інші торговельні об’єкти. За попередньою…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83347",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T19:12:44Z",
-   "expires_at": "2026-12-17T07:12:44Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack a fire broke out on the territory of the market in the Kyiv district of the city as a result of the strike…",
-    "body": "The area of the fire is 300 sq. m. Other commercial facilities have also been damaged. According to preliminary…",
     "by": "m2m100"
    }
   }
