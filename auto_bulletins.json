@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T12:02:20Z",
+ "generated_at": "2026-12-17T12:06:37Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 0, showing 2"
+   "status": "ok: kept 7 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83405",
+   "title": "в Овідіополі хлопець гуляв поруч із замерзлою водоймою, а потім вирішив на неї спуститися.",
+   "body": "Однак повернутися на берег самостійно вже не зміг – довелося чекати на допомогу. Рятувальники приїхали швидко і за допомогою спецобладнання дістали його з криги. На щастя, усе минулося без травм. Бережіть себе: навіть коли водойма виглядає замерзлою, лід…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83405",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T12:06:02Z",
+   "expires_at": "2026-12-18T00:06:02Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Ovidiopol a guy was walking near a frozen body of water, and then decided to go down onto it.",
+    "body": "But he could not return to the shore on his own – he had to wait for help. Rescuers arrived quickly and with the help of special equipment they got him out of the ice. Fortunately, everything ended without injuries. Take care of yourself: even when the body of water looks frozen, the ice…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70087",
    "title": "Ворог атакував Вознесенівський район Запоріжжя.",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Approximately at 10:00 Russian occupiers attacked a postal vehicle with a drone in the village of Vyske of Tyahynka community",
     "body": "As a result of the strike, a 50-year-old employee and a 48-year-old postal worker were injured. They received concussions, explosive and closed craniocerebral injuries. The victims were taken to the hospital in a state of moderate severity. Currently, doctors are conducting an examination and providing them…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83395",
-   "title": "після російського авіаудару по селу Прилісне Краматорського району надзвичайники врятували з-під завалів…",
-   "body": "Пошкоджені 6 приватних і 2 багатоквартирні житлові будинки. Загалом внаслідок атаки поранені 3 людей, двох із них…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83395",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T09:59:55Z",
-   "expires_at": "2026-12-17T21:59:55Z",
-   "auto": true,
-   "en_mt": {
-    "title": "after the Russian airstrike on the village of Prylisne of Kramatorsk district, rescuers saved from under the rubble…",
-    "body": "6 private and 2 multi-apartment residential buildings were damaged. In total, 3 people were injured as a result of the attack, two of them…",
     "by": "m2m100"
    }
   },
