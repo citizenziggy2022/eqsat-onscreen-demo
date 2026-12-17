@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:05:51Z",
- "checked_at": "2026-12-17T12:05:51Z",
+ "updated": "2026-12-17T12:09:24Z",
+ "checked_at": "2026-12-17T12:09:24Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -13,12 +13,12 @@
    "note": "Дякове → RO: 493 вант. · 5 д 9 год"
   },
   "chernivtsi": {
-   "status": "outage",
-   "note": "Порубне → RO: 1012 вант. · 4 д 3 год"
+   "status": "ok",
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 468 вант. · 4 д 1 год"
+   "note": "Орлівка → RO: 472 вант. · 4 д 1 год"
   }
  },
  "queue": [
@@ -31,9 +31,16 @@
   },
   {
    "oblast": "lviv",
+   "name": "Смільниця",
+   "to": "PL",
+   "hours": 13.6,
+   "trucks": 56
+  },
+  {
+   "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 21.2,
+   "hours": 21.0,
    "trucks": 103
   },
   {
@@ -75,15 +82,8 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 96.6,
-   "trucks": 468
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 99,
-   "trucks": 1012
+   "hours": 97,
+   "trucks": 472
   },
   {
    "oblast": "chernivtsi",
@@ -97,7 +97,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -180,8 +180,8 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 115,
-   "trucks": 585
+   "hours": 114,
+   "trucks": 583
   },
   {
    "oblast": "zakarpattia",
@@ -194,15 +194,8 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 10.4,
-   "trucks": 33
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Лужанка",
-   "to": "HU",
-   "hours": 115,
-   "trucks": 282
+   "hours": 9.6,
+   "trucks": 31
   }
  ]
 }
