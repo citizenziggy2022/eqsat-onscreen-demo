@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T01:56:40Z",
+ "generated_at": "2026-12-17T02:00:00Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 6 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70079",
+   "title": "Кількість поранених у Космічному районі зросла до 15.",
+   "body": "Серед них — одна дитина, вісім жінок та шестеро чоловіків. Також внаслідок ворожої атаки по Шевченківському району поранення отримали ще двоє людей — чоловік та жінка. Їм надають необхідну медичну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70079",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T01:58:55Z",
+   "expires_at": "2026-12-17T13:58:55Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of injured in the Kosmichny district has increased to 15.",
+    "body": "Among them is one child, eight women and six men. Also, as a result of the enemy attack on the Shevchenkivskyi district, two more people were injured - a man and a woman. They are being provided with the necessary medical assistance.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70078",
    "title": "Кількість поранених у Космічному районі зросла до чотирьох.",
    "body": "Серед травмованих — 3-річний хлопчик. Усім постраждалим надають необхідну медичну допомогу.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "The number of injured in the Kosmichny district has increased to four.",
     "body": "Among the injured is a 3-year-old boy. All the victims are being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70076",
-   "title": "Ворог атакував Космічний район Запоріжжя.",
-   "body": "Поранено жінку, вона перебуває під завалами. Пошкоджень зазнав п’ятиповерховий житловий будинок. Наслідки атаки встановлюються.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70076",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-16T21:47:04Z",
-   "expires_at": "2026-12-17T09:47:04Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy attacked the Kosmiy district of Zaporizhzhia.",
-    "body": "A woman was injured, she is under the rubble. A five-story residential building was damaged. The consequences of the attack are being established.",
     "by": "m2m100"
    }
   },
