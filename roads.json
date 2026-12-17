@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T18:18:40Z",
- "checked_at": "2026-12-17T18:18:40Z",
+ "updated": "2026-12-17T18:22:00Z",
+ "checked_at": "2026-12-17T18:22:00Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 697 вант. · 6 д 5 год"
+   "note": "Шегині → PL: 675 вант. · 6 д 23 год"
   },
   "volyn": {
    "status": "outage",
@@ -14,15 +14,15 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 491 вант. · 5 д 9 год"
+   "note": "Дякове → RO: 492 вант. · 5 д 9 год"
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 1029 вант. · 4 д 4 год"
+   "note": "Порубне → RO: 1034 вант. · 4 д 4 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Старокозаче → MD: 8 вант. · 1 год"
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -62,25 +62,32 @@
    "trucks": 706
   },
   {
+   "oblast": "lviv",
+   "name": "Шегині",
+   "to": "PL",
+   "hours": 167,
+   "trucks": 675
+  },
+  {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 122,
-   "trucks": 1075
+   "trucks": 1072
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 13
+   "trucks": 14
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 129,
-   "trucks": 491
+   "trucks": 492
   },
   {
    "oblast": "chernivtsi",
@@ -94,7 +101,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 100,
-   "trucks": 1029
+   "trucks": 1034
   },
   {
    "oblast": "chernivtsi",
@@ -125,13 +132,6 @@
    "trucks": 0
   },
   {
-   "oblast": "chernivtsi",
-   "name": "Мамалига",
-   "to": "MD",
-   "hours": 9.2,
-   "trucks": 67
-  },
-  {
    "oblast": "odesa",
    "name": "Нові Трояни",
    "to": "MD",
@@ -150,7 +150,7 @@
    "name": "Росошани",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 1
   },
   {
    "oblast": "odesa",
@@ -170,7 +170,7 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 0.6,
+   "hours": 0.0,
    "trucks": 8
   },
   {
@@ -178,7 +178,7 @@
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "zakarpattia",
@@ -192,7 +192,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   }
  ]
 }
