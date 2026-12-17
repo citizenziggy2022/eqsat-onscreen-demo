@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T06:30:29Z",
- "checked_at": "2026-12-17T06:30:29Z",
+ "updated": "2026-12-17T06:33:53Z",
+ "checked_at": "2026-12-17T06:33:53Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
-   "status": "outage",
-   "note": "Угринів → PL: 705 вант. · 6 д 7 год"
+   "status": "ok",
+   "note": "Краківець → PL: 2 вант. · 0 год"
   },
   "volyn": {
    "status": "limited",
@@ -18,7 +18,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 452 вант. · 3 д 22 год"
+   "note": "Орлівка → RO: 453 вант. · 3 д 22 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Ужгород → SK: 597 вант. · 4 д 21 год"
+   "note": "Ужгород → SK: 596 вант. · 4 д 20 год"
   }
  },
  "queue": [
@@ -36,20 +36,6 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 2
-  },
-  {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 25,
-   "trucks": 121
-  },
-  {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 151,
-   "trucks": 705
   },
   {
    "oblast": "volyn",
@@ -70,7 +56,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 94,
-   "trucks": 452
+   "trucks": 453
   },
   {
    "oblast": "chernivtsi",
@@ -167,8 +153,8 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 117,
-   "trucks": 597
+   "hours": 116,
+   "trucks": 596
   },
   {
    "oblast": "zakarpattia",
@@ -181,8 +167,15 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 114,
-   "trucks": 278
+   "hours": 9.6,
+   "trucks": 29
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Лужанка",
+   "to": "HU",
+   "hours": 113,
+   "trucks": 276
   }
  ]
 }
