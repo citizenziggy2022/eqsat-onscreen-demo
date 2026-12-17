@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T14:41:46Z",
+ "generated_at": "2026-12-17T14:45:08Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83415",
+   "title": "Вибух. Розбите скло. Пил",
+   "body": "17 червня 2025 року російська атака на Київ за лічені секунди змінила життя Оксани та її родини. Вони вижили, але опинилися заблокованими у власній квартирі. Про що думають люди в цей момент? Про що говорять очікуванні допомоги? І як знайти в собі сили не…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83415",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T14:44:13Z",
+   "expires_at": "2026-12-18T02:44:13Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Explosion. Broken glass. Saw",
+    "body": "17 June 2025 Russian attack on Kyiv changed Oksana's and her family's life in a matter of seconds. They survived, but found themselves blocked in their own apartment. What do people think at this moment? What do expectations of help talk about? And how to find the strength not…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70112",
    "title": "Кількість поранених зросла до трьох людей.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "‼ as a result of the shelling by the rf 6 people were injured, also a kindergarten was damaged",
     "body": "There was a hit at one address near a 2-storey multi-apartment building, as a result of which the glazing and its facade were damaged. Rescuers extinguished the fire. 2 men and 4 women were injured. During the elimination of the consequences of the attack, the enemy struck…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83405",
-   "title": "в Овідіополі хлопець гуляв поруч із замерзлою водоймою, а потім вирішив на неї спуститися.",
-   "body": "Однак повернутися на берег самостійно вже не зміг – довелося чекати на допомогу. Рятувальники приїхали швидко і за допомогою спецобладнання дістали його з криги. На щастя, усе минулося без травм. Бережіть себе: навіть коли водойма виглядає замерзлою, лід…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83405",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T12:06:02Z",
-   "expires_at": "2026-12-18T00:06:02Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Ovidiopol a guy was walking near a frozen body of water, and then decided to go down onto it.",
-    "body": "But he could not return to the shore on his own – he had to wait for help. Rescuers arrived quickly and with the help of special equipment they got him out of the ice. Fortunately, everything ended without injuries. Take care of yourself: even when the body of water looks frozen, the ice…",
     "by": "m2m100"
    }
   },
