@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T13:08:10Z",
+ "generated_at": "2026-12-17T13:16:24Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 31, showing 1"
+   "status": "ok: kept 0 / dropped 30, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -127,24 +127,6 @@
    "en_mt": {
     "title": "In Kharkiv region over 1000 explosive objects were detected and destroyed in a week",
     "body": "From 10 to 16 December inclusive pyrotechnic units in Kharkiv region inspected over 92 ha of territory, detected and defused 1047 explosive objects. Systematic organisation of demining and safety measures in the region is carried out by the Coordination Centre…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73645",
-   "title": "Орієнтовно о 10:00 російські окупанти атакували безпілотником поштовий автомобіль у селі Високе Тягинської громади",
-   "body": "Унаслідок удару постраждали 50-річний працівник та 48-річна працівниця пошти. Вони дістали контузії, вибухові та закриті черепно-мозкові травми. Потерпілих доправили до лікарні у стані середньої тяжкості. Наразі медики проводять обстеження та надають їм…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73645",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T10:44:01Z",
-   "expires_at": "2026-12-17T22:44:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 10:00 Russian occupiers attacked a postal vehicle with a drone in the village of Vyske of Tyahynka community",
-    "body": "As a result of the strike, a 50-year-old employee and a 48-year-old postal worker were injured. They received concussions, explosive and closed craniocerebral injuries. The victims were taken to the hospital in a state of moderate severity. Currently, doctors are conducting an examination and providing them…",
     "by": "m2m100"
    }
   },
