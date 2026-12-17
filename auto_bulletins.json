@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T10:44:59Z",
+ "generated_at": "2026-12-17T11:04:03Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 21, showing 2"
+   "status": "ok: kept 2 / dropped 20, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83396",
+   "title": "Зимові ритуали здатні зігріти навіть у найхолоднішу погоду",
+   "body": "Але, створюючи затишок, важливо не забувати про безпеку. Лисиця-Іскриця розповідає, як насолоджуватися теплими моментами та не допустити виникнення пожежі. Зберігайте та поширюйте, щоб ця зима була теплою і безпечною для всіх! Більше важливих правил та…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83396",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T11:02:42Z",
+   "expires_at": "2026-12-17T23:02:42Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Winter rituals are able to warm even in the coldest weather",
+    "body": "But, creating comfort, it is important not to forget about safety. Lysytsya-Iskrytsya tells how to enjoy warm moments and not allow a fire to occur. Save and share, so that this winter is warm and safe for everyone! More important rules and…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-33885",
    "title": "На Харківщині за тиждень виявили та знищили понад 1000 вибухонебезпечних предметів",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "after the Russian airstrike on the village of Prylisne of Kramatorsk district, rescuers saved from under the rubble…",
     "body": "6 private and 2 multi-apartment residential buildings were damaged. In total, 3 people were injured as a result of the attack, two of them…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83391",
-   "title": "внаслідок ворожої атаки пошкоджена будівля недіючого дитячого садка",
-   "body": "У ніч на 17 грудня російський БпЛА влучив по території дошкільного закладу. Пошкоджена покрівля, вікна та двері будівлі, а також вікна в 10 сусідніх житлових будинках. Пожежа не виникла. До ліквідації наслідків ворожої атаки залучені підрозділи ДСНС та…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83391",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T08:53:42Z",
-   "expires_at": "2026-12-17T20:53:42Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the enemy attack the building of the non-operational kindergarten was damaged",
-    "body": "In the night of 17 December a Russian UAV hit the territory of a preschool institution. The roof, windows and doors of the building were damaged, as well as the windows in 10 neighbouring residential houses. No fire occurred. Units of the DSNs are involved in eliminating the consequences of the enemy attack and…",
     "by": "m2m100"
    }
   },
