@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-17T15:22:48Z",
+ "generated_at": "2026-12-17T15:39:33Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 9 / dropped 1, showing 2"
+   "status": "ok: kept 10 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83416",
+   "title": "5 рятувальників отримали поранення різного ступеня тяжкості внаслідок повторного російського удару БпЛА",
+   "body": "Вдень 17 грудня ворог цілеспрямовано атакував безпілотником надзвичайників, які прибули на місце попереднього обстрілу ліквідовувати його наслідки. Наразі усі постраждалі госпіталізовані, їм надають необхідну допомогу. російські війська знову атакують тих…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83416",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-17T15:39:02Z",
+   "expires_at": "2026-12-18T03:39:02Z",
+   "auto": true,
+   "en_mt": {
+    "title": "5 rescuers received injuries of varying severity as a result of another Russian drone strike",
+    "body": "During the day on December 17, the enemy deliberately attacked with a drone the rescuers who arrived at the scene of the previous shelling to eliminate its consequences. Currently, all the injured are hospitalized, they are being provided with the necessary assistance. Russian troops are again attacking those…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83415",
    "title": "Вибух. Розбите скло. Пил",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Previously, one person was injured as a result of the Russian attack on the Dnipro district of Zaporizhzhia.",
     "body": "In two locations in the district, high-rise residential buildings were damaged - windows were smashed and facades were damaged. Fires broke out in two apartments. Rescuers…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83407",
-   "title": "‼ внаслідок обстрілу рф 6 людей постраждали, також пошкоджений дитячий садочок",
-   "body": "За однією адресою сталося влучання поруч із 2- поверховим багатоквартирним будинком, внаслідок чого пошкоджено скління та його фасад. Рятувальники ліквідували займання. Травм зазнали 2 чоловіків та 4 жінки. Під час ліквідації наслідків атаки ворог завдав…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83407",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-17T13:48:40Z",
-   "expires_at": "2026-12-18T01:48:40Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼ as a result of the shelling by the rf 6 people were injured, also a kindergarten was damaged",
-    "body": "There was a hit at one address near a 2-storey multi-apartment building, as a result of which the glazing and its facade were damaged. Rescuers extinguished the fire. 2 men and 4 women were injured. During the elimination of the consequences of the attack, the enemy struck…",
     "by": "m2m100"
    }
   },
