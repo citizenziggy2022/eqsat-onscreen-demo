@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:09:45Z",
- "checked_at": "2026-12-17T06:09:45Z",
+ "updated": "2026-12-17T06:13:05Z",
+ "checked_at": "2026-12-17T06:13:05Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,8 +9,8 @@
    "note": "Шегині → PL: 697 вант. · 7 д 5 год"
   },
   "volyn": {
-   "status": "outage",
-   "note": "Ягодин → PL: 1126 вант. · 5 д 8 год"
+   "status": "limited",
+   "note": "Устилуг → PL: 85 вант. · 1 д 0 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -18,7 +18,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 451 вант. · 3 д 22 год"
+   "note": "Орлівка → RO: 452 вант. · 3 д 22 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -35,7 +35,14 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 2
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 153,
+   "trucks": 1333
   },
   {
    "oblast": "lviv",
@@ -52,6 +59,13 @@
    "trucks": 706
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 24,
+   "trucks": 85
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
@@ -66,13 +80,6 @@
    "trucks": 697
   },
   {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 128,
-   "trucks": 1126
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -84,7 +91,7 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 94,
-   "trucks": 451
+   "trucks": 452
   },
   {
    "oblast": "chernivtsi",
@@ -113,13 +120,6 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Мамалига",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 6
   },
   {
    "oblast": "vinnytsia",
