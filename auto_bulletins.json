@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-18T12:04:55Z",
+ "generated_at": "2026-12-18T12:12:20Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 2, showing 2"
+   "status": "ok: kept 2 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83471",
+   "title": "внаслідок російського удару виникла пожежа на території автостоянки",
+   "body": "Вогонь охопив 8 вантажних, 2 легкові автомобілі та мікроавтобус. Ще 4 вантажівки пошкоджені. Рятувальники ліквідували пожежу. На місці працювали понад 30 вогнеборців, місцева пожежна команда та пожежний підрозділ Нацгвардії України. На щастя, обійшлося без…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83471",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-18T12:11:54Z",
+   "expires_at": "2026-12-19T00:11:54Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian strike a fire broke out on the territory of the car park",
+    "body": "The fire engulfed 8 trucks, 2 passenger cars and a minibus. Another 4 trucks were damaged. Rescuers extinguished the fire. More than 30 firefighters, the local fire brigade and the State Emergency Service of Ukraine fire department worked at the scene. Fortunately, it ended without…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73772",
    "title": "Орієнтовно об 11:00 російські окупанти атакували безпілотником село Новорайськ",
@@ -95,24 +113,6 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-83460",
-   "title": "«З-під завалів»: історія Оксани",
-   "body": "17 червня 2025 року російська ракета влучила в житловий будинок у Солом’янському районі Києва. Оксана разом із чоловіком і донькою перебувала у квартирі на 8-му поверсі. Унаслідок удару сім’я опинилася заблокованою у квартирі. Оксана пам’ятає момент…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83460",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-18T09:41:38Z",
-   "expires_at": "2026-12-18T21:41:38Z",
-   "auto": true,
-   "en_mt": {
-    "title": "From under the rubble: Oksana's story",
-    "body": "17 June 2025 a Russian rocket hit a residential building in the Solomyanskyi district of Kyiv. Oksana was in the apartment on the 8th floor with her husband and daughter. As a result of the strike the family found themselves blocked in the apartment. Oksana remembers the moment…",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-zoda_gov_ua-70130",
    "title": "60-річна жінка поранена внаслідок російської атаки на Дніпровський район Запоріжжя",
    "body": "Ворог вдарив по приватному сектору. Вибуховою хвилею та уламками пошкоджено три житлові будинки. Медики надали постраждалій усю необхідну допомогу.",
@@ -149,20 +149,20 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-83459",
-   "title": "На Одещині двоє дітей 2018 та 2024 років народження отруїлися чадним газом.",
-   "body": "Попередньо – через роботу генератора в прибудові до будинку. Дітей госпіталізували, їхній стан – середньої тяжкості. Встановлюйте генератор лише на відкритому повітрі – на відстані не менше 6 метрів від вікон, дверей і вентиляційних отворів. Не розміщуйте у…",
+   "id": "auto-dsns_telegram-83439",
+   "title": "рятувальники ліквідували пожежу після удару рф",
+   "body": "Вночі російський безпілотник атакував цивільну інфраструктуру. Виникла пожежа на покрівлі нежитлової будівлі. Рятувальники ліквідували пожежу. Інформація про постраждалих не надходила. Сайт • Fb • X • IG • YT • TT",
    "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83459",
+   "source_url": "https://t.me/dsns_telegram/83439",
    "region": "Україна",
    "category": "Офіційно / Official",
    "severity": "info",
-   "issued_at": "2026-12-18T08:29:57Z",
-   "expires_at": "2026-12-18T20:29:57Z",
+   "issued_at": "2026-12-18T06:35:03Z",
+   "expires_at": "2026-12-18T18:35:03Z",
    "auto": true,
    "en_mt": {
-    "title": "In Odesa region two children born in 2018 and 2024 were poisoned with carbon monoxide.",
-    "body": "Previously – through the generator's operation in an annex to the house. The children were hospitalized, their condition is of moderate severity. Install the generator only in the open air – at a distance of at least 6 meters from windows, doors and ventilation openings. Do not place in…",
+    "title": "Rescuers extinguished the fire after the strike of the RF",
+    "body": "At night, a Russian drone attacked the civilian infrastructure. A fire broke out on the roof of a non-residential building. Rescuers extinguished the fire. There was no information about casualties. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
