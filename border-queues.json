@@ -1,16 +1,20 @@
 {
- "updated": "2026-12-18T02:05:56Z",
- "checked_at": "2026-12-18T02:05:56Z",
+ "updated": "2026-12-18T02:09:11Z",
+ "checked_at": "2026-12-18T02:09:11Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 652 вант. · 6 д 18 год"
+   "note": "Шегині → PL: 651 вант. · 6 д 17 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 989 вант. · 4 д 15 год"
+   "note": "Ягодин → PL: 988 вант. · 4 д 15 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Дякове → RO: 463 вант. · 5 д 2 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -23,10 +27,6 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "outage",
-   "note": "Лужанка → HU: 258 вант. · 4 д 9 год"
   }
  },
  "queue": [
@@ -36,6 +36,20 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 160,
+   "trucks": 1222
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 96.7,
+   "trucks": 296
   },
   {
    "oblast": "lviv",
@@ -49,7 +63,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 156,
-   "trucks": 676
+   "trucks": 675
   },
   {
    "oblast": "lviv",
@@ -62,15 +76,22 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 162,
-   "trucks": 652
+   "hours": 161,
+   "trucks": 651
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 111,
-   "trucks": 989
+   "trucks": 988
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 122,
+   "trucks": 463
   },
   {
    "oblast": "chernivtsi",
@@ -203,7 +224,14 @@
    "name": "Лужанка",
    "to": "HU",
    "hours": 105,
-   "trucks": 258
+   "trucks": 257
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 115,
+   "trucks": 1172
   }
  ]
 }
