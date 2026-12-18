@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T11:24:17Z",
- "checked_at": "2026-12-18T11:24:17Z",
+ "updated": "2026-12-18T11:28:11Z",
+ "checked_at": "2026-12-18T11:28:11Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Устилуг → PL: 653 вант. · 6 д 16 год"
+   "note": "Ягодин → PL: 1556 вант. · 9 д 12 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 879 вант. · 3 д 12 год"
+   "note": "Порубне → RO: 878 вант. · 3 д 12 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Рені → MD: 15 вант. · 1 год"
+   "note": "Рені → MD: 16 вант. · 2 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -32,10 +32,17 @@
  "queue": [
   {
    "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 79,
+   "trucks": 325
+  },
+  {
+   "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 149,
-   "trucks": 1143
+   "trucks": 1142
   },
   {
    "oblast": "lviv",
@@ -63,7 +70,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 102,
-   "trucks": 388
+   "trucks": 389
   },
   {
    "oblast": "lviv",
@@ -80,6 +87,20 @@
    "trucks": 918
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 228,
+   "trucks": 1556
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 40
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
@@ -91,13 +112,13 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 84,
-   "trucks": 879
+   "trucks": 878
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 10.9,
+   "hours": 10.7,
    "trucks": 48
   },
   {
@@ -105,7 +126,7 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "vinnytsia",
@@ -118,8 +139,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 1.2,
-   "trucks": 15
+   "hours": 1.5,
+   "trucks": 16
   },
   {
    "oblast": "odesa",
