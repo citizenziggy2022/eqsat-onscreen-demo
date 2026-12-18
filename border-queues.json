@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T02:38:50Z",
- "checked_at": "2026-12-18T02:38:50Z",
+ "updated": "2026-12-18T02:42:01Z",
+ "checked_at": "2026-12-18T02:42:01Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1542 вант. · 9 д 11 год"
+   "note": "Устилуг → PL: 678 вант. · 6 д 22 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -21,8 +21,8 @@
    "note": "Мамалига → MD: 34 вант. · 3 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "outage",
+   "note": "Орлівка → RO: 530 вант. · 4 д 16 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 4.2,
+   "trucks": 23
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -76,15 +83,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 227,
-   "trucks": 1542
-  },
-  {
-   "oblast": "volyn",
-   "name": "Ягодин",
-   "to": "PL",
-   "hours": 0.0,
-   "trucks": 8
+   "hours": 110,
+   "trucks": 982
   },
   {
    "oblast": "zakarpattia",
@@ -99,6 +99,13 @@
    "to": "RO",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Орлівка",
+   "to": "RO",
+   "hours": 112,
+   "trucks": 530
   },
   {
    "oblast": "chernivtsi",
