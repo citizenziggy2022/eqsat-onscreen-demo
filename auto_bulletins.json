@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-18T14:32:59Z",
+ "generated_at": "2026-12-18T14:38:33Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 15, showing 1"
+   "status": "ok: kept 2 / dropped 16, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -145,6 +145,24 @@
    "en_mt": {
     "title": "From under the rubble: Oksana's story",
     "body": "17 June 2025 a Russian rocket hit a residential building in the Solomyanskyi district of Kyiv. Oksana was in the apartment on the 8th floor with her husband and daughter. As a result of the strike the family found themselves blocked in the apartment. Oksana remembers the moment…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-73757",
+   "title": "З Бериславської громади вдалось евакуювати ще одну жительку",
+   "body": "Вивезти жінку з небезпечної зони допомогли староста Урожайного Вадим Романів та працівник СЖКП «Злагода» Андрій Романів. Залишатися у прибережних громадах наразі вкрай небезпечно, тому закликаємо подбати про себе та своїх близьких і прийняти виважене рішення…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73757",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-18T09:34:02Z",
+   "expires_at": "2026-12-18T21:34:02Z",
+   "auto": true,
+   "en_mt": {
+    "title": "From the Beryslav community it was possible to evacuate another resident",
+    "body": "Vadim Romaniv, the elder of Urozhaine, and Andriy Romaniv, an employee of SJKP Zlagoda, helped to evacuate a woman from the dangerous zone. It is extremely dangerous to stay in coastal communities at the moment, so we urge you to take care of yourself and your loved ones and make a balanced decision…",
     "by": "m2m100"
    }
   },
