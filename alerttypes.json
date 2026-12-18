@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:04:51Z",
+ "updated": "2026-12-18T22:05:51Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
@@ -13,10 +13,11 @@
     "luhansk",
     "rivne",
     "vinnytsia",
+    "volyn",
     "zaporizhzhia",
     "zhytomyr"
    ],
-   "areas": 37
+   "areas": 40
   },
   "ARTILLERY": {
    "regions": [
@@ -2354,11 +2355,15 @@
     ]
    },
    "2026-12-19": {
-    "counts": {},
+    "counts": {
+     "volyn": {
+      "AIR": 1
+     }
+    },
     "partial": false,
     "first_at": "2026-12-18T22:00:14Z",
-    "samples": 5,
-    "last_at": "2026-12-18T22:04:51Z",
+    "samples": 6,
+    "last_at": "2026-12-18T22:05:51Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -2389,7 +2394,7 @@
     ]
    }
   },
-  "last_at": "2026-12-18T22:04:51Z",
+  "last_at": "2026-12-18T22:05:51Z",
   "active": [
    "chernihiv:AIR",
    "crimea:AIR",
@@ -2403,6 +2408,7 @@
    "luhansk:AIR",
    "rivne:AIR",
    "vinnytsia:AIR",
+   "volyn:AIR",
    "zaporizhzhia:AIR",
    "zhytomyr:AIR"
   ],
