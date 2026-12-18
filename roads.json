@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T09:52:10Z",
- "checked_at": "2026-12-18T09:52:10Z",
+ "updated": "2026-12-18T09:55:25Z",
+ "checked_at": "2026-12-18T09:55:25Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "limited",
-   "note": "Угринів → PL: 78 вант. · 16 год"
+   "note": "Угринів → PL: 79 вант. · 16 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -14,11 +14,15 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Красноїльськ → RO: 40 вант. · 8 год"
+   "note": "Красноїльськ → RO: 39 вант. · 7 год"
   },
   "odesa": {
    "status": "ok",
    "note": "Виноградівка → MD: 3 вант. · 0 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -34,7 +38,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 16.2,
-   "trucks": 78
+   "trucks": 79
   },
   {
    "oblast": "zakarpattia",
@@ -47,8 +51,8 @@
    "oblast": "chernivtsi",
    "name": "Красноїльськ",
    "to": "RO",
-   "hours": 7.8,
-   "trucks": 40
+   "hours": 7.2,
+   "trucks": 39
   },
   {
    "oblast": "odesa",
@@ -58,18 +62,18 @@
    "trucks": 3
   },
   {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 1
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Росошани",
    "to": "MD",
-   "hours": 0.3,
-   "trucks": 2
-  },
-  {
-   "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 2
   },
   {
    "oblast": "zakarpattia",
@@ -77,6 +81,13 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Ужгород",
+   "to": "SK",
+   "hours": 98,
+   "trucks": 510
   }
  ]
 }
