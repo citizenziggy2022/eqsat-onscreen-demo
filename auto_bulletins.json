@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-18T19:44:56Z",
+ "generated_at": "2026-12-18T19:54:45Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83502",
+   "title": "Під час ліквідації наслідків чергової російської атаки у Житомирі надзвичайники врятували та надали допомогу…",
+   "body": "Усіх постраждалих медики госпіталізували. Внаслідок ворожої атаки знищені два приватні житлові будинки та пошкоджена господарча споруда. Виникла пожежа. Рятувальники провели пошуково-рятувальні роботи та ліквідували пожежу. Піротехніки обстежили територію на…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83502",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-18T19:54:36Z",
+   "expires_at": "2026-12-19T07:54:36Z",
+   "auto": true,
+   "en_mt": {
+    "title": "During the elimination of the consequences of another Russian attack in Zhytomyr, rescuers saved and provided assistance…",
+    "body": "All the injured were hospitalized by medics. As a result of the enemy attack, two private residential buildings were destroyed and an outbuilding was damaged. A fire broke out. Rescuers carried out search and rescue operations and extinguished the fire. Pyrotechnicians inspected the territory on…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70148",
    "title": "32-річного чоловіка поранено внаслідок ворожого обстрілу.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "a Russian UAV attacked a lyceum building in Vinnytsia region: two people were injured, they were hospitalized to the hospital",
     "body": "Fortunately, the educational process was not taking place, there were no children in the institution. Rescuers eliminated the fire that occurred as a result of the shelling. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83471",
-   "title": "внаслідок російського удару виникла пожежа на території автостоянки",
-   "body": "Вогонь охопив 8 вантажних, 2 легкові автомобілі та мікроавтобус. Ще 4 вантажівки пошкоджені. Рятувальники ліквідували пожежу. На місці працювали понад 30 вогнеборців, місцева пожежна команда та пожежний підрозділ Нацгвардії України. На щастя, обійшлося без…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83471",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-18T12:11:54Z",
-   "expires_at": "2026-12-19T00:11:54Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian strike a fire broke out on the territory of the car park",
-    "body": "The fire engulfed 8 trucks, 2 passenger cars and a minibus. Another 4 trucks were damaged. Rescuers extinguished the fire. More than 30 firefighters, the local fire brigade and the State Emergency Service of Ukraine fire department worked at the scene. Fortunately, it ended without…",
     "by": "m2m100"
    }
   },
