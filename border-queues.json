@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T10:04:56Z",
- "checked_at": "2026-12-18T10:04:56Z",
+ "updated": "2026-12-18T10:08:07Z",
+ "checked_at": "2026-12-18T10:08:07Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 898 вант. · 3 д 15 год"
+   "note": "Порубне → RO: 896 вант. · 3 д 15 год"
+  },
+  "odesa": {
+   "status": "ok",
+   "note": "Виноградівка → MD: 3 вант. · 0 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
-  },
-  "odesa": {
-   "status": "ok",
-   "note": "Рені → MD: 13 вант. · 1 год"
   }
  },
  "queue": [
@@ -30,29 +30,29 @@
    "oblast": "lviv",
    "name": "Смільниця",
    "to": "PL",
-   "hours": 4,
-   "trucks": 20
+   "hours": 3.7,
+   "trucks": 18
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 16.7,
-   "trucks": 81
+   "hours": 16.9,
+   "trucks": 82
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 149,
-   "trucks": 647
+   "hours": 148,
+   "trucks": 643
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 102,
-   "trucks": 390
+   "trucks": 389
   },
   {
    "oblast": "lviv",
@@ -73,7 +73,14 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 87,
-   "trucks": 898
+   "trucks": 896
+  },
+  {
+   "oblast": "odesa",
+   "name": "Виноградівка",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 3
   },
   {
    "oblast": "vinnytsia",
@@ -86,8 +93,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 1.2,
-   "trucks": 13
+   "hours": 0.0,
+   "trucks": 10
   },
   {
    "oblast": "chernivtsi",
@@ -101,7 +108,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 4
   },
   {
    "oblast": "zakarpattia",
@@ -116,6 +123,13 @@
    "to": "SK",
    "hours": 98,
    "trucks": 508
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 111,
+   "trucks": 1130
   }
  ]
 }
