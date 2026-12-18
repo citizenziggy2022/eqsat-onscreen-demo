@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-18T06:44:07Z",
- "checked_at": "2026-12-18T06:44:07Z",
+ "updated": "2026-12-18T06:47:18Z",
+ "checked_at": "2026-12-18T06:47:18Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
+  "lviv": {
+   "status": "ok",
+   "note": "Краківець → PL: 7 вант. · 0 год"
+  },
   "chernivtsi": {
    "status": "ok",
    "note": "Дяківці → RO: 0 вант. · 0 год"
@@ -18,10 +22,17 @@
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Чоп (Тиса) → HU: 1135 вант. · 4 д 15 год"
+   "note": "Чоп (Тиса) → HU: 1134 вант. · 4 д 15 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 7
+  },
   {
    "oblast": "chernivtsi",
    "name": "Дяківці",
@@ -139,7 +150,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 111,
-   "trucks": 1135
+   "trucks": 1134
   }
  ]
 }
