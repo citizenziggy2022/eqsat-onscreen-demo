@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-19T17:11:32Z",
+ "generated_at": "2026-12-19T17:17:32Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83536",
+   "title": "внаслідок російського обстрілу травмовано 3 людини",
+   "body": "Унаслідок влучання дрона в багатоповерхівку загорілися квартира на шостому поверсі та припарковані біля будинку автомобілі. Рятувальники ліквідували пожежу. Евакуювано з верхніх поверхів 17 мешканців. Психологи ДСНС надали підтримку 12 людям, серед них — 5…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83536",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-19T17:17:13Z",
+   "expires_at": "2026-12-20T05:17:13Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of Russian shelling 3 people were injured",
+    "body": "As a result of the drone hitting the high-rise building, a fire broke out in the apartment on the sixth floor and in the cars parked near the house. Rescuers extinguished the fire. 17 residents were evacuated from the upper floors. Psychologists from the SES provided support to 12 people, including 5…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70166",
    "title": "Внаслідок російської атаки, попередньо, поранень дістали троє людей.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "A 41-year-old man was injured as a result of an enemy attack on the Dnipro district of Zaporizhzhia",
     "body": "Medics provide all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83531",
-   "title": "Головні події тижня",
-   "body": "11.12 – 18.12.2026 Київ: внаслідок російського удару загинули 7 людей, є постраждалі Кіровоградщина: внаслідок російської атаки загинули 3 людей, серед них дитина росіяни масовано атакували Харків Запоріжжя: внаслідок обстрілу рф 6 людей постраждали, також…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83531",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-19T12:05:13Z",
-   "expires_at": "2026-12-20T00:05:13Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Main events of the week",
-    "body": "11.12 – 18.12.2026 Kyiv: as a result of the Russian strike, 7 people were killed, there are injured people Kirovohrad region: as a result of the Russian attack, 3 people were killed, including a child the Russians massively attacked Kharkiv Zaporizhzhia: as a result of the shelling by the Russian Federation, 6 people were injured, also…",
     "by": "m2m100"
    }
   },
