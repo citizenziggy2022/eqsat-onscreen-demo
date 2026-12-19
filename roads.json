@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T07:59:52Z",
- "checked_at": "2026-12-19T08:03:40Z",
+ "updated": "2026-12-19T08:06:52Z",
+ "checked_at": "2026-12-19T08:06:52Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 541 вант. · 5 д 13 год"
+   "note": "Угринів → PL: 562 вант. · 5 д 9 год"
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1535 вант. · 9 д 10 год"
+   "note": "Ягодин → PL: 1534 вант. · 9 д 9 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -18,7 +18,7 @@
   },
   "chernivtsi": {
    "status": "outage",
-   "note": "Порубне → RO: 804 вант. · 3 д 6 год"
+   "note": "Порубне → RO: 805 вант. · 3 д 6 год"
   },
   "odesa": {
    "status": "outage",
@@ -32,24 +32,17 @@
  "queue": [
   {
    "oblast": "lviv",
-   "name": "Грушів",
-   "to": "PL",
-   "hours": 0.0,
-   "trucks": 4
-  },
-  {
-   "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 91,
-   "trucks": 713
+   "trucks": 712
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "lviv",
@@ -63,14 +56,14 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 58,
-   "trucks": 276
+   "trucks": 275
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 129,
-   "trucks": 564
+   "trucks": 562
   },
   {
    "oblast": "lviv",
@@ -80,32 +73,25 @@
    "trucks": 335
   },
   {
-   "oblast": "lviv",
-   "name": "Шегині",
-   "to": "PL",
-   "hours": 133,
-   "trucks": 541
-  },
-  {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 84,
-   "trucks": 755
+   "trucks": 754
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 226,
-   "trucks": 1535
+   "hours": 225,
+   "trucks": 1534
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 0.0,
-   "trucks": 17
+   "hours": 0.2,
+   "trucks": 18
   },
   {
    "oblast": "zakarpattia",
@@ -133,7 +119,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 78,
-   "trucks": 804
+   "trucks": 805
   },
   {
    "oblast": "chernivtsi",
@@ -154,14 +140,14 @@
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 5
+   "trucks": 6
   },
   {
    "oblast": "odesa",
    "name": "Маяки-Удобне",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 2
   },
   {
    "oblast": "vinnytsia",
@@ -169,6 +155,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 8
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 3.8,
+   "trucks": 22
   },
   {
    "oblast": "odesa",
@@ -196,7 +189,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -210,15 +203,21 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 2
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 91,
+   "trucks": 932
   }
- ],
- "error": "502 Server Error: Bad Gateway for url: https://back.echerha.gov.ua/api/v5/workload/1"
+ ]
 }
