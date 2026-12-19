@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:07:24+00:00",
+ "generated": "2026-12-19T21:08:41+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2026-12-19"
    },
    "domains_tested": 869,
-   "query_errors": 1,
+   "query_errors": 0,
    "baseline_unexpected_share": {
     "RU": 0.007,
     "UA": 0.0,
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 829
+     "measured": 839
     },
     "BY": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 22.7
+   "seconds": 17.7
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -55,7 +55,7 @@
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 123,
-  "new_vs_ooni": 69,
+  "new_vs_ooni": 68,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/RU": 77,
@@ -120,7 +120,7 @@
    "also": [
     "rkn"
    ],
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -430,7 +430,7 @@
    "status": "listed",
    "last_seen": "2026-12-19",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -711,18 +711,6 @@
    "rate": 0.77,
    "measurements": 329,
    "category": "grp",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "idelreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-16",
-   "rate": 0.77,
-   "measurements": 309,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1215,6 +1203,18 @@
    "rate": 0.77,
    "measurements": 324,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "idelreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-16",
+   "rate": 0.77,
+   "measurements": 309,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
