@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-19T02:51:27Z",
+ "updated": "2026-12-19T02:52:27Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
    "regions": [
+    "cherkasy",
     "chernihiv",
     "crimea",
     "dnipro",
@@ -15,10 +16,11 @@
     "poltava",
     "rivne",
     "sumy",
+    "volyn",
     "zaporizhzhia",
     "zhytomyr"
    ],
-   "areas": 52
+   "areas": 55
   },
   "ARTILLERY": {
    "regions": [
@@ -2358,7 +2360,7 @@
    "2026-12-19": {
     "counts": {
      "volyn": {
-      "AIR": 2
+      "AIR": 3
      },
      "sumy": {
       "AIR": 2
@@ -2376,7 +2378,7 @@
       "AIR": 2
      },
      "cherkasy": {
-      "AIR": 1
+      "AIR": 2
      },
      "mykolaiv": {
       "AIR": 1
@@ -2393,8 +2395,8 @@
     },
     "partial": true,
     "first_at": "2026-12-18T22:00:14Z",
-    "samples": 183,
-    "last_at": "2026-12-19T02:51:27Z",
+    "samples": 184,
+    "last_at": "2026-12-19T02:52:27Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -2426,8 +2428,9 @@
     "gap_count": 7
    }
   },
-  "last_at": "2026-12-19T02:51:27Z",
+  "last_at": "2026-12-19T02:52:27Z",
   "active": [
+   "cherkasy:AIR",
    "chernihiv:AIR",
    "crimea:AIR",
    "dnipro:AIR",
@@ -2442,6 +2445,7 @@
    "poltava:AIR",
    "rivne:AIR",
    "sumy:AIR",
+   "volyn:AIR",
    "zaporizhzhia:AIR",
    "zhytomyr:AIR"
   ],
