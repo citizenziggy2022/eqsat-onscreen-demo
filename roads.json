@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T09:33:59Z",
- "checked_at": "2026-12-19T09:33:59Z",
+ "updated": "2026-12-19T09:37:18Z",
+ "checked_at": "2026-12-19T09:37:18Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,8 +9,8 @@
    "note": "Шегині → PL: 537 вант. · 5 д 13 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 248 вант. · 3 д 0 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 1534 вант. · 9 д 9 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -22,11 +22,11 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 561 вант. · 4 д 23 год"
+   "note": "Орлівка → RO: 562 вант. · 4 д 23 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 7 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 5 вант. · 0 год"
   }
  },
  "queue": [
@@ -49,14 +49,14 @@
    "name": "Смільниця",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
    "hours": 61,
-   "trucks": 288
+   "trucks": 286
   },
   {
    "oblast": "lviv",
@@ -87,6 +87,20 @@
    "trucks": 537
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 225,
+   "trucks": 1534
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 20
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
@@ -105,14 +119,14 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 119,
-   "trucks": 561
+   "trucks": 562
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -133,14 +147,14 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 7
+   "trucks": 5
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 4
   },
   {
    "oblast": "chernivtsi",
