@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-19T08:26:27Z",
+ "generated_at": "2026-12-19T08:35:56Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 4 / dropped 3, showing 2"
+   "status": "ok: kept 5 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70158",
+   "title": "Двоє поранених через ворожу атаку на Вознесенівський район Запоріжжя",
+   "body": "Пошкоджена автівка. Постраждалих госпіталізовано до лікарні.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70158",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-19T08:34:03Z",
+   "expires_at": "2026-12-19T20:34:03Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people were injured due to an enemy attack on the Voyvodsky district of Zaporizhzhia",
+    "body": "The car was damaged. The injured were hospitalized to the hospital.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83508",
    "title": "внаслідок російського авіаудару загинула 1 людина, ще 3 травмовані, серед них — 5-річна дівчинка",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy attacked the Voznesenivskyi district of Zaporizhzhia.",
     "body": "Previously, two people were injured. A multi-storey residential building was damaged, a fire broke out. The consequences of the enemy attack and information about the victims are being clarified.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70153",
-   "title": "Ворог атакував Дніпровський район Запоріжжя",
-   "body": "Поранення отримав 68-річний чоловік. Його стан не тяжкий, медики надають необхідну допомогу. Внаслідок атаки пошкоджені три приватні будинки. На місці виникла пожежа, яку рятувальники вже ліквідували.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70153",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-18T22:31:44Z",
-   "expires_at": "2026-12-19T10:31:44Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy attacked the Dnipro district of Zaporizhzhia",
-    "body": "A 68-year-old man was injured. His condition is not serious, medics are providing necessary assistance. As a result of the attack, three private houses were damaged. A fire broke out at the scene, which the rescuers have already extinguished.",
     "by": "m2m100"
    }
   }
