@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-19T12:57:00Z",
+ "generated_at": "2026-12-19T13:02:27Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 2, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70160",
+   "title": "Двоє людей поранені внаслідок російської атаки на Вознесенівський район Запоріжжя",
+   "body": "Внаслідок ворожого удару пошкоджено вікна житлового будинку, у дворі зайнялися автівки. Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70160",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-19T13:01:38Z",
+   "expires_at": "2026-12-20T01:01:38Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people were injured as a result of the Russian attack on the Voznesenivskyi district of Zaporizhzhia",
+    "body": "As a result of the enemy strike, the windows of a residential building were damaged, cars caught fire in the yard. Medics are providing all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83531",
    "title": "Головні події тижня",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "In Bila Tserkva, a truck caught fire as a result of a Russian attack",
     "body": "The fire occurred on the territory of the car park. Rescuers promptly arrived at the scene and extinguished the fire. According to preliminary information, there were no casualties.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70158",
-   "title": "Двоє поранених через ворожу атаку на Вознесенівський район Запоріжжя",
-   "body": "Пошкоджена автівка. Постраждалих госпіталізовано до лікарні.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70158",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-19T08:34:03Z",
-   "expires_at": "2026-12-19T20:34:03Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two people were injured due to an enemy attack on the Voyvodsky district of Zaporizhzhia",
-    "body": "The car was damaged. The injured were hospitalized to the hospital.",
     "by": "m2m100"
    }
   },
