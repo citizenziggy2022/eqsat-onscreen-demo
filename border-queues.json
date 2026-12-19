@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:30:49Z",
- "checked_at": "2026-12-19T22:30:49Z",
+ "updated": "2026-12-19T22:34:04Z",
+ "checked_at": "2026-12-19T22:34:04Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,8 +9,8 @@
    "note": "Шегині → PL: 491 вант. · 5 д 2 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Ягодин → PL: 603 вант. · 2 д 19 год"
+   "status": "outage",
+   "note": "Устилуг → PL: 256 вант. · 3 д 3 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "zakarpattia": {
    "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
+   "note": "Малий Березний → SK: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -66,6 +66,13 @@
    "trucks": 520
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 75,
+   "trucks": 256
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
@@ -84,7 +91,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 67,
-   "trucks": 603
+   "trucks": 599
   },
   {
    "oblast": "volyn",
@@ -133,7 +140,7 @@
    "name": "Мамалига",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "vinnytsia",
@@ -165,13 +172,6 @@
   },
   {
    "oblast": "odesa",
-   "name": "Старокозаче",
-   "to": "MD",
-   "hours": 0.0,
-   "trucks": 5
-  },
-  {
-   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -182,7 +182,7 @@
    "name": "Малий Березний",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
