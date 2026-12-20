@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T15:06:16Z",
- "checked_at": "2026-12-20T15:06:16Z",
+ "updated": "2026-12-20T15:09:53Z",
+ "checked_at": "2026-12-20T15:09:53Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -18,11 +18,15 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Дяківці → RO: 0 вант. · 0 год"
+   "note": "Мамалига → MD: 13 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 507 вант. · 4 д 11 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -38,7 +42,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 41,
-   "trucks": 171
+   "trucks": 172
   },
   {
    "oblast": "lviv",
@@ -118,18 +122,25 @@
    "trucks": 0
   },
   {
-   "oblast": "odesa",
-   "name": "Рені",
+   "oblast": "chernivtsi",
+   "name": "Мамалига",
    "to": "MD",
-   "hours": 5.8,
-   "trucks": 33
+   "hours": 0.4,
+   "trucks": 13
+  },
+  {
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 1
   },
   {
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "chernivtsi",
@@ -144,6 +155,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 4
   },
   {
    "oblast": "odesa",
