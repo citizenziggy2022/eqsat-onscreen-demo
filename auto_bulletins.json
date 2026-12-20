@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T08:12:28Z",
+ "generated_at": "2026-12-20T08:20:19Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 0, showing 2"
+   "status": "ok: kept 4 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,42 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83567",
+   "title": "Вночі на Вінниччині рятувальники ліквідували ще дві пожежі, спричинені російськими обстрілами",
+   "body": "У двох населених пунктах горіли господарські споруди, гараж та автомобіль. Також пошкоджені кілька приватних домоволодінь. На одній із локацій у 82-річної жінки діагностували гостру реакцію на стрес.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83567",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T08:18:57Z",
+   "expires_at": "2026-12-20T20:18:57Z",
+   "auto": true,
+   "en_mt": {
+    "title": "At night in Vinnytsia region rescuers eliminated two more fires caused by Russian shelling",
+    "body": "In two settlements, farm buildings, a garage and a car were on fire. Also, several private households were damaged. At one of the locations, an 82-year-old woman was diagnosed with an acute stress reaction.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-zoda_gov_ua-70178",
+   "title": "Двоє людей - чоловік та жінка - загинули внаслідок російського обстрілу. Ще четверо дістали поранення",
+   "body": "Ворог атакував безпілотниками Вознесенівський та Хортицький райони Запоріжжя. Співчуття рідним і близьким загиблих.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70178",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T08:18:07Z",
+   "expires_at": "2026-12-20T20:18:07Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two people - a man and a woman - were killed as a result of Russian shelling. Four more were injured.",
+    "body": "The enemy attacked with drones the Voznesenivskyi and Khortytskyi districts of Zaporizhzhia. Condolences to the families and loved ones of the deceased.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73865",
    "title": "До лікарні звернулась жінка, яка напередодні опівдні постраждала через російський обстріл Дніпровського району Херсона",
@@ -95,24 +131,6 @@
    }
   },
   {
-   "id": "auto-dsns_telegram-83562",
-   "title": "за добу внаслідок російських обстрілів загинули 4 людини, ще 65 поранені, серед них — 2 дітей",
-   "body": "За добу в Запоріжжі та передмісті виникло 11 пожеж. ▪В обласному центрі надзвичайники ліквідували загоряння 11 легкових автомобілів, домашніх речей у кімнаті на третьому поверсі житлового будинку та господарчої споруди. ▪У передмісті горів триповерховий…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83562",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T06:16:24Z",
-   "expires_at": "2026-12-20T18:16:24Z",
-   "auto": true,
-   "en_mt": {
-    "title": "over the past day as a result of Russian shelling 4 people were killed, another 65 were injured, among them — 2 children",
-    "body": "In a day in Zaporizhzhia and the suburbs 11 fires occurred. ▪In the regional center, rescuers eliminated the ignition of 11 passenger cars, household items in a room on the third floor of a residential building and an outbuilding. ▪In the suburbs a three-story…",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-zoda_gov_ua-70177",
    "title": "Четверо людей поранено через ворожу атаку у Дніпровському районі Запоріжжя.",
    "body": "Одна людина у важкому стані. Усім надають необхідну медичну допомогу.",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "Four people were injured due to an enemy attack in the Dnipro district of Zaporizhzhia.",
     "body": "One person is in serious condition. Everyone is being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70176",
-   "title": "ℹ Уточнена інформація: Одна людина загинула, ще четверо поранені внаслідок ворожої атаки.",
-   "body": "Загинула 60-річна жінка. Поранені 28-річний чоловік та жінки віком 24, 28 та 70 років. Вибуховою хвилею та уламками пошкоджено приватні будинки.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70176",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-19T22:11:08Z",
-   "expires_at": "2026-12-20T10:11:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "ℹ Clarified information: One person was killed, four more were injured as a result of the enemy attack.",
-    "body": "A 60-year-old woman died. A 28-year-old man and women aged 24, 28 and 70 were injured. The blast wave and debris damaged private houses.",
     "by": "m2m100"
    }
   }
