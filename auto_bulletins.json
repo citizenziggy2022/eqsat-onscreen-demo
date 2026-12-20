@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T19:25:18Z",
+ "generated_at": "2026-12-20T19:30:34Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 8 / dropped 3, showing 2"
+   "status": "ok: kept 9 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70199",
+   "title": "Внаслідок ворожого удару поранено людину",
+   "body": "Ворог атакував Заводський район міста. Постраждала 71-річна жінка, їй надають необхідну допомогу. Також внаслідок російської атаки пошкоджено будинок та оселі поруч.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70199",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T19:30:01Z",
+   "expires_at": "2026-12-21T07:30:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "As a result of the enemy strike, one person was injured",
+    "body": "The enemy attacked the Zavodskyi district of the city. A 71-year-old woman was injured, she is being provided with the necessary assistance. Also, as a result of the Russian attack, a house and nearby residences were damaged.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70198",
    "title": "59-річний чоловік поранений внаслідок ворожої атаки на Запоріжжя",
    "body": "Ворог атакував автівку FPV-дроном. Медики надають постраждалому усю необхідну допомогу.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "A 59-year-old man was injured as a result of an enemy attack on Zaporizhzhia",
     "body": "The enemy attacked the car with an FPV drone. Medics are providing the victim with all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70197",
-   "title": "Ворог атакував Вознесенівський район Запоріжжя",
-   "body": "Поранення отримали 67-річний чоловік та 50-річна жінка. Медики надають їм необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70197",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T17:09:11Z",
-   "expires_at": "2026-12-21T05:09:11Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy attacked the Voznesenivskyi district of Zaporizhzhia",
-    "body": "Injuries were sustained by a 67-year-old man and a 50-year-old woman. Medics are providing them with necessary assistance.",
     "by": "m2m100"
    }
   },
