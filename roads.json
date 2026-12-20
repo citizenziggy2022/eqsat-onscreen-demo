@@ -1,16 +1,20 @@
 {
- "updated": "2026-12-20T06:24:00Z",
- "checked_at": "2026-12-20T06:24:00Z",
+ "updated": "2026-12-20T06:27:30Z",
+ "checked_at": "2026-12-20T06:27:30Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Шегині → PL: 464 вант. · 4 д 19 год"
+   "note": "Шегині → PL: 463 вант. · 4 д 19 год"
   },
   "volyn": {
    "status": "outage",
    "note": "Устилуг → PL: 503 вант. · 5 д 3 год"
+  },
+  "zakarpattia": {
+   "status": "outage",
+   "note": "Дякове → RO: 341 вант. · 3 д 16 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "odesa": {
    "status": "ok",
    "note": "Виноградівка → MD: 0 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "ok",
-   "note": "Малий Березний → SK: 0 вант. · 0 год"
   }
  },
  "queue": [
@@ -30,8 +30,8 @@
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 0.0,
-   "trucks": 3
+   "hours": 0.3,
+   "trucks": 6
   },
   {
    "oblast": "lviv",
@@ -66,14 +66,21 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 70,
-   "trucks": 271
+   "trucks": 270
   },
   {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
    "hours": 115,
-   "trucks": 464
+   "trucks": 463
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 88,
+   "trucks": 341
   },
   {
    "oblast": "chernivtsi",
