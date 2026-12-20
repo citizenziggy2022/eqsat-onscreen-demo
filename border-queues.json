@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:35:26Z",
- "checked_at": "2026-12-20T23:35:26Z",
+ "updated": "2026-12-20T23:38:50Z",
+ "checked_at": "2026-12-20T23:38:50Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,9 +8,13 @@
    "status": "outage",
    "note": "Угринів → PL: 439 вант. · 4 д 2 год"
   },
+  "volyn": {
+   "status": "outage",
+   "note": "Ягодин → PL: 1334 вант. · 8 д 1 год"
+  },
   "chernivtsi": {
    "status": "limited",
-   "note": "Порубне → RO: 444 вант. · 1 д 14 год"
+   "note": "Порубне → RO: 442 вант. · 1 д 14 год"
   },
   "odesa": {
    "status": "outage",
@@ -21,8 +25,8 @@
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
   },
   "zakarpattia": {
-   "status": "limited",
-   "note": "Ужгород → SK: 190 вант. · 21 год"
+   "status": "ok",
+   "note": "Малий Березний → SK: 1 вант. · 0 год"
   }
  },
  "queue": [
@@ -52,7 +56,14 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 42,
-   "trucks": 197
+   "trucks": 195
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 192.6,
+   "trucks": 1334
   },
   {
    "oblast": "chernivtsi",
@@ -73,7 +84,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 38,
-   "trucks": 444
+   "trucks": 442
   },
   {
    "oblast": "chernivtsi",
@@ -107,8 +118,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 2,
-   "trucks": 19
+   "hours": 1.2,
+   "trucks": 16
   },
   {
    "oblast": "odesa",
@@ -151,13 +162,6 @@
    "to": "SK",
    "hours": 0.0,
    "trucks": 1
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Ужгород",
-   "to": "SK",
-   "hours": 21.2,
-   "trucks": 190
   },
   {
    "oblast": "zakarpattia",
