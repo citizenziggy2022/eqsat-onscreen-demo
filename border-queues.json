@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T01:46:23Z",
- "checked_at": "2026-12-20T01:46:23Z",
+ "updated": "2026-12-20T01:49:46Z",
+ "checked_at": "2026-12-20T01:49:46Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -10,7 +10,7 @@
   },
   "volyn": {
    "status": "outage",
-   "note": "Ягодин → PL: 1390 вант. · 8 д 11 год"
+   "note": "Ягодин → PL: 1389 вант. · 8 д 11 год"
   },
   "zakarpattia": {
    "status": "outage",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 23.5,
+   "trucks": 97
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -77,7 +84,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 203,
-   "trucks": 1390
+   "trucks": 1389
   },
   {
    "oblast": "volyn",
@@ -90,8 +97,8 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 93,
-   "trucks": 305
+   "hours": 92,
+   "trucks": 303
   },
   {
    "oblast": "zakarpattia",
@@ -209,15 +216,22 @@
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
-   "hours": 19.2,
-   "trucks": 56
+   "hours": 18.8,
+   "trucks": 55
   },
   {
    "oblast": "zakarpattia",
    "name": "Лужанка",
    "to": "HU",
    "hours": 75,
-   "trucks": 187
+   "trucks": 186
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Чоп (Тиса)",
+   "to": "HU",
+   "hours": 73,
+   "trucks": 759
   }
  ]
 }
