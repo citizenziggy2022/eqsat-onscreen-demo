@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T00:30:41Z",
- "checked_at": "2026-12-20T00:30:41Z",
+ "updated": "2026-12-20T00:33:46Z",
+ "checked_at": "2026-12-20T00:33:46Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -8,13 +8,17 @@
    "status": "outage",
    "note": "Шегині → PL: 485 вант. · 5 д 1 год"
   },
+  "volyn": {
+   "status": "limited",
+   "note": "Ягодин → PL: 579 вант. · 2 д 16 год"
+  },
   "chernivtsi": {
    "status": "limited",
    "note": "Порубне → RO: 696 вант. · 2 д 19 год"
   },
   "odesa": {
    "status": "ok",
-   "note": "Рені → MD: 11 вант. · 0 год"
+   "note": "Виноградівка → MD: 0 вант. · 0 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -35,10 +39,24 @@
   },
   {
    "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 106,
+   "trucks": 809
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 55,
+   "trucks": 174
+  },
+  {
+   "oblast": "lviv",
    "name": "Смільниця",
    "to": "PL",
-   "hours": 22.5,
-   "trucks": 96
+   "hours": 22.2,
+   "trucks": 95
   },
   {
    "oblast": "lviv",
@@ -67,6 +85,13 @@
    "to": "PL",
    "hours": 120.8,
    "trucks": 485
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 64,
+   "trucks": 579
   },
   {
    "oblast": "chernivtsi",
@@ -135,8 +160,8 @@
    "oblast": "odesa",
    "name": "Рені",
    "to": "MD",
-   "hours": 0.2,
-   "trucks": 11
+   "hours": 0.0,
+   "trucks": 8
   },
   {
    "oblast": "odesa",
