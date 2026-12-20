@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T16:37:49Z",
+ "generated_at": "2026-12-20T16:46:01Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 6 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70196",
+   "title": "11-річна дівчинка поранена внаслідок ворожої атаки на Вознесенівський район Запоріжжя",
+   "body": "Дитина отримала поранення руки. Медики вже надали усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70196",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T16:44:27Z",
+   "expires_at": "2026-12-21T04:44:27Z",
+   "auto": true,
+   "en_mt": {
+    "title": "An 11-year-old girl was injured as a result of an enemy attack on the Voyvodsky district of Zaporizhzhia",
+    "body": "The child received a hand injury. Medics have already provided all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73898",
    "title": "Орієнтовно о 15:00 російські окупанти атакували безпілотником Нововоронцовку",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Two people were killed, three more were injured as a result of the enemy attack on the left-bank part of the Dnipro district of Zaporizhzhia",
     "body": "A 63-year-old man and a 52-year-old woman died. Women aged 52, 68 and 75 were injured. As a result of the strike, two trade pavilions caught fire. Rescuers extinguished the fire. A car and the windows of a high-rise building were damaged. Sincere condolences to the families and loved ones…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70193",
-   "title": "Двоє людей - чоловік та жінка - загинули внаслідок російського обстрілу.",
-   "body": "Ще четверо дістали поранення. Ворог атакував безпілотниками Вознесенівський та Хортицький райони Запоріжжя. Співчуття рідним і близьким загиблих.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70193",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T12:13:59Z",
-   "expires_at": "2026-12-21T00:13:59Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two people - a man and a woman - were killed as a result of Russian shelling.",
-    "body": "Four more were injured. The enemy attacked the Voznesenivskyi and Khortytskyi districts of Zaporizhzhia with drones. Condolences to the families and loved ones of the dead.",
     "by": "m2m100"
    }
   },
