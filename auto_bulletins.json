@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T16:56:25Z",
+ "generated_at": "2026-12-20T17:09:16Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 6 / dropped 3, showing 2"
+   "status": "ok: kept 7 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70197",
+   "title": "Ворог атакував Вознесенівський район Запоріжжя",
+   "body": "Поранення отримали 67-річний чоловік та 50-річна жінка. Медики надають їм необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70197",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T17:09:11Z",
+   "expires_at": "2026-12-21T05:09:11Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Voznesenivskyi district of Zaporizhzhia",
+    "body": "Injuries were sustained by a 67-year-old man and a 50-year-old woman. Medics are providing them with necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70196",
    "title": "11-річна дівчинка поранена внаслідок ворожої атаки на Вознесенівський район Запоріжжя",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Mykhailo Voytsekhivskyi, a driver of the SES from Khmelnytskyi region",
     "body": "In childhood Mykhailo dreamed of treating animals and even obtained the profession of a veterinarian, but after moving to Khmelnytskyi, a friend-firefighter's stories about working as a rescuer so captivated him that from 2015 Mykhailo took the wheel of a special vehicle of the Rescue Service…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70194",
-   "title": "Двоє людей загинули, ще троє поранені внаслідок ворожої атаки на лівобережну частину Дніпровського району Запоріжжя",
-   "body": "Загинули 63-річний чоловік та 52-річна жінка. Поранені жінки віком 52, 68 та 75 років. Внаслідок удару зайнялися два торговельні павільйони. Рятувальники ліквідували пожежу. Пошкоджено автівку та вікна багатоповерхівки. Щирі співчуття рідним та близьким…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70194",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T12:51:54Z",
-   "expires_at": "2026-12-21T00:51:54Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two people were killed, three more were injured as a result of the enemy attack on the left-bank part of the Dnipro district of Zaporizhzhia",
-    "body": "A 63-year-old man and a 52-year-old woman died. Women aged 52, 68 and 75 were injured. As a result of the strike, two trade pavilions caught fire. Rescuers extinguished the fire. A car and the windows of a high-rise building were damaged. Sincere condolences to the families and loved ones…",
     "by": "m2m100"
    }
   },
