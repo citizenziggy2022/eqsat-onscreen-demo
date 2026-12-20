@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T07:58:27Z",
- "checked_at": "2026-12-20T07:58:27Z",
+ "updated": "2026-12-20T08:01:43Z",
+ "checked_at": "2026-12-20T08:01:43Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,12 +9,12 @@
    "note": "Шегині → PL: 461 вант. · 4 д 18 год"
   },
   "volyn": {
-   "status": "ok",
-   "note": "Ягодин → PL: 22 вант. · 0 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 287 вант. · 3 д 15 год"
   },
   "zakarpattia": {
    "status": "outage",
-   "note": "Дякове → RO: 337 вант. · 3 д 15 год"
+   "note": "Дякове → RO: 336 вант. · 3 д 15 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,7 +22,7 @@
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 524 вант. · 4 д 15 год"
+   "note": "Орлівка → RO: 525 вант. · 4 д 15 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -73,11 +73,18 @@
    "trucks": 22
   },
   {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 87,
+   "trucks": 287
+  },
+  {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 87,
-   "trucks": 337
+   "trucks": 336
   },
   {
    "oblast": "chernivtsi",
@@ -98,21 +105,21 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 111,
-   "trucks": 524
+   "trucks": 525
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 9
+   "trucks": 10
   },
   {
    "oblast": "odesa",
    "name": "Виноградівка",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 1
   },
   {
    "oblast": "odesa",
