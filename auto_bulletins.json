@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T12:52:34Z",
+ "generated_at": "2026-12-20T12:54:33Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 1, showing 2"
+   "status": "ok: kept 5 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83588",
+   "title": "Михайло Войцехівський, водій ДСНС із Хмельниччини",
+   "body": "У дитинстві Михайло мріяв лікувати тварин і навіть здобув фах ветеринара, проте після переїзду до Хмельницького розповіді товариша-пожежника про роботу рятувальником так його захопили, що з 2015 року Михайло сів за кермо спецавтомобіля Служби порятунку.…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83588",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T12:52:48Z",
+   "expires_at": "2026-12-21T00:52:48Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Mykhailo Voytsekhivskyi, a driver of the SES from Khmelnytskyi region",
+    "body": "In childhood Mykhailo dreamed of treating animals and even obtained the profession of a veterinarian, but after moving to Khmelnytskyi, a friend-firefighter's stories about working as a rescuer so captivated him that from 2015 Mykhailo took the wheel of a special vehicle of the Rescue Service…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70194",
    "title": "Двоє людей загинули, ще троє поранені внаслідок ворожої атаки на лівобережну частину Дніпровського району Запоріжжя",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "This morning Russians shelled Zaporizhzhia: as a result of the attack, while driving in their own car, two…",
     "body": "Another one is injured - she is being provided with the necessary medical assistance. A fire broke out on the second floor of the educational institution, rescuers extinguished the flames. The blast wave damaged two passenger cars. All emergency services of the city worked at the scene of the events. Site •…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83567",
-   "title": "Вночі на Вінниччині рятувальники ліквідували ще дві пожежі, спричинені російськими обстрілами",
-   "body": "У двох населених пунктах горіли господарські споруди, гараж та автомобіль. Також пошкоджені кілька приватних домоволодінь. На одній із локацій у 82-річної жінки діагностували гостру реакцію на стрес. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83567",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T08:18:57Z",
-   "expires_at": "2026-12-20T20:18:57Z",
-   "auto": true,
-   "en_mt": {
-    "title": "At night in Vinnytsia region rescuers eliminated two more fires caused by Russian shelling",
-    "body": "In two settlements, farm buildings, a garage and a car were on fire. Also, several private households were damaged. At one of the locations, an 82-year-old woman was diagnosed with acute stress reaction. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
