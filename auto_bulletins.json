@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-20T07:00:55Z",
+ "generated_at": "2026-12-20T07:15:35Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 0, showing 2"
+   "status": "ok: kept 5 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83566",
+   "title": "Голова ДСНС України Андрій Даник: «Сьогодні під час виконання службових обов’язків у Шосткинському районі…",
+   "body": "Понад 17 років свого життя Дмитро віддав Службі порятунку. До останнього залишався в строю, сумлінно виконуючи свій професійний обов’язок і допомагаючи людям. Йому назавжди 50… У Дмитра залишилися дружина та двоє доньок. Для всієї родини рятувальників це…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83566",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-20T07:14:37Z",
+   "expires_at": "2026-12-20T19:14:37Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Head of the SES of Ukraine Andriy Danyk: Today, while performing official duties in the Shostka district…",
+    "body": "For over 17 years of his life Dmytro devoted to the Rescue Service. Until the end he remained on duty, conscientiously fulfilling his professional duty and helping people. He is forever 50… Dmytro is survived by his wife and two daughters. For the entire family of rescuers this…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-VadymFilashkin-20242",
    "title": "Росія вбиває цивільних!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Four people were injured due to an enemy attack in the Dnipro district of Zaporizhzhia.",
     "body": "One person is in serious condition. Everyone is being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83558",
-   "title": "внаслідок російських авіаударів загинули 3 людини, ще 20 травмовані",
-   "body": "▪За однією з адрес рятувальники ліквідували займання 6 легкових автомобілів. ▪За іншою — горіли 2 легкові автомобілі. Вибуховою хвилею та уламками пошкоджено житлові будинки. Кількість постраждалих уточнюється. Аварійно-рятувальні роботи завершені. На місцях…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83558",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-19T22:26:51Z",
-   "expires_at": "2026-12-20T10:26:51Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of Russian air strikes 3 people were killed, another 20 injured",
-    "body": "▪At one address, rescuers extinguished a fire of 6 passenger cars. ▪At another, 2 passenger cars were on fire. The blast wave and debris damaged residential buildings. The number of victims is being clarified. Emergency rescue operations have been completed. At the scenes…",
     "by": "m2m100"
    }
   },
