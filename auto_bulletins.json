@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T10:17:15Z",
+ "generated_at": "2026-12-21T10:27:28Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 7, showing 2"
+   "status": "ok: kept 4 / dropped 7, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-73931",
+   "title": "Меддопомога знадобилась 40-річному чоловіку, який сьогодні вранці потрапив під удар російського БпЛА у Білозерці",
+   "body": "У нього діагностували мінно-вибухову травму та осколкове поранення ноги. Потерпілому призначили амбулаторне лікування.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73931",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T10:26:32Z",
+   "expires_at": "2026-12-21T22:26:32Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Medical assistance was required by a 40-year-old man who this morning came under attack by a Russian UAV in Bilozerka",
+    "body": "He was diagnosed with a mine-explosive injury and a shrapnel wound to the leg. The victim was prescribed outpatient treatment.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83615",
    "title": "внаслідок чергової атаки російських БпЛА по одному з районів міста загинула людина",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Two residents of Bilozerka were injured as a result of Russian drone attacks.",
     "body": "At about 10:30 the enemy attacked a 69-year-old man with a drone. He sustained severe injuries - explosive trauma and amputations of the legs. Currently, medics are fighting for his life. Also, to the hospital…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73927",
-   "title": "Двоє жителів Білозерки постраждали внаслідок російських атак безпілотниками",
-   "body": "Близько 10:30 ворог атакував дроном 69-річного чоловіка. Він дістав тяжкі поранення — вибухову травму та ампутації ніг. Наразі медики борються за його життя. Також до лікарні звернувся 60-річний місцевий житель. Напередодні, 19 грудня, близько опівдня…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73927",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T09:02:14Z",
-   "expires_at": "2026-12-21T21:02:14Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two residents of Bilozerka were injured as a result of Russian drone attacks",
-    "body": "At about 10:30 the enemy attacked a 69-year-old man with a drone. He sustained severe injuries — blast trauma and amputations of his legs. Currently, medics are fighting for his life. Also, a 60-year-old local resident turned to the hospital. The day before, December 19, around noon…",
     "by": "m2m100"
    }
   },
