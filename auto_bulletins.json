@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T15:06:35Z",
+ "generated_at": "2026-12-21T15:13:16Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70227",
+   "title": "Поранено шестеро людей: троє чоловіків віком 24, 45 та 52 роки і троє жінок 19, 54 та 57 років.",
+   "body": "Ворог вдарив по Олександрівському району Запоріжжя. Пошкоджено 7 і 8 поверхи гуртожитку та скління сусіднього корпусу університету. Медики надають постраждалим…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70227",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T15:12:23Z",
+   "expires_at": "2026-12-22T03:12:23Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Six people were injured: three men aged 24, 45 and 52 years and three women aged 19, 54 and 57 years.",
+    "body": "The enemy struck the Oleksandrivskyi district of Zaporizhzhia. The 7th and 8th floors of the dormitory and the glazing of the neighboring university building were damaged. Medics are providing assistance to the victims…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83634",
    "title": "Тривалі відключення електроенергії та відсутність теплопостачання особливо відчутні взимку, коли можливість…",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Rescuers received 40 tents for warming centers and a specialized vehicle",
     "body": "Protez Foundation together with DSNS completed the third, final stage of the humanitarian project, implemented with the support of the American charitable organization Direct Relief. Within the project, rescuers received 40 fully equipped and ready to…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70217",
-   "title": "Чоловік поранений внаслідок ворожого удару по Космічному району Запоріжжя",
-   "body": "росіяни вдарили поблизу житлового будинку. Медики надають постраждалому усю необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70217",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T13:55:57Z",
-   "expires_at": "2026-12-22T01:55:57Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A man was injured as a result of the enemy strike on the Kosmic district of Zaporizhzhia",
-    "body": "Russians struck near a residential building. Medics are providing the injured person with all necessary medical assistance.",
     "by": "m2m100"
    }
   },
