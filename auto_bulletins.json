@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T15:13:16Z",
+ "generated_at": "2026-12-21T15:16:37Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 3, showing 2"
+   "status": "ok: kept 5 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -18,13 +18,13 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 7 / dropped 4, showing 2"
+   "status": "ok: kept 9 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "ok: kept 0 / dropped 5, showing 0"
+   "status": "ok: kept 0 / dropped 6, showing 0"
   },
   {
    "name": "Луганська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70228",
+   "title": "Дві жінки поранено внаслідок російської атаки на Заводський район Запоріжжя",
+   "body": "Медики надали усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70228",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T15:15:50Z",
+   "expires_at": "2026-12-22T03:15:50Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two women were injured as a result of the Russian attack on the Zavodskyi district of Zaporizhzhia",
+    "body": "Medics provided all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70227",
    "title": "Поранено шестеро людей: троє чоловіків віком 24, 45 та 52 роки і троє жінок 19, 54 та 57 років.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Prolonged power outages and lack of heat supply are especially felt in winter, when the possibility…",
     "body": "For the support of the population, the SES, if necessary, deploys stationary and mobile aid points. Their equipment and capabilities depend on the specific situation and the needs of the people. In the video, we tell ⤵ ▪ what the SES aid points are and what they are for…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70218",
-   "title": "Поранено шестеро людей: троє чоловіків віком 24, 45 та 52 роки і троє жінок 19, 54 та 57 років",
-   "body": "Ворог вдарив по Олександрівському району Запоріжжя. Пошкоджено 7 і 8 поверхи гуртожитку та скління сусіднього корпусу університету. Медики надають постраждалим усю необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70218",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T15:00:58Z",
-   "expires_at": "2026-12-22T03:00:58Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Six people were injured: three men aged 24, 45 and 52 years and three women aged 19, 54 and 57 years",
-    "body": "The enemy struck the Oleksandrivskyi district of Zaporizhzhia. The 7th and 8th floors of the dormitory and the glazing of the neighboring university building were damaged. Medics are providing all necessary medical assistance to the victims.",
     "by": "m2m100"
    }
   },
