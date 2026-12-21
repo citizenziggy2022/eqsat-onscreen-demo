@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T02:08:16Z",
+ "generated_at": "2026-12-21T03:12:52Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 16, showing 1"
+   "status": "ok: kept 0 / dropped 17, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -73,24 +73,6 @@
    "en_mt": {
     "title": "A 59-year-old man was injured as a result of an enemy attack on Zaporizhzhia",
     "body": "The enemy attacked the car with an FPV drone. Medics are providing the victim with all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-73898",
-   "title": "Орієнтовно о 15:00 російські окупанти атакували безпілотником Нововоронцовку",
-   "body": "Через ворожий удар 68-річний чоловік дістав вибухову травму та контузію. Після надання медичної допомоги потерпілому призначили амбулаторне лікування.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/73898",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-20T14:43:01Z",
-   "expires_at": "2026-12-21T02:43:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 15:00 Russian occupiers attacked Novovorontsovka with a drone",
-    "body": "Through an enemy strike, a 68-year-old man sustained a blast injury and a concussion. After being provided with medical care, the victim was prescribed outpatient treatment.",
     "by": "m2m100"
    }
   }
