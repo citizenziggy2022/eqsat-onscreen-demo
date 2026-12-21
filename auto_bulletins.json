@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T13:57:30Z",
+ "generated_at": "2026-12-21T14:17:03Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83633",
+   "title": "Рятувальники отримали 40 наметів для пунктів обігріву та спеціалізований автомобіль",
+   "body": "Protez Foundation спільно з ДСНС завершили третій, фінальний етап гуманітарного проєкту, реалізованого за підтримки американської благодійної організації Direct Relief. У межах проєкту рятувальники отримали 40 повністю укомплектованих і готових до…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83633",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T14:15:24Z",
+   "expires_at": "2026-12-22T02:15:24Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Rescuers received 40 tents for warming centers and a specialized vehicle",
+    "body": "Protez Foundation together with DSNS completed the third, final stage of the humanitarian project, implemented with the support of the American charitable organization Direct Relief. Within the project, rescuers received 40 fully equipped and ready to…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70217",
    "title": "Чоловік поранений внаслідок ворожого удару по Космічному району Запоріжжя",
@@ -163,24 +181,6 @@
    "en_mt": {
     "title": "as a result of another attack by Russian UAVs on one of the city's districts, a person was killed",
     "body": "The hit occurred near the roadway. At another address, the blast wave and debris damaged the glazing and facade of a high-rise building. Rescuers eliminated the burning of drone remnants. All emergency services of the city worked at the scene of the incident. Site…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83611",
-   "title": "Астрід — службове цуценя, майбутня чотирилапа рятувальниця Мобільного рятувального центру швидкого…",
-   "body": "Сніг навколо, нові запахи, цікаві відкриття та стільки всього, що хочеться дослідити. Та навіть серед цієї зимової краси кінологічний тандем не забуває про важливе — тренування. Адже за кожним успіхом стоять щоденна праця, терпіння, наполегливість і…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83611",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T08:58:52Z",
-   "expires_at": "2026-12-21T20:58:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Astrid is a service puppy, a future four-legged rescuer of the Mobile Rescue Centre of Emergency…",
-    "body": "Snow around, new smells, interesting discoveries and so much that you want to explore. But even among this winter beauty the canine tandem does not forget about the important thing - training. Because behind every success there is daily work, patience, persistence and…",
     "by": "m2m100"
    }
   }
