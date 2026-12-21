@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-21T12:26:18Z",
- "checked_at": "2026-12-21T12:26:18Z",
+ "updated": "2026-12-21T12:29:39Z",
+ "checked_at": "2026-12-21T12:29:39Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
    "note": "Угринів → PL: 378 вант. · 3 д 21 год"
+  },
+  "volyn": {
+   "status": "outage",
+   "note": "Устилуг → PL: 305 вант. · 3 д 2 год"
   },
   "zakarpattia": {
    "status": "limited",
@@ -55,6 +59,13 @@
    "trucks": 378
   },
   {
+   "oblast": "volyn",
+   "name": "Устилуг",
+   "to": "PL",
+   "hours": 74,
+   "trucks": 305
+  },
+  {
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
@@ -87,7 +98,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -192,7 +203,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 32,
-   "trucks": 349
+   "trucks": 348
   }
  ]
 }
