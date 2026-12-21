@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T11:22:03Z",
+ "generated_at": "2026-12-21T11:23:15Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,31 +12,31 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "resting (backing off 15 s more), kept 2"
+   "status": "ok: kept 5 / dropped 13, showing 2"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "resting (backing off 15 s more), kept 2"
+   "status": "ok: kept 3 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "resting (backing off 16 s more), kept 0"
+   "status": "ok: kept 0 / dropped 4, showing 0"
   },
   {
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "resting (backing off 16 s more), kept 1"
+   "status": "ok: kept 1 / dropped 6, showing 1"
   },
   {
    "name": "Харківська ОВА",
    "url": "https://t.me/s/kharkivoda",
    "verified": "linked from kharkivoda.gov.ua",
-   "status": "resting (backing off 17 s more), kept 0"
+   "status": "ok: kept 0 / dropped 0, showing 0"
   }
  ],
  "bulletins": [
