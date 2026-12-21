@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T16:04:35Z",
+ "generated_at": "2026-12-21T16:16:33Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 10 / dropped 4, showing 2"
+   "status": "ok: kept 11 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70230",
+   "title": "Троє людей поранено внаслідок російської атаки на Вознесенівський район Запоріжжя",
+   "body": "Одна жінка у тяжкому стані. Також легкі травми отримали жінка та чоловік. Пошкоджені автомобілі. Ворог цілеспрямовано та жорстоко поцілив по цивільним автівкам у центрі міста.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70230",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T16:16:04Z",
+   "expires_at": "2026-12-22T04:16:04Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Three people were injured as a result of the Russian attack on the Voznesenivskyi district of Zaporizhzhia",
+    "body": "One woman is in serious condition. Also, a woman and a man received minor injuries. Cars were damaged. The enemy deliberately and brutally targeted civilian vehicles in the city center.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83635",
    "title": "Від Запоріжжя до Чернігівщини, від Харківщини до Одещини - минулий тиждень знову минув під російськими…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "The number of injured has grown to 8 people.",
     "body": "In the building of the educational corps of the university, men aged 61 and 32 years received shrapnel injuries.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70228",
-   "title": "Дві жінки поранено внаслідок російської атаки на Заводський район Запоріжжя",
-   "body": "Медики надали усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70228",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T15:15:50Z",
-   "expires_at": "2026-12-22T03:15:50Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Two women were injured as a result of the Russian attack on the Zavodskyi district of Zaporizhzhia",
-    "body": "Medics provided all necessary assistance.",
     "by": "m2m100"
    }
   },
