@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T20:30:53Z",
+ "generated_at": "2026-12-21T20:41:55Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 3, showing 2"
+   "status": "ok: kept 7 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83645",
+   "title": "внаслідок масованого російського удару травмовано 25 людей",
+   "body": "Ввечері 21 грудня російські війська атакували обласний центр. Пошкоджено фасад та скління гуртожитку. На різних локаціях горіли фасад п’ятиповерхівки, вісім легкових автомобілів та господарча споруда. Рятувальники ліквідували всі пожежі, спричинені ворожими…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83645",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T20:40:35Z",
+   "expires_at": "2026-12-22T08:40:35Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of a massive Russian strike 25 people were injured",
+    "body": "In the evening of 21 December, Russian troops attacked the regional centre. The facade and glazing of a dormitory were damaged. At different locations, the facade of a five-storey building, eight passenger cars and an outbuilding were on fire. Rescuers extinguished all the fires caused by the enemy…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70242",
    "title": "Вже чотири години люди стоять у заторах, намагаючись переїхати з одного берега Запоріжжя на інший",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Snow and frost make explosive objects almost imperceptible",
     "body": "In the cold season of the year, enemy mines can be hidden under a snow cover or camouflaged using winter camouflage, so even familiar routes can become dangerous. Move only on asphalt or well-trodden roads, avoid…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83635",
-   "title": "Від Запоріжжя до Чернігівщини, від Харківщини до Одещини - минулий тиждень знову минув під російськими…",
-   "body": "Вибухи лунали на Сумщині, Дніпропетровщині, Донеччині, Полтавщині, Київщині, Черкащині, Кіровоградщині, Миколаївщині... За кожним таким ударом ворога - зруйновані оселі, пожежі, людський біль і робота рятувальників. Вони виїжджали на допомогу, розбирали…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83635",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T16:01:26Z",
-   "expires_at": "2026-12-22T04:01:26Z",
-   "auto": true,
-   "en_mt": {
-    "title": "From Zaporizhzhia to Chernihiv region, from Kharkiv region to Odesa region - the past week has again passed under Russian…",
-    "body": "Explosions thundered in Sumy region, Dnipropetrovsk region, Donetsk region, Poltava region, Kyiv region, Cherkasy region, Kirovohrad region, Mykolaiv region... Behind each such enemy strike - destroyed homes, fires, human suffering and the work of rescuers. They went out to help, cleared…",
     "by": "m2m100"
    }
   },
