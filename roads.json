@@ -1,16 +1,20 @@
 {
- "updated": "2026-12-21T17:52:00Z",
- "checked_at": "2026-12-21T17:52:00Z",
+ "updated": "2026-12-21T17:55:51Z",
+ "checked_at": "2026-12-21T17:55:51Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "outage",
-   "note": "Угринів → PL: 345 вант. · 3 д 13 год"
+   "note": "Угринів → PL: 346 вант. · 3 д 13 год"
   },
   "volyn": {
+   "status": "outage",
+   "note": "Ягодин → PL: 1169 вант. · 7 д 3 год"
+  },
+  "zakarpattia": {
    "status": "limited",
-   "note": "Устилуг → PL: 277 вант. · 2 д 19 год"
+   "note": "Дякове → RO: 166 вант. · 1 д 18 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -19,10 +23,6 @@
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 413 вант. · 3 д 12 год"
-  },
-  "zakarpattia": {
-   "status": "limited",
-   "note": "Лужанка → HU: 67 вант. · 1 д 2 год"
   }
  },
  "queue": [
@@ -32,6 +32,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 12.8,
+   "trucks": 67
   },
   {
    "oblast": "lviv",
@@ -45,7 +52,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 85,
-   "trucks": 345
+   "trucks": 346
   },
   {
    "oblast": "volyn",
@@ -66,7 +73,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 31,
-   "trucks": 121
+   "trucks": 120
   },
   {
    "oblast": "lviv",
@@ -79,15 +86,29 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 7.9,
-   "trucks": 115
+   "hours": 7.8,
+   "trucks": 114
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 171,
+   "trucks": 1169
   },
   {
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 5
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 42,
+   "trucks": 166
   },
   {
    "oblast": "chernivtsi",
@@ -101,7 +122,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -129,7 +150,7 @@
    "name": "Маяки-Удобне",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "odesa",
