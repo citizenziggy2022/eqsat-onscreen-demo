@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T08:59:15Z",
+ "generated_at": "2026-12-21T09:01:07Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 0, showing 1"
+   "status": "ok: kept 2 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -55,6 +55,24 @@
    "en_mt": {
     "title": "A man died due to an enemy attack on the Voyovodskyi district of Zaporizhzhia.",
     "body": "Also a 40-year-old man was injured. Russians brutally and cynically hit the city center. Next to the sidewalk, where people constantly walk. Sincere condolences to the relatives and loved ones of the deceased.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-dsns_telegram-83611",
+   "title": "Астрід — службове цуценя, майбутня чотирилапа рятувальниця Мобільного рятувального центру швидкого…",
+   "body": "Сніг навколо, нові запахи, цікаві відкриття та стільки всього, що хочеться дослідити. Та навіть серед цієї зимової краси кінологічний тандем не забуває про важливе — тренування. Адже за кожним успіхом стоять щоденна праця, терпіння, наполегливість і…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83611",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T08:58:52Z",
+   "expires_at": "2026-12-21T20:58:52Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Astrid is a service puppy, a future four-legged rescuer of the Mobile Rescue Centre of Emergency…",
+    "body": "Snow around, new smells, interesting discoveries and so much that you want to explore. But even among this winter beauty the canine tandem does not forget about the important thing - training. Because behind every success there is daily work, patience, persistence and…",
     "by": "m2m100"
    }
   },
