@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T13:14:41Z",
+ "generated_at": "2026-12-21T13:27:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 4 / dropped 4, showing 2"
+   "status": "ok: kept 5 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70216",
+   "title": "66-річний чоловік поранений внаслідок російського удару по Вознесенівському району Запоріжжя",
+   "body": "Під час ворожої атаки вибуховою хвилею та уламками пошкоджено муніципальний автобус та легковий автомобіль.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70216",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T13:26:32Z",
+   "expires_at": "2026-12-22T01:26:32Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 66-year-old man was injured as a result of a Russian strike on the Voznesenivskyi district of Zaporizhzhia",
+    "body": "During the enemy attack, a municipal bus and a passenger car were damaged by a blast wave and debris.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-73964",
    "title": "Орієнтовно об 11:50 через атаку російського дрона у центральній частині Херсона постраждав чоловік",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "as a result of another attack by Russian UAVs on one of the city's districts, a person was killed",
     "body": "The hit occurred near the roadway. At another address, the blast wave and debris damaged the glazing and facade of a high-rise building. Rescuers eliminated the burning of drone remnants. All emergency services of the city worked at the scene of the incident. Site…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70209",
-   "title": "Чоловік загинув через ворожу атаку на Вознесенівський район Запоріжжя.",
-   "body": "Також поранено 40-річного чоловіка. росіяни жорстоко та цинічно вдарили по центру міста. Поруч з тротуаром, де постійно ходять люди. Щирі співчуття рідним та близьким загиблого.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70209",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-21T08:59:01Z",
-   "expires_at": "2026-12-21T20:59:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A man died due to an enemy attack on the Voyovodskyi district of Zaporizhzhia.",
-    "body": "Also a 40-year-old man was injured. Russians brutally and cynically hit the city center. Next to the sidewalk, where people constantly walk. Sincere condolences to the relatives and loved ones of the deceased.",
     "by": "m2m100"
    }
   },
