@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-21T09:01:07Z",
+ "generated_at": "2026-12-21T09:03:14Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 6, showing 1"
+   "status": "ok: kept 2 / dropped 6, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-73927",
+   "title": "Двоє жителів Білозерки постраждали внаслідок російських атак безпілотниками",
+   "body": "Близько 10:30 ворог атакував дроном 69-річного чоловіка. Він дістав тяжкі поранення — вибухову травму та ампутації ніг. Наразі медики борються за його життя. Також до лікарні звернувся 60-річний місцевий житель. Напередодні, 19 грудня, близько опівдня…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/73927",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-21T09:02:14Z",
+   "expires_at": "2026-12-21T21:02:14Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two residents of Bilozerka were injured as a result of Russian drone attacks",
+    "body": "At about 10:30 the enemy attacked a 69-year-old man with a drone. He sustained severe injuries — blast trauma and amputations of his legs. Currently, medics are fighting for his life. Also, a 60-year-old local resident turned to the hospital. The day before, December 19, around noon…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70209",
    "title": "Чоловік загинув через ворожу атаку на Вознесенівський район Запоріжжя.",
