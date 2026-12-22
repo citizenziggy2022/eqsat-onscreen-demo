@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T15:24:30Z",
+ "generated_at": "2026-12-22T15:25:30Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 21, showing 1"
+   "status": "ok: kept 2 / dropped 21, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -127,6 +127,24 @@
    "en_mt": {
     "title": "Partners handed over to the DSNS at least 98 units of domestic equipment in 2026",
     "body": "Support for Ukraine from international partners includes not only the provision of humanitarian and technical assistance, but also the promotion of the development of domestic production. In particular, partners purchase special equipment from Ukrainian enterprises and transfer it to units…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-khersonskaODA-74021",
+   "title": "Орієнтовно о 12:45 російські окупанти атакували дроном чоловіка у середмісті Херсона",
+   "body": "До лікарні доставили 67-річного херсонця, який дістав вибухову травму, уламкові поранення обличчя та грудної клітини. Наразі медики надають необхідну допомогу постраждалому.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74021",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T11:29:30Z",
+   "expires_at": "2026-12-22T23:29:30Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 12:45 Russian occupiers attacked a man with a drone in the downtown of Kherson",
+    "body": "To the hospital a 67-year-old Kherson resident was delivered, who received explosive injury, fragmentary injuries of the face and chest. Currently, doctors are providing necessary assistance to the victim.",
     "by": "m2m100"
    }
   },
