@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:05:02Z",
+ "updated": "2026-12-22T22:06:02Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
@@ -16,13 +16,14 @@
     "kyivcity",
     "kyivobl",
     "luhansk",
+    "mykolaiv",
     "poltava",
     "sumy",
     "vinnytsia",
     "zaporizhzhia",
     "zhytomyr"
    ],
-   "areas": 82
+   "areas": 83
   },
   "ARTILLERY": {
    "regions": [
@@ -2724,12 +2725,16 @@
     "gap_count": 49
    },
    "2026-12-23": {
-    "counts": {},
+    "counts": {
+     "mykolaiv": {
+      "AIR": 1
+     }
+    },
     "partial": true,
     "first_at": "2026-12-22T22:05:02Z",
     "gap_count": 1,
-    "samples": 1,
-    "last_at": "2026-12-22T22:05:02Z",
+    "samples": 2,
+    "last_at": "2026-12-22T22:06:02Z",
     "covered_oblasts": [
      "cherkasy",
      "chernihiv",
@@ -2760,7 +2765,7 @@
     ]
    }
   },
-  "last_at": "2026-12-22T22:05:02Z",
+  "last_at": "2026-12-22T22:06:02Z",
   "active": [
    "cherkasy:AIR",
    "chernihiv:AIR",
@@ -2777,6 +2782,7 @@
    "kyivcity:AIR",
    "kyivobl:AIR",
    "luhansk:AIR",
+   "mykolaiv:AIR",
    "poltava:AIR",
    "sumy:AIR",
    "vinnytsia:AIR",
