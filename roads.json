@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T23:01:03Z",
- "checked_at": "2026-12-22T23:01:03Z",
+ "updated": "2026-12-22T23:04:19Z",
+ "checked_at": "2026-12-22T23:04:19Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,7 +14,7 @@
   },
   "zakarpattia": {
    "status": "ok",
-   "note": "Дякове → RO: 36 вант. · 7 год"
+   "note": "Дякове → RO: 34 вант. · 6 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -22,10 +22,17 @@
   },
   "odesa": {
    "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "note": "Старокозаче → MD: 19 вант. · 3 год"
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 8.7,
+   "trucks": 87
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -39,6 +46,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "lviv",
+   "name": "Рава-Руська",
+   "to": "PL",
+   "hours": 17.1,
+   "trucks": 147
   },
   {
    "oblast": "lviv",
@@ -58,8 +72,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 33,
-   "trucks": 136
+   "hours": 32,
+   "trucks": 135
   },
   {
    "oblast": "volyn",
@@ -100,8 +114,8 @@
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
-   "hours": 6.9,
-   "trucks": 36
+   "hours": 6.4,
+   "trucks": 34
   },
   {
    "oblast": "chernivtsi",
@@ -182,6 +196,13 @@
   },
   {
    "oblast": "odesa",
+   "name": "Старокозаче",
+   "to": "MD",
+   "hours": 2.8,
+   "trucks": 19
+  },
+  {
+   "oblast": "odesa",
    "name": "Табаки",
    "to": "MD",
    "hours": 0.0,
@@ -227,7 +248,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 0.0,
-   "trucks": 7
+   "trucks": 6
   }
  ]
 }
