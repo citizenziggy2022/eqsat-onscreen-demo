@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T14:00:20Z",
+ "generated_at": "2026-12-22T14:02:41Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 2, showing 2"
+   "status": "ok: kept 6 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83683",
+   "title": "Партнери передали ДСНС щонайменше 98 одиниць техніки вітчизняного виробництва у 2026 році",
+   "body": "Підтримка України з боку міжнародних партнерів охоплює не лише надання гуманітарної та технічної допомоги, а й сприяння розвитку вітчизняного виробництва. Зокрема, партнери закуповують спеціальну техніку в українських підприємств і передають її підрозділам…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83683",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T14:01:06Z",
+   "expires_at": "2026-12-23T02:01:06Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Partners handed over to the DSNS at least 98 units of domestic equipment in 2026",
+    "body": "Support for Ukraine from international partners includes not only the provision of humanitarian and technical assistance, but also the promotion of the development of domestic production. In particular, partners purchase special equipment from Ukrainian enterprises and transfer it to units…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70251",
    "title": "Жінка та дитина поранені внаслідок російської атаки на Шевченківський район Запоріжжя",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "How to make sure that rescuers all over Ukraine know how to properly help different people during…",
     "body": "Train trainers who will then pass on the knowledge to colleagues. UNDP has gathered 28 representatives of the State Emergency Service of Ukraine for a training on inclusive interaction. They studied the features of interaction with people who use wheelchairs…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83675",
-   "title": "внаслідок російської атаки по Чугуєву постраждали 6 людей, серед них 2 дітей",
-   "body": "Через обстріл рф виникли пожежі. Горіли конструкції покинутого багатоквартирного житлового будинку та двоповерхової будівлі гуртожитку. Також пошкоджені будівля навчального закладу, житлові будинки та автомобілі. На місцях ударів, попри загрозу повторних…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83675",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T12:01:43Z",
-   "expires_at": "2026-12-23T00:01:43Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack on Chuhuiv, 6 people were injured, including 2 children",
-    "body": "Due to the shelling by the rf, fires broke out. The structures of an abandoned multi-apartment residential building and a two-story dormitory building were on fire. Also damaged were the building of an educational institution, residential houses and cars. At the strike sites, despite the threat of repeated…",
     "by": "m2m100"
    }
   },
