@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T11:30:40Z",
+ "generated_at": "2026-12-22T11:33:51Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 2, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83674",
+   "title": "на річці Вільшанка в селі Хлистунівка чоловік провалився під лід приблизно за 20 метрів від берега",
+   "body": "Небайдужі перехожі викликали рятувальників. За допомогою спеціальних засобів надзвичайники дістали постраждалого з води, доправили на берег і передали медикам «швидкої». Через потепління лід стає небезпечно тонким і крихким, тож виходити на кригу категорично…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83674",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T11:33:18Z",
+   "expires_at": "2026-12-22T23:33:18Z",
+   "auto": true,
+   "en_mt": {
+    "title": "on the Vilschanka River in the village of Khlystunivka a man fell through the ice approximately 20 meters from the shore",
+    "body": "Concerned passers-by called the rescuers. With the help of special equipment, the rescuers retrieved the victim from the water, delivered him to the shore and handed him over to the medics of the emergency service. Due to the warming, the ice becomes dangerously thin and brittle, so going out on the ice is categorically…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74021",
    "title": "Орієнтовно о 12:45 російські окупанти атакували дроном чоловіка у середмісті Херсона",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Two men aged 32 and 40 were injured as a result of the Russian strike on the Voznesenivskyi district of Zaporizhzhia",
     "body": "A non-residential building was damaged, a parked car caught fire. Rescuers extinguished the fire. Medics are providing all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83650",
-   "title": "внаслідок російських атак упродовж 21 грудня загинула одна людина, ще 36 постраждали, серед них — двоє дітей",
-   "body": "Внаслідок ворожих ударів у місті виникло 18 пожеж. Горіли житловий будинок, фасад п’ятиповерхівки, господарча споруда, дах закладу відпочинку та 13 автомобілів. Пошкоджено гуртожиток, інші будівлі та споруди. Рятувальники ліквідували всі пожежі. Психологи…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83650",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T06:57:07Z",
-   "expires_at": "2026-12-22T18:57:07Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of Russian attacks throughout December 21 one person was killed, another 36 were injured, among them — two children",
-    "body": "As a result of enemy strikes, 18 fires broke out in the city. A residential building, the facade of a five-story building, an outbuilding, the roof of a recreation facility and 13 cars were on fire. A dormitory, other buildings and structures were damaged. Rescuers extinguished all the fires. Psychologists…",
     "by": "m2m100"
    }
   },
