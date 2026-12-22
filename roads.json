@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T00:18:17Z",
- "checked_at": "2026-12-22T00:18:17Z",
+ "updated": "2026-12-22T00:21:42Z",
+ "checked_at": "2026-12-22T00:21:42Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -9,24 +9,24 @@
    "note": "Угринів → PL: 304 вант. · 3 д 3 год"
   },
   "volyn": {
-   "status": "ok",
-   "note": "Ягодин → PL: 31 вант. · 0 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 1130 вант. · 6 д 21 год"
+  },
+  "zakarpattia": {
+   "status": "limited",
+   "note": "Дякове → RO: 129 вант. · 1 д 8 год"
   },
   "chernivtsi": {
    "status": "limited",
-   "note": "Порубне → RO: 194 вант. · 17 год"
+   "note": "Порубне → RO: 191 вант. · 16 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 392 вант. · 3 д 10 год"
+   "note": "Орлівка → RO: 391 вант. · 3 д 9 год"
   },
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
-  },
-  "zakarpattia": {
-   "status": "limited",
-   "note": "Лужанка → HU: 47 вант. · 18 год"
   }
  },
  "queue": [
@@ -55,8 +55,8 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 22.1,
-   "trucks": 91
+   "hours": 21.9,
+   "trucks": 89
   },
   {
    "oblast": "lviv",
@@ -76,8 +76,22 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
+   "hours": 165,
+   "trucks": 1130
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "zakarpattia",
+   "name": "Дякове",
+   "to": "RO",
+   "hours": 32,
+   "trucks": 129
   },
   {
    "oblast": "chernivtsi",
@@ -90,15 +104,15 @@
    "oblast": "odesa",
    "name": "Орлівка",
    "to": "RO",
-   "hours": 82,
-   "trucks": 392
+   "hours": 81,
+   "trucks": 391
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 16.6,
-   "trucks": 194
+   "hours": 16.4,
+   "trucks": 191
   },
   {
    "oblast": "chernivtsi",
@@ -175,7 +189,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
