@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T18:39:07Z",
+ "generated_at": "2026-12-22T18:40:28Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 10 / dropped 4, showing 2"
+   "status": "ok: kept 11 / dropped 4, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70263",
+   "title": "Повертаємо світло в оселі мешканців Осипенківського мікрорайону Запоріжжя, які третю добу залишаються без…",
+   "body": "Внаслідок російської атаки на енергетичну інфраструктуру міста без світла залишилися 53 тисячі споживачів. Більшість уже заживили. Проте для понад 6,5 тисячі абонентів відновлення електропостачання потребує більше часу через серйозні пошкодження мереж. Тому…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70263",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T18:39:43Z",
+   "expires_at": "2026-12-23T06:39:43Z",
+   "auto": true,
+   "en_mt": {
+    "title": "We are returning light to the homes of residents of the Osypenko microdistrict in Zaporizhzhia, who have been left without…",
+    "body": "As a result of the Russian attack on the city's energy infrastructure, 53 thousand consumers were left without light. Most have already been restored. However, for more than 6.5 thousand subscribers, the restoration of electricity supply will take more time due to serious damage to the networks. Therefore…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70262",
    "title": "Кількість поранених зросла до 2 людей.",
    "body": "Ворог завдав два удари по Вознесенівському району Запоріжжя. На одній з локацій – загинули люди. На місці другого удару травмовано чоловіків 31 та 42 років. Вибуховою хвилею та уламками пошкоджено багатоквартирний…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "The number of injured has increased to 2 people.",
     "body": "The enemy struck two blows to the Voznesenivskyi district of Zaporizhzhia. At one of the locations – people were killed. At the site of the second strike, men aged 31 and 42 were injured. The blast wave and debris damaged a multi-apartment…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70260",
-   "title": "Одну людину поранено, троє загинули — такі наслідки ворожої атаки на Запоріжжя. росіяни атакували…",
-   "body": "Постраждалому надають усю необхідну медичну допомогу. Щирі співчуття рідним і близьким загиблих.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70260",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T16:40:13Z",
-   "expires_at": "2026-12-23T04:40:13Z",
-   "auto": true,
-   "en_mt": {
-    "title": "One person was injured, three died — such are the consequences of the enemy attack on Zaporizhzhia. Russians attacked…",
-    "body": "The injured are provided with all necessary medical assistance. Sincere condolences to the relatives and loved ones of the deceased.",
     "by": "m2m100"
    }
   },
