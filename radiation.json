@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T06:28:47Z",
+ "fetched_at": "2026-12-22T06:34:48Z",
  "source": {
   "id": "saveecobot",
   "name": "SaveEcoBot",
@@ -109,16 +109,12 @@
    "sub_uk": "МАГАТЕ, щодоби",
    "sub_en": "IAEA, daily",
    "daily": true,
-   "nsv_h": 110,
-   "time": "2026-12-21T06:00:00Z",
-   "oldest": "2026-12-21T06:00:00Z",
-   "n": 1,
-   "platforms": [
-    "АТ «НАЕК «Енергоатом»"
-   ],
-   "notes": [
-    "Дані із системи IRMIS від МАГАТЕ, які публікує «Енергоатом» щодобово в себе на сайті."
-   ],
+   "nsv_h": null,
+   "time": null,
+   "oldest": null,
+   "n": 0,
+   "platforms": [],
+   "notes": [],
    "readings": [
     {
      "sensor_id": 23481,
@@ -126,7 +122,7 @@
      "city": "Енергодар",
      "nsv_h": 110.0,
      "time": "2026-12-21T06:00:00Z",
-     "fresh": true,
+     "fresh": false,
      "manual": true,
      "platform": "АТ «НАЕК «Енергоатом»",
      "notes": "Дані із системи IRMIS від МАГАТЕ, які публікує «Енергоатом» щодобово в себе на сайті."
@@ -137,8 +133,8 @@
    "id": "chornobyl_town",
    "uk": "Чорнобиль",
    "en": "Chornobyl town",
-   "nsv_h": 160,
-   "time": "2026-12-22T06:27:30Z",
+   "nsv_h": 163,
+   "time": "2026-12-22T06:33:30Z",
    "oldest": "2026-12-22T05:50:22Z",
    "n": 2,
    "platforms": [
@@ -176,8 +172,8 @@
      "sensor_id": 22415,
      "station": "вулиця Богдана Хмельницького",
      "city": "Чорнобиль",
-     "nsv_h": 209.0,
-     "time": "2026-12-22T06:27:30Z",
+     "nsv_h": 215.0,
+     "time": "2026-12-22T06:33:30Z",
      "fresh": true,
      "manual": false,
      "platform": "SaveDnipro & uRADMonitor",
@@ -325,9 +321,9 @@
    "en": "Yuzhnoukrainsk",
    "sub_uk": "Південноукр. АЕС",
    "sub_en": "South Ukraine NPP",
-   "nsv_h": 116,
-   "time": "2026-12-22T05:21:24Z",
-   "oldest": "2026-12-22T05:21:24Z",
+   "nsv_h": 108,
+   "time": "2026-12-22T06:21:24Z",
+   "oldest": "2026-12-22T06:21:24Z",
    "n": 1,
    "platforms": [
     "SaveDnipro & Safecast"
@@ -351,8 +347,8 @@
      "sensor_id": 25965,
      "station": "вулиця Садова",
      "city": "Костянтинівка",
-     "nsv_h": 115.5,
-     "time": "2026-12-22T05:21:24Z",
+     "nsv_h": 107.8,
+     "time": "2026-12-22T06:21:24Z",
      "fresh": true,
      "manual": false,
      "platform": "SaveDnipro & Safecast",
@@ -375,7 +371,7 @@
      "city": "Южноукраїнськ",
      "nsv_h": 90.0,
      "time": "2026-12-21T06:00:00Z",
-     "fresh": true,
+     "fresh": false,
      "manual": true,
      "platform": "АТ «НАЕК «Енергоатом»",
      "notes": "Це щодобові дані. «Енергоатом» має онлайн моніторинг, але не відкриває його."
@@ -427,7 +423,7 @@
      "city": "Вараш",
      "nsv_h": 100.0,
      "time": "2026-12-21T06:00:00Z",
-     "fresh": true,
+     "fresh": false,
      "manual": true,
      "platform": "АТ «НАЕК «Енергоатом»",
      "notes": "Це щодобові дані. «Енергоатом» має онлайн моніторинг, але не відкриває його."
@@ -441,8 +437,8 @@
    "sub_uk": "Хмельницька АЕС",
    "sub_en": "Khmelnytskyi NPP",
    "nsv_h": 120,
-   "time": "2026-12-22T06:27:35Z",
-   "oldest": "2026-12-22T06:27:35Z",
+   "time": "2026-12-22T06:33:36Z",
+   "oldest": "2026-12-22T06:33:36Z",
    "n": 1,
    "platforms": [
     "SaveDnipro & uRADMonitor"
@@ -456,7 +452,7 @@
      "station": "проспект Незалежності",
      "city": "Нетішин",
      "nsv_h": 120.0,
-     "time": "2026-12-22T06:27:35Z",
+     "time": "2026-12-22T06:33:36Z",
      "fresh": true,
      "manual": false,
      "platform": "SaveDnipro & uRADMonitor",
@@ -479,7 +475,7 @@
      "city": "Нетішин",
      "nsv_h": 100.0,
      "time": "2026-12-21T06:00:00Z",
-     "fresh": true,
+     "fresh": false,
      "manual": true,
      "platform": "АТ «НАЕК «Енергоатом»",
      "notes": "Це щодобові дані. «Енергоатом» має онлайн моніторинг, але не відкриває його."
@@ -492,9 +488,9 @@
    "en": "Rozdilna",
    "sub_uk": "біля Придністров'я",
    "sub_en": "near Transnistria",
-   "nsv_h": 130,
-   "time": "2026-12-22T05:20:43Z",
-   "oldest": "2026-12-22T05:20:43Z",
+   "nsv_h": 124,
+   "time": "2026-12-22T06:20:43Z",
+   "oldest": "2026-12-22T06:20:43Z",
    "n": 1,
    "platforms": [
     "SaveDnipro & Safecast"
@@ -507,8 +503,8 @@
      "sensor_id": 25826,
      "station": "вулиця Шевченка",
      "city": "Роздільна",
-     "nsv_h": 130.5,
-     "time": "2026-12-22T05:20:43Z",
+     "nsv_h": 124.5,
+     "time": "2026-12-22T06:20:43Z",
      "fresh": true,
      "manual": false,
      "platform": "SaveDnipro & Safecast",
