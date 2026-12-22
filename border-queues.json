@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T10:51:41Z",
- "checked_at": "2026-12-22T10:51:41Z",
+ "updated": "2026-12-22T10:55:27Z",
+ "checked_at": "2026-12-22T10:55:27Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -11,10 +11,6 @@
   "volyn": {
    "status": "ok",
    "note": "Ягодин → PL: 65 вант. · 9 год"
-  },
-  "zakarpattia": {
-   "status": "limited",
-   "note": "Дякове → RO: 90 вант. · 22 год"
   },
   "chernivtsi": {
    "status": "ok",
@@ -27,6 +23,10 @@
   "vinnytsia": {
    "status": "ok",
    "note": "Могилів-Подільський → MD: 0 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "ok",
+   "note": "Лужанка → HU: 16 вант. · 3 год"
   }
  },
  "queue": [
@@ -55,8 +55,8 @@
    "oblast": "lviv",
    "name": "Шегині",
    "to": "PL",
-   "hours": 13.6,
-   "trucks": 55
+   "hours": 13.3,
+   "trucks": 54
   },
   {
    "oblast": "lviv",
@@ -76,15 +76,15 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 8.8,
-   "trucks": 65
+   "hours": 0.0,
+   "trucks": 13
   },
   {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 21.6,
-   "trucks": 90
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 8.8,
+   "trucks": 65
   },
   {
    "oblast": "chernivtsi",
@@ -98,7 +98,7 @@
    "name": "Красноїльськ",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
@@ -113,6 +113,13 @@
    "to": "RO",
    "hours": 6.8,
    "trucks": 89
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 0.3,
+   "trucks": 6
   },
   {
    "oblast": "chernivtsi",
@@ -175,7 +182,7 @@
    "name": "Старокозаче",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "odesa",
