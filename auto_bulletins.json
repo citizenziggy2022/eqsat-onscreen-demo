@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T13:25:55Z",
+ "generated_at": "2026-12-22T13:28:18Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 2, showing 2"
+   "status": "ok: kept 5 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-83682",
+   "title": "Як зробити так, щоб рятувальники по всій Україні знали, як правильно допомагати різним людям під час…",
+   "body": "Навчити тренерів, які потім передадуть знання колегам. ПРООН зібрала 28 представників й представниць Державної служби України з надзвичайних ситуацій на навчання з інклюзивної взаємодії. Вони вивчали особливості взаємодії з людьми, які користуються кріслами…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83682",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T13:27:14Z",
+   "expires_at": "2026-12-23T01:27:14Z",
+   "auto": true,
+   "en_mt": {
+    "title": "How to make sure that rescuers all over Ukraine know how to properly help different people during…",
+    "body": "Train trainers who will then pass on the knowledge to colleagues. UNDP has gathered 28 representatives of the State Emergency Service of Ukraine for a training on inclusive interaction. They studied the features of interaction with people who use wheelchairs…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-83675",
    "title": "внаслідок російської атаки по Чугуєву постраждали 6 людей, серед них 2 дітей",
    "body": "Через обстріл рф виникли пожежі. Горіли конструкції покинутого багатоквартирного житлового будинку та двоповерхової будівлі гуртожитку. Також пошкоджені будівля навчального закладу, житлові будинки та автомобілі. На місцях ударів, попри загрозу повторних…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of the Russian attack on Chuhuiv, 6 people were injured, including 2 children",
     "body": "Due to the shelling by the rf, fires broke out. The structures of an abandoned multi-apartment residential building and a two-story dormitory building were on fire. Also damaged were the building of an educational institution, residential houses and cars. At the strike sites, despite the threat of repeated…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83674",
-   "title": "на річці Вільшанка в селі Хлистунівка чоловік провалився під лід приблизно за 20 метрів від берега",
-   "body": "Небайдужі перехожі викликали рятувальників. За допомогою спеціальних засобів надзвичайники дістали постраждалого з води, доправили на берег і передали медикам «швидкої». Через потепління лід стає небезпечно тонким і крихким, тож виходити на кригу категорично…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83674",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T11:33:18Z",
-   "expires_at": "2026-12-22T23:33:18Z",
-   "auto": true,
-   "en_mt": {
-    "title": "on the Vilschanka River in the village of Khlystunivka a man fell through the ice approximately 20 meters from the shore",
-    "body": "Concerned passers-by called the rescuers. With the help of special equipment, the rescuers retrieved the victim from the water, delivered him to the shore and handed him over to the medics of the emergency service. Due to the warming, the ice becomes dangerously thin and brittle, so going out on the ice is categorically…",
     "by": "m2m100"
    }
   },
