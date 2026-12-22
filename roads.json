@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T11:25:05Z",
- "checked_at": "2026-12-22T11:25:05Z",
+ "updated": "2026-12-22T11:28:14Z",
+ "checked_at": "2026-12-22T11:28:14Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -12,21 +12,21 @@
    "status": "ok",
    "note": "Ягодин → PL: 56 вант. · 7 год"
   },
-  "zakarpattia": {
-   "status": "limited",
-   "note": "Дякове → RO: 89 вант. · 21 год"
-  },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 82 вант. · 6 год"
+   "note": "Порубне → RO: 81 вант. · 6 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 356 вант. · 3 д 2 год"
+   "note": "Орлівка → RO: 358 вант. · 3 д 2 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 3 вант. · 0 год"
+  },
+  "zakarpattia": {
+   "status": "ok",
+   "note": "Лужанка → HU: 12 вант. · 3 год"
   }
  },
  "queue": [
@@ -46,10 +46,17 @@
   },
   {
    "oblast": "lviv",
+   "name": "Краківець",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 5
+  },
+  {
+   "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 32,
-   "trucks": 260
+   "trucks": 258
   },
   {
    "oblast": "lviv",
@@ -94,13 +101,6 @@
    "trucks": 56
   },
   {
-   "oblast": "zakarpattia",
-   "name": "Дякове",
-   "to": "RO",
-   "hours": 21.3,
-   "trucks": 89
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Дяківці",
    "to": "RO",
@@ -119,14 +119,14 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 74,
-   "trucks": 356
+   "trucks": 358
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 6.1,
-   "trucks": 82
+   "trucks": 81
   },
   {
    "oblast": "chernivtsi",
@@ -154,7 +154,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "odesa",
@@ -209,8 +209,8 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 1.2,
-   "trucks": 18
+   "hours": 1,
+   "trucks": 16
   },
   {
    "oblast": "zakarpattia",
