@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-22T10:16:46Z",
+ "generated_at": "2026-12-22T10:20:00Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 2, showing 1"
+   "status": "ok: kept 2 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83664",
+   "title": "‼ДСНС посилює стійкість країни конкретними діями - там, де російські атаки знищують електропостачання…",
+   "body": "Так, у межах роботи спеціальних зведених енергетичних загонів ДСНС на запит місцевих органів влади в кількох регіонах України розгорнуто потужні генератори для тимчасового безперебійного електропостачання Фахівці ДСНС забезпечують їхню роботу, контролюють…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83664",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-22T10:18:21Z",
+   "expires_at": "2026-12-22T22:18:21Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼DSNS strengthens the country's resilience with concrete actions - where Russian attacks destroy power supply…",
+    "body": "Yes, within the framework of the work of special combined energy teams of the DSNs, at the request of local authorities, in several regions of Ukraine, powerful generators have been deployed for temporary uninterrupted power supply. DSNs specialists ensure their operation, control…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70247",
    "title": "Поранено двоє чоловіків 32 та 40 років внаслідок російського удару по Вознесенівському району Запоріжжя",
