@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T04:40:37Z",
+ "generated_at": "2026-12-23T05:02:16Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83745",
+   "title": "до 2 людей збільшилась кількість загиблих, ще 18 - постраждали внаслідок російської атаки",
+   "body": "Наразі наслідки обстрілу зафіксовані в 4 районах столиці. У Дарницькому районі на місці ворожого удару по території приватного сектору, де горіли житлові будинки, виявили загиблу людину. За уточненою інформацією у Солом'янському районі на місці ракетного…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83745",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T05:00:32Z",
+   "expires_at": "2026-12-23T17:00:32Z",
+   "auto": true,
+   "en_mt": {
+    "title": "to 2 people increased the number of dead, another 18 were injured as a result of the Russian attack",
+    "body": "Currently, the consequences of the shelling have been recorded in 4 districts of the capital. In the Darnytskyi district, at the site of the enemy strike on the territory of a private sector, where residential buildings were on fire, a dead person was found. According to clarified information in the Solomyanskyi district, at the site of the rocket…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70267",
    "title": "Кількість поранених зросла до 2 людей.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "6 dead, 9 injured (among them a child) as a result of enemy strikes",
     "body": "In the evening, the rf almost three hours attacked Zaporizhzhia. Three cars and a five-story building were on fire — the fires were extinguished. Two residential buildings, the Red Cross building, five cars and a store were damaged. All emergency services worked at the sites.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83730",
-   "title": "загинула людина внаслідок чергової російської авіаційної атаки на Ізюм",
-   "body": "росіяни вдарили керованими авіабомбами по приватному сектору міста. Горіли конструкції зруйнованих житлових будинків, гаражі, господарські споруди та автомобілі, загальна площа пожеж становила 300 кв. м. Також пошкоджено інші приватні домоволодіння. На місці…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83730",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T18:56:12Z",
-   "expires_at": "2026-12-23T06:56:12Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A person was killed as a result of another Russian air attack on Izium",
-    "body": "Russians struck the private sector of the city with guided aerial bombs. The structures of destroyed residential buildings, garages, outbuildings and cars were on fire, the total area of the fire was 300 sq. m. Other private households were also damaged. At the scene…",
     "by": "m2m100"
    }
   }
