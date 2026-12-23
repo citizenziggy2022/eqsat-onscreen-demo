@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T00:04:57Z",
+ "fetched_at": "2026-12-23T00:15:30Z",
  "every_s": 600,
  "note": "Conflict photo candidates, NOT on air. Fetched by scripts/fetch_conflict_photos.py in the live-runner every 10 min. An item goes on air only when the Editor's Approve moves it to photos-conflict.json.",
  "check": "none in the runner (no vision model): nothing is approved automatically",
@@ -19,7 +19,7 @@
    "active": false,
    "id": "cf_295fff5d5810",
    "kind": "conflict",
-   "date_added": "2026-12-23T00:04:58Z",
+   "date_added": "2026-12-23T00:15:32Z",
    "taken_at": "2026-12-18",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Intercession_on_Khortytsia_after_Russian_attack,_2026-12-18_(01).jpg",
@@ -34,7 +34,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-22T22:34:14Z",
    "uploader": "Sneeuwschaap",
-   "retrieved_at": "2026-12-23T00:04:58Z",
+   "retrieved_at": "2026-12-23T00:15:32Z",
    "date_status": "corroborated",
    "date_claims": [
     "2026-12-18"
@@ -58,7 +58,7 @@
    "active": false,
    "id": "cf_c336d351e22e",
    "kind": "conflict",
-   "date_added": "2026-12-23T00:04:58Z",
+   "date_added": "2026-12-23T00:15:32Z",
    "taken_at": "2026-12-18",
    "source": "Wikimedia Commons",
    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Intercession_on_Khortytsia_after_Russian_attack,_2026-12-18_(02).jpg",
@@ -73,7 +73,7 @@
    "discovery": "commons_category",
    "uploaded_at": "2026-12-22T22:34:14Z",
    "uploader": "Sneeuwschaap",
-   "retrieved_at": "2026-12-23T00:04:58Z",
+   "retrieved_at": "2026-12-23T00:15:32Z",
    "date_status": "corroborated",
    "date_claims": [
     "2026-12-18"
@@ -1886,30 +1886,6 @@
  "fetch_rejects": [
   {
    "source": "commons",
-   "title": "File:Disposal of a missile in Kyiv, 2026-11-21 (01).jpg",
-   "reason": "not landscape (960x1112)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:Disposal of a missile in Kyiv, 2026-11-21 (02).jpg",
-   "reason": "not landscape (922x1112)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:Destructions in Kyiv after Russian attack, 2026-11-20 (001).webm",
-   "reason": "not a photo file (video/webm)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
-   "title": "File:Destructions in Kyiv after Russian attack, 2026-11-19 (41).jpg",
-   "reason": "too small (768 px wide < 1280)",
-   "stage": "fetch"
-  },
-  {
-   "source": "commons",
    "title": "File:Destructions in Kyiv after Russian attack, 2026-11-19 (31).jpg",
    "reason": "not landscape (1200x1600)",
    "stage": "fetch"
@@ -2319,7 +2295,7 @@
   {
    "source": "undp",
    "title": "https://www.flickr.com/photos/undpukraine/55722966295/",
-   "reason": "no CC licence on page",
+   "reason": "too small (1024 px < 1280)",
    "stage": "fetch"
   },
   {
@@ -2331,7 +2307,7 @@
   {
    "source": "undp",
    "title": "https://www.flickr.com/photos/undpukraine/55722554231/",
-   "reason": "no CC licence on page",
+   "reason": "too small (1024 px < 1280)",
    "stage": "fetch"
   },
   {
@@ -2360,10 +2336,35 @@
   },
   {
    "source": "undp",
-   "reason": "source failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.flickr.com', port=443): Read timed out. (read timeout=20)\"))",
+   "title": "https://www.flickr.com/photos/undpukraine/55722966340/",
+   "reason": "too small (1024 px < 1280)",
+   "stage": "fetch"
+  },
+  {
+   "source": "undp",
+   "title": "https://www.flickr.com/photos/undpukraine/55722694558/",
+   "reason": "too small (1024 px < 1280)",
+   "stage": "fetch"
+  },
+  {
+   "source": "undp",
+   "title": "https://www.flickr.com/photos/undpukraine/55722966395/",
+   "reason": "too small (1024 px < 1280)",
+   "stage": "fetch"
+  },
+  {
+   "source": "undp",
+   "title": "https://www.flickr.com/photos/undpukraine/55722966415/",
+   "reason": "too small (1024 px < 1280)",
+   "stage": "fetch"
+  },
+  {
+   "source": "undp",
+   "title": "https://www.flickr.com/photos/undpukraine/55722966470/",
+   "reason": "too small (1024 px < 1280)",
    "stage": "fetch"
   }
  ],
  "promotion_notes": [],
- "took_s": 35.0
+ "took_s": 5.9
 }
