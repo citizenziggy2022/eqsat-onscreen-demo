@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T14:17:01Z",
+ "generated_at": "2026-12-23T14:24:53Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 13 / dropped 3, showing 2"
+   "status": "ok: kept 14 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,42 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83808",
+   "title": "через ранкову атаку ворога на Вишгородщині травмовано трьох людей, пошкоджено житловий сектор",
+   "body": "Наразі постраждалим надають усю необхідну медичну допомогу. Рятувальники ліквідували пожежу на двох локаціях, триває розбирання та проливання конструкцій. Крім того, пошкоджено 15 житлових будинків, таунхаус та легковий автомобіль. На місцях подій працюють…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83808",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T14:24:07Z",
+   "expires_at": "2026-12-24T02:24:07Z",
+   "auto": true,
+   "en_mt": {
+    "title": "through a dawn attack by the enemy in the Vyshhorod district, three people were injured, the residential sector was damaged",
+    "body": "Currently, all necessary medical assistance is being provided to the victims. Rescuers have extinguished the fire at two locations, and dismantling and flooding of structures is ongoing. In addition, 15 residential buildings, a townhouse and a passenger car have been damaged. Emergency services are working at the scene…",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-zoda_gov_ua-70294",
+   "title": "Кількість поранених збільшилась до 7 людей - серед них 1 дитина, 4 чоловіка та 2 жінки.",
+   "body": "",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70294",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T14:23:20Z",
+   "expires_at": "2026-12-24T02:23:20Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of injured has increased to 7 people - among them 1 child, 4 men and 2 women.",
+    "body": "",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74108",
    "title": "Орієнтовно о 14:20 російські окупанти атакували дроном центральну частину Херсона",
@@ -77,24 +113,6 @@
    }
   },
   {
-   "id": "auto-zoda_gov_ua-70292",
-   "title": "Наразі відомо про трьох поранених внаслідок російської атаки.",
-   "body": "Це жінки 60 та 80 років, а також 41-річний чоловік. Їм надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70292",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T13:35:30Z",
-   "expires_at": "2026-12-24T01:35:30Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Currently, three wounded are known as a result of the Russian attack.",
-    "body": "These are women 60 and 80 years old, as well as a 41-year-old man. They are being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
    "id": "auto-dsns_telegram-83803",
    "title": "росія атакувала цивільну інфраструктуру",
    "body": "Внаслідок ворожої атаки руйнувань зазнала 4-поверхова будівля гуртожитку. Пошкоджений фасад на 3-му та 4-му поверхах, після чого зайнялися генератор і мастило. Також вибуховою хвилею пошкоджений дах житлового будинку з подальшим загорянням. Вогнеборці…",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Russia attacked civilian infrastructure",
     "body": "As a result of the enemy attack, a 4-story dormitory building was damaged. The facade on the 3rd and 4th floors was damaged, after which the generator and lubricant caught fire. Also, the roof of a residential building was damaged by the blast wave with subsequent ignition. Firefighters…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83785",
-   "title": "«Допоможіть!» — крізь густий ранковий туман 18 грудня житель села Романівки на Житомирщині Микола Смаглій…",
-   "body": "За сотню метрів від берега провалився під кригу чоловік: лід під руками постійно обламувався, а ноги вже не слухалися. Микола Григорович кинувся на допомогу, хоча крига просідала й під ним самим, а спроба витягнути буром не дала результату. Крики про…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83785",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T10:56:28Z",
-   "expires_at": "2026-12-23T22:56:28Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Help – through the thick morning fog on December 18 a resident of Romanivka village in Zhytomyr region Mykola Smahliy…",
-    "body": "A hundred metres from the shore a man fell through the ice: the ice constantly broke off under his hands, and his legs were no longer obeying him. Mykola Hryhorovych rushed to help, although the ice was also subsiding under him, and the attempt to pull him out with a crowbar was unsuccessful. Cries about…",
     "by": "m2m100"
    }
   },
