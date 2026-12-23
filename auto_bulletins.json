@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T16:05:14Z",
+ "generated_at": "2026-12-23T16:21:15Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 6 / dropped 2, showing 2"
+   "status": "ok: kept 7 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83821",
+   "title": "щонайменше 2 людини травмовані внаслідок чергової російської атаки, одну з них - госпіталізували",
+   "body": "▪У Шевченківському районі виникло загоряння в двоповерховій адмінбудівлі, площею 800 кв. м. Ліквідація пожежі триває. Інформація уточнюється. Сайт • Fb • X • IG • YT • TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83821",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T16:20:38Z",
+   "expires_at": "2026-12-24T04:20:38Z",
+   "auto": true,
+   "en_mt": {
+    "title": "At least 2 people were injured as a result of another Russian attack, one of them was hospitalized",
+    "body": "▪A fire broke out in a two-story administrative building with an area of 800 sq. m. in the Shevchenkivskyi district. The fire is being extinguished. The information is being clarified. Site • Fb • X • IG • YT • TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70298",
    "title": "Ворог поцілив по багатоповерхівці у Дніпровському районі.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Map of international operations in 2026 vividly demonstrates the scale of European solidarity.",
     "body": "And among the countries that have joined the assistance is Ukraine. A country that daily counteracts Russian aggression, at the same time finds the strength and opportunities to support others. Despite the extremely difficult situation in Ukraine, in August 2026 our rescuers joined…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83818",
-   "title": "Іноді важливо не лише знайти втрачене, а й повернути його туди, де воно знову служитиме людям.",
-   "body": "До підрозділу ДСНС повернули дороговартісне обладнання, що вважалося втраченим на тимчасово окупованій території Луганщини ще на початку повномасштабного вторгнення рф в Україну. Йдеться про переносний хімічний детектор. Прилад визначає наявність небезпечних…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83818",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T15:04:53Z",
-   "expires_at": "2026-12-24T03:04:53Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Sometimes it is important not only to find what is lost, but also to return it to where it will serve people again.",
-    "body": "To the unit of the State Emergency Service of Ukraine, expensive equipment that was considered lost on the temporarily occupied territory of Luhansk region at the beginning of the full-scale invasion of the Russian Federation in Ukraine was returned. This is a portable chemical detector. The device determines the presence of hazardous…",
     "by": "m2m100"
    }
   },
