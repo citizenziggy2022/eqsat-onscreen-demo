@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T20:48:20Z",
+ "generated_at": "2026-12-23T20:51:56Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83854",
+   "title": "двоє дітей та чоловік травмовані внаслідок чергової атаки БпЛА",
+   "body": "Ввечері 23 грудня російські війська вкотре обстріляли місто безпілотниками. Внаслідок влучання по багатоквартирній чотириповерхівці зайнялися дві квартири на другому та третьому поверхах. Травмовано двох дітей віком 6 і 9 років та 36-річного чоловіка.…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83854",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T20:50:12Z",
+   "expires_at": "2026-12-24T08:50:12Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Two children and a man were injured as a result of another UAV attack",
+    "body": "In the evening of 23 December, Russian troops once again shelled the city with drones. As a result of the hit on a multi-apartment four-story building, two apartments on the second and third floors caught fire. Two children aged 6 and 9 years and a 36-year-old man were injured….",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83846",
    "title": "двоє дітей та чоловік травмовані внаслідок чергової атаки БпЛА",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The number of wounded as a result of the Russian attack on the Dnipro district of Zaporizhzhia has increased to 15 people Among them…",
     "body": "All the injured are provided with necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83832",
-   "title": "13 людей, з них 2 дитини, травмовані внаслідок вечірньої ворожої атаки БпЛА",
-   "body": "Ввечері 23 грудня війська рф атакували обласний центр безпілотниками. За різними адресами травм зазнали 13 осіб, кількість постраждалих уточнюється. За однією адресою: виникло займання квартир з другого по четвертий поверхи на загальній площі 150 кв. м.…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83832",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T18:20:20Z",
-   "expires_at": "2026-12-24T06:20:20Z",
-   "auto": true,
-   "en_mt": {
-    "title": "13 people, including 2 children, were injured as a result of the evening enemy drone attack",
-    "body": "In the evening of 23 December, Russian Federation forces attacked the regional centre with drones. 13 people were injured at different addresses, the number of victims is being clarified. At one address: a fire broke out in apartments from the second to the fourth floor on a total area of 150 sq. m….",
     "by": "m2m100"
    }
   },
