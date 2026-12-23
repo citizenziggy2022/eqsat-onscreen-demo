@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T17:10:36Z",
+ "generated_at": "2026-12-23T17:26:22Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70299",
+   "title": "Внаслідок ворожого обстрілу частина мешканців правобережної частини Запоріжжя залишилася без світла.",
+   "body": "Енергетики працюють над усуненням пошкоджень, щоб якнайшвидше відновити електропостачання.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70299",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T17:25:08Z",
+   "expires_at": "2026-12-24T05:25:08Z",
+   "auto": true,
+   "en_mt": {
+    "title": "As a result of enemy shelling, some residents of the right-bank part of Zaporizhzhia were left without light.",
+    "body": "Energetics are working to eliminate the damage, in order to restore the power supply as soon as possible.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83825",
    "title": "Запоріжжя: 9 людей, серед них дитина, травмовані внаслідок ворожої атаки безпілотником",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy hit a high-rise building in the Dnipro district.",
     "body": "A fire broke out on the site. The consequences of the attack are being established.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70297",
-   "title": "Ворог знову атакував Дніпровський район Запоріжжя",
-   "body": "Поранені 67-річна жінка та 77-річний чоловік. Російський безпілотник влучив у відкриту територію поруч із багатоквартирним будинком. Там пошкоджені вікна та балкони. Пораненим надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70297",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T15:42:00Z",
-   "expires_at": "2026-12-24T03:42:00Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy again attacked the Dnipro district of Zaporizhzhia",
-    "body": "A 67-year-old woman and a 77-year-old man were injured. A Russian drone hit the open area near an apartment building. Windows and balconies were damaged there. The injured are being provided with necessary medical assistance.",
     "by": "m2m100"
    }
   },
