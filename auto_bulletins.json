@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T20:14:06Z",
+ "generated_at": "2026-12-23T20:24:37Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70307",
+   "title": "Кількість поранених унаслідок ворожої атаки збільшилася до трьох",
+   "body": "Серед них – дві дівчинки віком 6 та 9 років. Поранених госпіталізовано до лікарні.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70307",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T20:23:40Z",
+   "expires_at": "2026-12-24T08:23:40Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of wounded as a result of the enemy attack has increased to three",
+    "body": "Among them are two girls aged 6 and 9 years. The injured were hospitalized to the hospital.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70306",
    "title": "36-річний чоловік поранений внаслідок ворожої атаки по Вознесенівському району Запоріжжя",
    "body": "Йому надають необхідну медичну допомогу.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "A 36-year-old man was injured as a result of an enemy attack on the Voikovskyi district of Zaporizhzhia",
     "body": "He is being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70301",
-   "title": "Кількість поранених внаслідок російської атаки на Дніпровський район Запоріжжя зросла до 15 людей",
-   "body": "Серед них – 6 чоловіків, 7 жінок та двоє дітей віком 12 і 13 років. Усім пораненим надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70301",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T19:14:25Z",
-   "expires_at": "2026-12-24T07:14:25Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of wounded as a result of the Russian attack on the Dnipro district of Zaporizhzhia has increased to 15 people",
-    "body": "Among them are 6 men, 7 women and two children aged 12 and 13 years. All the injured are being provided with the necessary medical assistance.",
     "by": "m2m100"
    }
   },
