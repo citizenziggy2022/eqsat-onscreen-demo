@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T02:31:42Z",
+ "generated_at": "2026-12-23T02:43:46Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 1 / dropped 0, showing 1"
+   "status": "ok: kept 0 / dropped 0, showing 0"
   },
   {
    "name": "Харківська ОВА",
@@ -109,24 +109,6 @@
    "en_mt": {
     "title": "A person was killed as a result of another Russian air attack on Izium",
     "body": "Russians struck the private sector of the city with guided aerial bombs. The structures of destroyed residential buildings, garages, outbuildings and cars were on fire, the total area of the fire was 300 sq. m. Other private households were also damaged. At the scene…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-luhanskaVTSA-40216",
-   "title": "У Києві Сіверськодонецькою громадою відкрито Цифровий освітній центр для дітей",
-   "body": "У відкритті Центру взяла участь заступниця голови Луганської облдержадміністрації Катерина Безгинська. Цифровий освітній центр обладнано комп'ютерами та іншою сучасною технікою. Перші юні відвідувачі уже були в захваті від 3D-принтера та смарт-дошки.…",
-   "source": "Луганська ОВА",
-   "source_url": "https://t.me/luhanskaVTSA/40216",
-   "region": "Луганщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T14:43:49Z",
-   "expires_at": "2026-12-23T02:43:49Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Kyiv the Siverodonetsk community has opened a Digital educational center for children",
-    "body": "In the opening of the Centre, the deputy head of the Luhansk Regional State Administration Kateryna Bezginska took part. The digital educational centre is equipped with computers and other modern equipment. The first young visitors were already delighted with the 3D-printer and smart board….",
     "by": "m2m100"
    }
   }
