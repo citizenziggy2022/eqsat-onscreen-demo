@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T13:37:00Z",
+ "generated_at": "2026-12-23T13:40:05Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,13 +12,13 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 23, showing 1"
+   "status": "ok: kept 2 / dropped 22, showing 2"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 12 / dropped 3, showing 2"
+   "status": "ok: kept 13 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,42 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74108",
+   "title": "Орієнтовно о 14:20 російські окупанти атакували дроном центральну частину Херсона",
+   "body": "Під ворожий удар потрапив 58-річний чоловік. Попередньо, він дістав вибухову травму. Постраждалого доставили до лікарні. Наразі він отримує необхідну меддопомогу.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74108",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T13:39:47Z",
+   "expires_at": "2026-12-24T01:39:47Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 14:20 Russian occupiers attacked the central part of Kherson with a drone",
+    "body": "Under enemy fire was a 58-year-old man. Preliminarily, he received a blast injury. The victim was taken to the hospital. Currently, he is receiving necessary medical assistance.",
+    "by": "m2m100"
+   }
+  },
+  {
+   "id": "auto-zoda_gov_ua-70293",
+   "title": "53-річний чоловік поранений внаслідок російської атаки на Вознесенівський район Запоріжжя",
+   "body": "Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70293",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T13:39:43Z",
+   "expires_at": "2026-12-24T01:39:43Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 53-year-old man was injured as a result of a Russian attack on the Voznesenivskyi district of Zaporizhzhia",
+    "body": "Medics provide all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70292",
    "title": "Наразі відомо про трьох поранених внаслідок російської атаки.",
@@ -73,24 +109,6 @@
    "en_mt": {
     "title": "Russia attacked civilian infrastructure",
     "body": "As a result of the enemy attack, a 4-story dormitory building was damaged. The facade on the 3rd and 4th floors was damaged, after which the generator and lubricant caught fire. Also, the roof of a residential building was damaged by the blast wave with subsequent ignition. Firefighters…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70289",
-   "title": "Наразі відомо, що пошкоджено квартири з 1 по 9 поверх.",
-   "body": "Пошуково-рятувальні роботи тривають.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70289",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T12:47:51Z",
-   "expires_at": "2026-12-24T00:47:51Z",
-   "auto": true,
-   "en_mt": {
-    "title": "It is currently known that apartments from 1 to 9 floors were damaged.",
-    "body": "Search and rescue operations are ongoing.",
     "by": "m2m100"
    }
   },
