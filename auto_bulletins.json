@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T15:54:18Z",
+ "generated_at": "2026-12-23T15:57:47Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70298",
+   "title": "Ворог поцілив по багатоповерхівці у Дніпровському районі.",
+   "body": "На місці здійнялася пожежа. Наслідки атаки встановлюються.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70298",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T15:56:29Z",
+   "expires_at": "2026-12-24T03:56:29Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy hit a high-rise building in the Dnipro district.",
+    "body": "A fire broke out on the site. The consequences of the attack are being established.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70297",
    "title": "Ворог знову атакував Дніпровський район Запоріжжя",
    "body": "Поранені 67-річна жінка та 77-річний чоловік. Російський безпілотник влучив у відкриту територію поруч із багатоквартирним будинком. Там пошкоджені вікна та балкони. Пораненим надають необхідну медичну допомогу.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Map of international operations in 2026 vividly demonstrates the scale of European solidarity.",
     "body": "And among the countries that have joined the assistance is Ukraine. A country that daily counteracts Russian aggression, at the same time finds the strength and opportunities to support others. Despite the extremely difficult situation in Ukraine, in August 2026 our rescuers joined…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70296",
-   "title": "Ворог поцілив по багатоповерхівці у Дніпровському районі",
-   "body": "На місці здійнялася пожежа. Наслідки атаки встановлюються.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70296",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T15:34:12Z",
-   "expires_at": "2026-12-24T03:34:12Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy hit a high-rise building in the Dnipro district",
-    "body": "A fire broke out on the site. The consequences of the attack are being established.",
     "by": "m2m100"
    }
   },
