@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T16:21:15Z",
+ "generated_at": "2026-12-23T17:10:36Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 18 / dropped 3, showing 2"
+   "status": "ok: kept 17 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83825",
+   "title": "Запоріжжя: 9 людей, серед них дитина, травмовані внаслідок ворожої атаки безпілотником",
+   "body": "Вдень 23 грудня війська рф завдали удару безпілотником по дев’ятиповерхівці в одному з районів міста. Внаслідок влучання зайнялися квартири з першого по дев’ятий поверхи на загальній площі 300 кв. м. Рятувальники винесли на ношах двох маломобільних жінок та…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83825",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T17:08:38Z",
+   "expires_at": "2026-12-24T05:08:38Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Zaporizhzhia: 9 people, including a child, injured as a result of enemy drone attack",
+    "body": "On the day of December 23, the Russian Federation forces struck a nine-story building in one of the city's districts with a drone. As a result of the hit, apartments from the first to the ninth floor caught fire on a total area of 300 sq. m. Rescuers carried two low-mobility women out on stretchers and…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83821",
    "title": "щонайменше 2 людини травмовані внаслідок чергової російської атаки, одну з них - госпіталізували",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy again attacked the Dnipro district of Zaporizhzhia",
     "body": "A 67-year-old woman and a 77-year-old man were injured. A Russian drone hit the open area near an apartment building. Windows and balconies were damaged there. The injured are being provided with necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83820",
-   "title": "Карта міжнародних операцій 2026 року наочно демонструє масштаб європейської солідарності.",
-   "body": "І серед країн, які долучилися до допомоги, - Україна. Країна, яка щодня протистоїть російській агресії, водночас знаходить сили й можливості підтримувати інших. Попри надзвичайно складну ситуацію в Україні, у серпні 2026 року наші рятувальники долучилися до…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83820",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T15:40:54Z",
-   "expires_at": "2026-12-24T03:40:54Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Map of international operations in 2026 vividly demonstrates the scale of European solidarity.",
-    "body": "And among the countries that have joined the assistance is Ukraine. A country that daily counteracts Russian aggression, at the same time finds the strength and opportunities to support others. Despite the extremely difficult situation in Ukraine, in August 2026 our rescuers joined…",
     "by": "m2m100"
    }
   },
