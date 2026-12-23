@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T05:39:24Z",
+ "generated_at": "2026-12-23T05:45:04Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83755",
+   "title": "6 загиблих, 9 травмованих (серед них дитина) внаслідок ворожих ударів Ввечері рф майже три години атакувала…",
+   "body": "Горіли три авто та пʼятиповерхівка — пожежі ліквідували. Пошкоджені два житлові будинки, будівля Червоного Хреста, пʼять автівок…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83755",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T05:43:44Z",
+   "expires_at": "2026-12-23T17:43:44Z",
+   "auto": true,
+   "en_mt": {
+    "title": "6 dead, 9 injured (among them a child) as a result of enemy strikes In the evening, the rf almost three hours attacked…",
+    "body": "Three cars and a five-storey building were on fire — the fires have been extinguished. Two residential buildings, the Red Cross building, five cars…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70269",
    "title": "У Запоріжжі внаслідок ранкової російської атаки поранено жінку",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "to 2 people increased the number of dead, another 18 were injured as a result of the Russian attack",
     "body": "Currently, the consequences of the shelling have been recorded in 4 districts of the capital. In the Darnytskyi district, at the site of the enemy strike on the territory of a private sector, where residential buildings were on fire, a dead person was found. According to clarified information in the Solomyanskyi district, at the site of the rocket…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83735",
-   "title": "6 загиблих, 9 травмованих (серед них дитина) внаслідок ворожих ударів",
-   "body": "Ввечері рф майже три години атакувала Запоріжжя. Горіли три авто та пʼятиповерхівка — пожежі ліквідували. Пошкоджені два житлові будинки, будівля Червоного Хреста, пʼять автівок та магазин. На місцях працювали всі екстрені служби.",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83735",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-22T19:50:52Z",
-   "expires_at": "2026-12-23T07:50:52Z",
-   "auto": true,
-   "en_mt": {
-    "title": "6 dead, 9 injured (among them a child) as a result of enemy strikes",
-    "body": "In the evening, the rf almost three hours attacked Zaporizhzhia. Three cars and a five-story building were on fire — the fires were extinguished. Two residential buildings, the Red Cross building, five cars and a store were damaged. All emergency services worked at the sites.",
     "by": "m2m100"
    }
   }
