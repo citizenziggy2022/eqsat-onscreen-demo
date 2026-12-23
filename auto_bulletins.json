@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-23T20:53:54Z",
+ "generated_at": "2026-12-23T20:55:00Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 18 / dropped 6, showing 2"
+   "status": "ok: kept 19 / dropped 6, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70311",
+   "title": "Наразі відомо про одного пораненого – 70-річному чоловіку знадобилась медична допомога.",
+   "body": "",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70311",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-23T20:54:34Z",
+   "expires_at": "2026-12-24T08:54:34Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Currently, one injured person is known - a 70-year-old man needed medical assistance.",
+    "body": "",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83854",
    "title": "двоє дітей та чоловік травмовані внаслідок чергової атаки БпЛА",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Already tomorrow the residents of Khortytsia Island will have light and gas",
     "body": "Several days people on the island have been living without electricity and gas supply. Due to constant Russian shelling and damage to critical infrastructure they have been left without elementary household conditions in winter. Over the last week alone the enemy attacked the island of Khortytsia more than…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70308",
-   "title": "Кількість поранених внаслідок російської атаки на Дніпровський район Запоріжжя зросла до 15 людей Серед них…",
-   "body": "Усім пораненим надають необхідну медичну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70308",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T20:28:33Z",
-   "expires_at": "2026-12-24T08:28:33Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of wounded as a result of the Russian attack on the Dnipro district of Zaporizhzhia has increased to 15 people Among them…",
-    "body": "All the injured are provided with necessary medical assistance.",
     "by": "m2m100"
    }
   },
