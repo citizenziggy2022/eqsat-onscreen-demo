@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-24T08:28:39Z",
+ "generated_at": "2026-12-24T08:29:40Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 1, showing 2"
+   "status": "ok: kept 4 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70313",
+   "title": "46 тисяч споживачів залишилися без світла внаслідок російської атаки на енергетичну інфраструктуру Запоріжжя.",
+   "body": "Більшості вже повернули електропостачання. Наразі без світла залишаються 8,6 тисячі родин на правому березі міста. Щоб заживити решту осель, енергетикам необхідно відновити пошкоджене ворогом обладнання. Це складний процес, який потребує часу.…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70313",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-24T08:29:02Z",
+   "expires_at": "2026-12-24T20:29:02Z",
+   "auto": true,
+   "en_mt": {
+    "title": "46 thousand consumers were left without light as a result of the Russian attack on the energy infrastructure of Zaporizhzhia.",
+    "body": "Most have already restored power supply. Currently, 8,6 thousand families on the right bank of the city remain without light. To energize the rest of the homes, energy workers need to restore the equipment damaged by the enemy. This is a complex process that requires time….",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-VadymFilashkin-20316",
    "title": "Росія вбиває цивільних!",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "The number of wounded as a result of the enemy attack on the Dnipro district of Zaporizhzhia has increased to two Injured…",
     "body": "Medics provide them with all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70311",
-   "title": "Наразі відомо про одного пораненого – 70-річному чоловіку знадобилась медична допомога.",
-   "body": "",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70311",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-23T20:54:34Z",
-   "expires_at": "2026-12-24T08:54:34Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Currently, one injured person is known - a 70-year-old man needed medical assistance.",
-    "body": "",
     "by": "m2m100"
    }
   },
