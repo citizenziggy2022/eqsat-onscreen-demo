@@ -1,10 +1,23 @@
 {
- "fetched_at": "2026-12-24T04:04:21Z",
- "updated_at": "2026-12-24T03:50:00Z",
+ "fetched_at": "2026-12-24T04:10:51Z",
+ "updated_at": "2026-12-24T03:55:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [
-  "kherson"
+  "cherkasy",
+  "chernivtsi",
+  "dnipro",
+  "kharkiv",
+  "kherson",
+  "kyivcity",
+  "kyivobl",
+  "lviv",
+  "odesa",
+  "rivne",
+  "ternopil",
+  "vinnytsia",
+  "volyn",
+  "zakarpattia"
  ],
  "regions": {
   "crimea": {
@@ -61,7 +74,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 4,
+     "history": 105
+    }
+   }
   },
   "chernivtsi": {
    "score": 100,
@@ -75,7 +100,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 2,
+     "history": 20
+    }
+   }
   },
   "ivano": {
    "score": 100,
@@ -117,7 +154,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 1,
+     "history": 62
+    }
+   }
   },
   "ternopil": {
    "score": 100,
@@ -131,7 +180,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 0,
+     "history": 21
+    }
+   }
   },
   "zakarpattia": {
    "score": 100,
@@ -145,7 +206,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 2,
+     "history": 32
+    }
+   }
   },
   "volyn": {
    "score": 100,
@@ -159,7 +232,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 0,
+     "history": 30
+    }
+   }
   },
   "cherkasy": {
    "score": 100,
@@ -173,7 +258,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 1,
+     "history": 20
+    }
+   }
   },
   "kirovohrad": {
    "score": 100,
@@ -201,7 +298,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 3,
+     "history": 28
+    }
+   }
   },
   "odesa": {
    "score": 100,
@@ -215,7 +324,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 11,
+     "history": 56
+    }
+   }
   },
   "vinnytsia": {
    "score": 100,
@@ -229,7 +350,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 1,
+     "history": 34
+    }
+   }
   },
   "zhytomyr": {
    "score": 100,
@@ -271,7 +404,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 5,
+     "history": 50
+    }
+   }
   },
   "donetsk": {
    "score": 100,
@@ -299,7 +444,19 @@
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 12,
+     "history": 63
+    }
+   }
   },
   "luhansk": {
    "score": 100,
@@ -351,11 +508,23 @@
      "score": 90
     },
     "bgp": {
-     "ratio": 0.9938,
+     "ratio": 0.9937,
      "score": 100
     }
    },
-   "level": "normal"
+   "level": "critical",
+   "since": 1798082460,
+   "critical_sources": [
+    "merit-nt"
+   ],
+   "alerts": {
+    "merit-nt": {
+     "level": "critical",
+     "time": 1798082460,
+     "value": 9,
+     "history": 52
+    }
+   }
   },
   "kherson": {
    "score": 100,
