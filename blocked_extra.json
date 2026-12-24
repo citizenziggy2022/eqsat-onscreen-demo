@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:13:05+00:00",
+ "generated": "2026-12-24T08:14:04+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -40,16 +40,16 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 18.2
+   "seconds": 18.4
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
    "endpoint": "https://antifilter.download/list/domains.lst",
-   "updated": "2026-12-24T03:44:45+00:00",
-   "total_domains": 1957328,
+   "updated": "2026-12-24T07:45:23+00:00",
+   "total_domains": 1962057,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 15.9
+   "seconds": 16.1
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
@@ -428,7 +428,7 @@
    "status": "listed",
    "last_seen": "2026-12-24",
    "category": "news",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -1483,18 +1483,6 @@
    "well_known": false
   },
   {
-   "domain": "severreal.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-23",
-   "rate": 0.81,
-   "measurements": 672,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "startmail.com",
    "country": "BY",
    "source": "censoredplanet",
@@ -1815,6 +1803,18 @@
    "rate": 0.81,
    "measurements": 705,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "severreal.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-23",
+   "rate": 0.81,
+   "measurements": 672,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   }
