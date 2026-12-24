@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T16:55:15Z",
- "checked_at": "2026-12-24T16:55:15Z",
+ "updated": "2026-12-24T16:58:30Z",
+ "checked_at": "2026-12-24T16:58:30Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -18,11 +18,15 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Мамалига → MD: 17 вант. · 1 год"
+   "note": "Порубне → RO: 4 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
    "note": "Орлівка → RO: 432 вант. · 3 д 18 год"
+  },
+  "vinnytsia": {
+   "status": "ok",
+   "note": "Могилів-Подільський → MD: 10 вант. · 0 год"
   }
  },
  "queue": [
@@ -59,7 +63,7 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "lviv",
@@ -87,7 +91,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "volyn",
@@ -177,6 +181,13 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
+   "hours": 0.1,
+   "trucks": 4
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
    "hours": 0.0,
    "trucks": 0
   },
@@ -195,11 +206,11 @@
    "trucks": 0
   },
   {
-   "oblast": "chernivtsi",
-   "name": "Мамалига",
+   "oblast": "vinnytsia",
+   "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 1.1,
-   "trucks": 17
+   "hours": 0.0,
+   "trucks": 10
   },
   {
    "oblast": "odesa",
@@ -255,7 +266,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 0
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
