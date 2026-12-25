@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T07:34:05Z",
- "checked_at": "2026-12-25T07:34:05Z",
+ "updated": "2026-12-25T07:37:12Z",
+ "checked_at": "2026-12-25T07:37:12Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,19 +14,19 @@
   },
   "zakarpattia": {
    "status": "ok",
-   "note": "Дякове → RO: 1 вант. · 0 год"
+   "note": "Дякове → RO: 0 вант. · 0 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 4 вант. · 0 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "outage",
-   "note": "Орлівка → RO: 400 вант. · 3 д 11 год"
+   "note": "Орлівка → RO: 397 вант. · 3 д 11 год"
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
@@ -140,14 +140,14 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 1
   },
   {
    "oblast": "zakarpattia",
    "name": "Дякове",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 0
   },
   {
    "oblast": "chernivtsi",
@@ -168,21 +168,21 @@
    "name": "Орлівка",
    "to": "RO",
    "hours": 83,
-   "trucks": 400
-  },
-  {
-   "oblast": "chernivtsi",
-   "name": "Порубне",
-   "to": "RO",
-   "hours": 0.1,
-   "trucks": 4
+   "trucks": 397
   },
   {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 3
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Порубне",
+   "to": "RO",
+   "hours": 0.0,
+   "trucks": 2
   },
   {
    "oblast": "chernivtsi",
@@ -209,8 +209,8 @@
    "oblast": "vinnytsia",
    "name": "Могилів-Подільський",
    "to": "MD",
-   "hours": 0.3,
-   "trucks": 1
+   "hours": 0.0,
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -244,7 +244,7 @@
    "oblast": "odesa",
    "name": "Старокозаче",
    "to": "MD",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 2
   },
   {
@@ -294,7 +294,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 0.0,
-   "trucks": 7
+   "trucks": 8
   }
  ]
 }
