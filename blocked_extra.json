@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:49:59+00:00",
+ "generated": "2026-12-25T18:51:48+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 18.3
+   "seconds": 17.9
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -55,7 +55,7 @@
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 151,
-  "new_vs_ooni": 95,
+  "new_vs_ooni": 94,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 27,
@@ -184,7 +184,7 @@
    "status": "listed",
    "last_seen": "2026-12-24",
    "category": "news",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -626,7 +626,7 @@
    "also": [
     "rkn"
    ],
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -668,7 +668,7 @@
    "status": "listed",
    "last_seen": "2026-12-24",
    "category": "vpn",
-   "new_vs_ooni": false,
+   "new_vs_ooni": true,
    "well_known": true
   },
   {
@@ -1075,6 +1075,18 @@
    "well_known": false
   },
   {
+   "domain": "cyberghostvpn.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-23",
+   "rate": 0.83,
+   "measurements": 700,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "matrix-client.matrix.org",
    "country": "RU",
    "source": "censoredplanet",
@@ -1239,18 +1251,6 @@
    "rate": 0.82,
    "measurements": 713,
    "category": "lgbt",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "kavkazr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-23",
-   "rate": 0.82,
-   "measurements": 686,
-   "category": "news",
    "new_vs_ooni": true,
    "well_known": false
   },
@@ -1555,18 +1555,6 @@
    "well_known": false
   },
   {
-   "domain": "cyberghostvpn.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-23",
-   "rate": 0.83,
-   "measurements": 700,
-   "category": "anon",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
    "domain": "external.xx.fbcdn.net",
    "country": "RU",
    "source": "censoredplanet",
@@ -1694,6 +1682,18 @@
    "last_seen": "2026-12-23",
    "rate": 0.82,
    "measurements": 687,
+   "category": "news",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "kavkazr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-23",
+   "rate": 0.82,
+   "measurements": 686,
    "category": "news",
    "new_vs_ooni": false,
    "well_known": false
