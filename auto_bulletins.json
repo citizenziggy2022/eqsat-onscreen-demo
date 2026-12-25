@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-25T01:54:42Z",
+ "generated_at": "2026-12-25T01:59:00Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 3, showing 1"
+   "status": "ok: kept 0 / dropped 3, showing 0"
   },
   {
    "name": "Херсонська ОВА",
@@ -91,24 +91,6 @@
    "en_mt": {
     "title": "Today from 16:00 to 19:00 we plan to gradually restore centralized power supply in Osypenko…",
     "body": "For this it is necessary to temporarily disconnect the light in the right-bank part of the Dnipro district of Zaporizhzhia and the right-bank part of the Zaporizhzhia…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83907",
-   "title": "Наша Донеччина тримається!",
-   "body": "І поки там залишаються люди, поки хтось кличе на допомогу, поки за розбитими стінами ще б’ються серця, рятувальники не залишають свій край. Російські війська день за днем стирають з лиця землі міста й села, перетворюють на руїни будинки, у яких ще вчора…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83907",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-24T13:58:44Z",
-   "expires_at": "2026-12-25T01:58:44Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Our Donbass is holding on!",
-    "body": "And as long as there are people left there, as long as someone is calling for help, as long as behind the broken walls hearts are still beating, rescuers do not leave their land. Russian troops day after day erase from the face of the earth cities and villages, turn into ruins houses in which only yesterday…",
     "by": "m2m100"
    }
   }
