@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-25T15:09:28Z",
+ "generated_at": "2026-12-25T15:31:18Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83960",
+   "title": "Федеральне агентство технічної допомоги Німеччини (THW) системно підтримує ДСНС України.",
+   "body": "Від німецьких партнерів українські рятувальники вже отримали понад тисячу одиниць спеціалізованої техніки та обладнання - від потужних екскаваторів і пожежних підіймачів до вантажівок, навантажувачів і генераторів. Ця техніка щодня допомагає ліквідовувати…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83960",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-25T15:30:01Z",
+   "expires_at": "2026-12-26T03:30:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The Federal Agency for Technical Relief of Germany (THW) systematically supports the SES of Ukraine.",
+    "body": "From German partners, Ukrainian rescuers have already received over a thousand units of specialized equipment and machinery - from powerful excavators and fire lifts to trucks, loaders and generators. This equipment helps daily to liquidate…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74190",
    "title": "Опівночі на Різдво російські терористи атакували безпілотником типу «Молнія» багатоповерхівку у Центральному…",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Approximately at 13:00 Russian occupiers attacked a car with a drone near Komyshany.",
     "body": "A 75-year-old man was injured. He sustained a blast injury and facial wounds. The victim was hospitalized.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83940",
-   "title": "у різдвяну ніч російські війська атакували багатоповерхівку, врятовано 2 людей В одному з районів міста…",
-   "body": "Під час ліквідації…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83940",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-25T11:01:04Z",
-   "expires_at": "2026-12-25T23:01:04Z",
-   "auto": true,
-   "en_mt": {
-    "title": "on Christmas night Russian troops attacked an apartment building, 2 people were rescued in one of the city's districts…",
-    "body": "During the elimination…",
     "by": "m2m100"
    }
   },
