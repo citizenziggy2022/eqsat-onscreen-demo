@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-25T17:31:24Z",
+ "generated_at": "2026-12-25T17:56:38Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -24,7 +24,7 @@
    "name": "Донецька ОВА",
    "url": "https://t.me/s/VadymFilashkin",
    "verified": "channel of the OVA head (dn.gov.ua/persons/vadim-filashkin), links to dn.gov.ua",
-   "status": "ok: kept 2 / dropped 4, showing 2"
+   "status": "ok: kept 1 / dropped 4, showing 1"
   },
   {
    "name": "Луганська ОВА",
@@ -145,24 +145,6 @@
    "en_mt": {
     "title": "34-year-old Oleg Liskun received a fatal injury in Mariupol during the full-scale invasion.",
     "body": "He was hit by shrapnel from a shell when the Cheremushki microdistrict was shelled. The man was still able to be taken to the hospital, but on 9 March 2022, he died after surgery. Oleg was from Donetsk region. He was born in Mariupol on 17 August 1987, grew up there and…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-VadymFilashkin-20324",
-   "title": "Росія вбиває цивільних!",
-   "body": "За 24 грудня росіяни вбили 2 жителів Донеччини: у Слов'янську та Малотаранівці. Ще 6 людей в області за добу отримали поранення. Загальна кількість жертв росіян на Донеччині подана без урахування Маріуполя та Волновахи. __ Russia kills civilians! On 24…",
-   "source": "Донецька ОВА",
-   "source_url": "https://t.me/VadymFilashkin/20324",
-   "region": "Донеччина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-25T05:56:15Z",
-   "expires_at": "2026-12-25T17:56:15Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russia is killing civilians!",
-    "body": "On 24 December Russians killed 2 residents of Donetchyna: in Slovyansk and Malotaranivka. Another 6 people in the region received injuries per day. The total number of Russian victims in Donetchyna is given without taking into account Mariupol and Volnovakha.",
     "by": "m2m100"
    }
   }
