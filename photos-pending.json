@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T02:46:12Z",
+ "fetched_at": "2026-12-25T02:55:42Z",
  "every_s": 600,
  "note": "Conflict photo candidates, NOT on air. Fetched by scripts/fetch_conflict_photos.py in the live-runner every 10 min. An item goes on air only when the Editor's Approve moves it to photos-conflict.json.",
  "check": "none in the runner (no vision model): nothing is approved automatically",
@@ -793,6 +793,12 @@
  "fetch_rejects": [
   {
    "source": "commons",
+   "title": "File:Destructions in Nizhyn after Russian attack, 2026-11-27 (02).jpg",
+   "reason": "taken 2026-11-27, older than 7 days",
+   "stage": "fetch"
+  },
+  {
+   "source": "commons",
    "title": "File:Destructions in Dymer after Russian attack, 2026-11-22 (91).jpg",
    "reason": "taken 2026-11-09, older than 7 days",
    "stage": "fetch"
@@ -1194,12 +1200,6 @@
    "stage": "fetch"
   },
   {
-   "source": "commons",
-   "title": "File:Destructions on Dnipro Railway Station after Russian attack, 2026-10-29 (04).webp",
-   "reason": "taken 2026-10-29, older than 7 days",
-   "stage": "fetch"
-  },
-  {
    "source": "undp",
    "title": "https://www.flickr.com/photos/undpukraine/55722966295/",
    "reason": "too small (1024 px < 1280)",
@@ -1273,5 +1273,5 @@
   }
  ],
  "promotion_notes": [],
- "took_s": 3.1
+ "took_s": 3.9
 }
