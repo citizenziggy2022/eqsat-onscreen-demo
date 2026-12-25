@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-25T12:00:02Z",
+ "generated_at": "2026-12-25T12:11:55Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 6, showing 1"
+   "status": "ok: kept 2 / dropped 6, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74185",
+   "title": "Орієнтовно о 13:00 російські окупанти атакували дроном автівку неподалік Комишан",
+   "body": "Постраждав 75-річний чоловік. Він дістав вибухову травму та поранення обличчя. Потерпілого шпиталізували.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74185",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-25T12:10:28Z",
+   "expires_at": "2026-12-26T00:10:28Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 13:00 Russian occupiers attacked a car with a drone near Komyshany",
+    "body": "A 75-year-old man was injured. He sustained a blast injury and facial wounds. The victim was hospitalized.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83940",
    "title": "у різдвяну ніч російські війська атакували багатоповерхівку, врятовано 2 людей В одному з районів міста…",
