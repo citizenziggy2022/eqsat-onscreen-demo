@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T07:45:45Z",
+ "generated_at": "2026-12-26T07:54:20Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70365",
+   "title": "Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя Через влучання зайнялась пожежа від 7 по 9 поверх.",
+   "body": "Попередньо, у квартирах можуть бути заблоковані люди.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70365",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T07:52:34Z",
+   "expires_at": "2026-12-26T19:52:34Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy struck a 9-storey building in the Khortytskyi district of Zaporizhzhia. A fire broke out from the 7th to the 9th floor due to the hit.",
+    "body": "Previously, people may be blocked in the apartments.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83971",
    "title": "росія атакувала цивільну інфраструктуру",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "one person was killed, thirteen more were injured as a result of the night Russian attack",
     "body": "Against the night of December 26, the enemy again attacked the capital. In the Dniprovskyi district, as a result of a hit on the roadway, nearby high-rise buildings and an educational institution were damaged. Unfortunately, one person died from their injuries, and thirteen people…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70363",
-   "title": "78-річна жінка загинула, ще двоє чоловіків віком 48 та 88 років поранені внаслідок російської атаки на…",
-   "body": "FPV-дрон влучив в автомобіль у селі Таврійське. Щирі співчуття рідним загиблої.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70363",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-25T21:10:12Z",
-   "expires_at": "2026-12-26T09:10:12Z",
-   "auto": true,
-   "en_mt": {
-    "title": "A 78-year-old woman was killed, two more men aged 48 and 88 years were injured as a result of the Russian attack on…",
-    "body": "FPV drone hit a car in the village of Tavriyske. Sincere condolences to the relatives of the deceased.",
     "by": "m2m100"
    }
   }
