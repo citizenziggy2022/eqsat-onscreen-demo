@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:21:16+00:00",
+ "generated": "2026-12-26T07:22:31+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -20,8 +20,8 @@
    "totals": {
     "RU": {
      "confirmed": 2,
-     "likely": 76,
-     "measured": 830
+     "likely": 77,
+     "measured": 829
     },
     "UA": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 20.1
+   "seconds": 20.7
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -54,12 +54,12 @@
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 150,
+  "items": 151,
   "new_vs_ooni": 96,
   "by_source_country": {
    "rkn/RU": 45,
    "censoredplanet/BY": 27,
-   "censoredplanet/RU": 78
+   "censoredplanet/RU": 79
   }
  },
  "items": [
@@ -611,7 +611,7 @@
    "status": "listed",
    "last_seen": "2026-12-26",
    "category": "rights",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -1466,6 +1466,18 @@
    "last_seen": "2026-12-23",
    "rate": 0.82,
    "measurements": 676,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "lemonde.fr",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-23",
+   "rate": 0.81,
+   "measurements": 671,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
