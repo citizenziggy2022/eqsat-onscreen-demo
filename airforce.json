@@ -2,7 +2,7 @@
  "note": "Air Force of Ukraine public threat warnings (t.me/s/kpszsu), word for word. The screen shows posts under 15 min old as a red line in the live news crawl. Written by scripts/fetch_airforce.py.",
  "source": "Повітряні Сили ЗС України",
  "source_url": "https://t.me/s/kpszsu",
- "status": "ok",
+ "status": "failed (HTTP 502, backing off 60 s), kept 7",
  "posts": [
   {
    "id": "kpszsu/107783",
@@ -47,11 +47,6 @@
    "url": "https://t.me/kpszsu/107776"
   }
  ],
- "dropped": [
-  {
-   "url": "https://t.me/kpszsu/107782",
-   "reason": "not a threat warning"
-  }
- ],
- "generated_at": "2026-12-26T20:38:55Z"
+ "dropped": [],
+ "generated_at": "2026-12-26T20:40:21Z"
 }
