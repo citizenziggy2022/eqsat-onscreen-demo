@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T06:33:19Z",
+ "generated_at": "2026-12-26T06:56:10Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 0 / dropped 0, showing 0"
+   "status": "ok: kept 1 / dropped 0, showing 1"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83961",
+   "title": "одна людина загинула, ще тринадцять осіб постраждали внаслідок нічної російської атаки",
+   "body": "Проти ночі 26 грудня ворог знову атакував столицю. У Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. На жаль, від отриманих травм одна людина загинула, ще тринадцять осіб…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83961",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T06:55:30Z",
+   "expires_at": "2026-12-26T18:55:30Z",
+   "auto": true,
+   "en_mt": {
+    "title": "one person was killed, thirteen more people were injured as a result of the night Russian attack",
+    "body": "Against the night of December 26, the enemy again attacked the capital. In the Dniprovskyi district, as a result of a hit on the roadway, nearby high-rise buildings and an educational institution were damaged. Unfortunately, one person died from their injuries, and thirteen people…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70363",
    "title": "78-річна жінка загинула, ще двоє чоловіків віком 48 та 88 років поранені внаслідок російської атаки на…",
