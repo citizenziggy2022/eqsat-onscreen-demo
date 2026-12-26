@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:36:46+00:00",
+ "generated": "2026-12-26T23:37:46+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -20,13 +20,13 @@
    "totals": {
     "RU": {
      "confirmed": 2,
-     "likely": 74,
-     "measured": 829
+     "likely": 77,
+     "measured": 839
     },
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 839
+     "measured": 829
     },
     "BY": {
      "confirmed": 20,
@@ -54,12 +54,12 @@
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 151,
-  "new_vs_ooni": 98,
+  "items": 153,
+  "new_vs_ooni": 101,
   "by_source_country": {
-   "rkn/RU": 46,
+   "rkn/RU": 45,
    "censoredplanet/BY": 29,
-   "censoredplanet/RU": 76
+   "censoredplanet/RU": 79
   }
  },
  "items": [
@@ -409,10 +409,15 @@
   {
    "domain": "voanews.com",
    "country": "RU",
-   "source": "rkn",
-   "status": "listed",
-   "last_seen": "2026-12-26",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-25",
+   "rate": 0.84,
+   "measurements": 1033,
    "category": "news",
+   "also": [
+    "rkn"
+   ],
    "new_vs_ooni": false,
    "well_known": true
   },
@@ -1154,6 +1159,18 @@
    "well_known": false
   },
   {
+   "domain": "kavkazr.com",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-25",
+   "rate": 0.84,
+   "measurements": 1049,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "matrix-client.matrix.org",
    "country": "RU",
    "source": "censoredplanet",
@@ -1430,6 +1447,30 @@
    "well_known": false
   },
   {
+   "domain": "votvot.tv",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-25",
+   "rate": 0.84,
+   "measurements": 1033,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
+   "domain": "vpngate.net",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-25",
+   "rate": 0.84,
+   "measurements": 1031,
+   "category": "anon",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "whatsapp.com",
    "country": "RU",
    "source": "censoredplanet",
@@ -1702,18 +1743,6 @@
    "rate": 0.84,
    "measurements": 1086,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "kavkazr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-25",
-   "rate": 0.84,
-   "measurements": 1049,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
