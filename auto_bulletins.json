@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T14:42:30Z",
+ "generated_at": "2026-12-26T14:43:30Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 2, showing 2"
+   "status": "ok: kept 6 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84030",
+   "title": "внаслідок російської атаки загорілися вантажівки на території підприємства",
+   "body": "Рятувальники оперативно ліквідували пожежу. Інформація про постраждалих не надходила.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84030",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T14:42:00Z",
+   "expires_at": "2026-12-27T02:42:00Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian attack, trucks caught fire on the territory of the enterprise",
+    "body": "Rescuers promptly extinguished the fire. Information about the victims was not received.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84015",
    "title": "під час ліквідації пожежі після атаки російського FPV-дрона рятувальники врятували 2 людини!",
    "body": "Дрон влучив у багатоповерхівку, загорілися квартири та балкони на восьмому і дев’ятому поверхах. Попри загрозу повторних російських атак, рятувальники ліквідували пожежу. Із задимлених квартир вони врятували чоловіка та жінку.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "during the elimination of the fire after the attack of the Russian FPV drone rescuers saved 2 people!",
     "body": "A drone hit a high-rise building, apartments and balconies on the eighth and ninth floors caught fire. Despite the threat of repeated Russian attacks, rescuers extinguished the fire. From the smoke-filled apartments, they rescued a man and a woman.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84014",
-   "title": "Головні події тижня",
-   "body": "18.12 – 25.12.2026 Київ: 2 людей загинули, 18 постраждали внаслідок російської атаки Запоріжжя: 13 людей, з них 2 дитини, травмовані внаслідок ворожої атаки БпЛА Вінниччина: внаслідок російської атаки загинув 16-річний підліток, ще 18 людей травмовано…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84014",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T12:18:27Z",
-   "expires_at": "2026-12-27T00:18:27Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Main events of the week",
-    "body": "18.12 – 25.12.2026 Kyiv: 2 people died, 18 were injured as a result of the Russian attack Zaporizhzhia: 13 people, including 2 children, were injured as a result of the enemy drone attack Vinnytsia region: a 16-year-old teenager died as a result of the Russian attack, another 18 people were injured…",
     "by": "m2m100"
    }
   },
