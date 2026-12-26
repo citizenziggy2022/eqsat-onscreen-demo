@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T19:28:32Z",
+ "generated_at": "2026-12-26T19:45:04Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 7 / dropped 1, showing 2"
+   "status": "ok: kept 8 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84067",
+   "title": "Для допомоги Запоріжжю ДСНС залучає додаткові сили та засоби — зокрема, у місті вже працює 3 медичні…",
+   "body": "Саме завдяки оперативності медиків ДСНС вдалося врятувати жінку під час ранкової атаки 26 грудня. Тоді внаслідок обстрілу в житловій дев’ятиповерхівці спалахнула пожежа. Бійці ДСНС винесли постраждалу із задимленого 9-го поверху. Безпосередньо на місці події…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84067",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T19:43:35Z",
+   "expires_at": "2026-12-27T07:43:35Z",
+   "auto": true,
+   "en_mt": {
+    "title": "For assistance to Zaporizhzhia, the SES is involving additional forces and means — in particular, 3 medical…",
+    "body": "It was thanks to the promptness of the medics of the DSNs that it was possible to save a woman during the morning attack on December 26. Then, as a result of the shelling, a fire broke out in a residential nine-story building. DSNs fighters carried the victim out of the smoke-filled 9th floor. Directly at the scene of the incident…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84061",
    "title": "внаслідок російської атаки постраждала 1 людина",
    "body": "Загорівся вантажний автомобіль, рятувальники оперативно ліквідували займання. Також пошкоджено дорожнє полотно, житлові будинки та будівлю приватного підприємства. Медики надали постраждалій допомогу на місці.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of the Russian attack 1 person was injured",
     "body": "A freight truck caught fire, rescuers promptly extinguished the flames. The road surface, residential buildings and a private enterprise building were also damaged. Medics provided assistance to the victim on the spot.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84051",
-   "title": "внаслідок російської атаки постраждали 2 людини",
-   "body": "▪На одній із локацій пошкоджено дорожнє покриття та лінію електропередачі. ▪На іншій виникла пожежа складської будівлі. Рятувальники евакуювали 2 людини та ліквідували пожежу. Піротехніки ДСНС обстежили територію на наявність вибухонебезпечних предметів.",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84051",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T18:01:03Z",
-   "expires_at": "2026-12-27T06:01:03Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the Russian attack 2 people were injured",
-    "body": "▪At one of the locations the road surface and power line were damaged. ▪At another a fire broke out in a storage building. Rescuers evacuated 2 people and extinguished the fire. Pyrotechnicians of the SES inspected the territory for explosive objects.",
     "by": "m2m100"
    }
   },
