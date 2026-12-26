@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T10:34:41Z",
+ "generated_at": "2026-12-26T10:57:43Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 3, showing 2"
+   "status": "ok: kept 3 / dropped 3, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70383",
+   "title": "Кількість поранених від російської атаки на Хортицький район Запоріжжя збільшилась до 6 людей – серед яких 3…",
+   "body": "Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70383",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T10:57:21Z",
+   "expires_at": "2026-12-26T22:57:21Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of wounded from the Russian attack on the Khortytskyi district of Zaporizhzhia has increased to 6 people – among them 3…",
+    "body": "Medics provide all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83990",
    "title": "внаслідок російського удару по багатоповерхівці загинула 1 людина, ще 4 травмовані",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "The enemy struck a 9-storey building in the Khortytskyi district of Zaporizhzhia. A fire broke out from the 7th to the 9th floor due to the hit.",
     "body": "Previously, people may be blocked in the apartments.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70364",
-   "title": "Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя",
-   "body": "Через влучання зайнялась пожежа від 7 по 9 поверх. Попередньо, у квартирах можуть бути заблоковані люди.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70364",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T07:28:15Z",
-   "expires_at": "2026-12-26T19:28:15Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy struck a 9-storey building in the Khortytskyi district of Zaporizhzhia",
-    "body": "A fire broke out from the 7th to the 9th floor due to the hit. Preliminarily, people may be blocked in the apartments.",
     "by": "m2m100"
    }
   },
