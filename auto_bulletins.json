@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-26T09:46:59Z",
+ "generated_at": "2026-12-26T10:03:27Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 1, showing 2"
+   "status": "ok: kept 2 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-83990",
+   "title": "внаслідок російського удару по багатоповерхівці загинула 1 людина, ще 4 травмовані",
+   "body": "Підрозділи ДСНС врятували 2 людини. Жінку, яку рятувальники винесли з небезпечної зони, реанімував медичний розрахунок приданих сил ДСНС. Пошкоджено дев’ятиповерхівку, загорілися дві квартири на восьмому та дев’ятому поверхах. Кількість постраждалих…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/83990",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-26T10:03:21Z",
+   "expires_at": "2026-12-26T22:03:21Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian strike on a high-rise building 1 person was killed, 4 more were injured",
+    "body": "Units of the DSNS rescued 2 people. A woman, whom rescuers carried out of the dangerous zone, was resuscitated by the medical team of the DSNS attached forces. A nine-story building was damaged, two apartments on the eighth and ninth floors caught fire. The number of victims…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-83981",
    "title": "російський дрон частково зруйнував багатоповерхівку, травмовано 1 людину",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The enemy struck a 9-storey building in the Khortytskyi district of Zaporizhzhia. A fire broke out from the 7th to the 9th floor due to the hit.",
     "body": "Previously, people may be blocked in the apartments.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-83971",
-   "title": "росія атакувала цивільну інфраструктуру",
-   "body": "Унаслідок ворожої атаки у Білгород-Дністровському пошкоджено приватний житловий будинок з подальшим загорянням даху. Вогнеборці оперативно ліквідували пожежу. За попередньою інформацією, постраждалих немає. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/83971",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T07:31:00Z",
-   "expires_at": "2026-12-26T19:31:00Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russia attacked civilian infrastructure",
-    "body": "As a result of the enemy attack in Bilhorod-Dnistrovskyi, a private residential house was damaged with subsequent ignition of the roof. Firefighters quickly extinguished the fire. According to preliminary information, there are no casualties. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
