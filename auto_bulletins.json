@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T15:12:45Z",
+ "generated_at": "2026-12-27T15:29:27Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -36,10 +36,28 @@
    "name": "Харківська ОВА",
    "url": "https://t.me/s/kharkivoda",
    "verified": "linked from kharkivoda.gov.ua",
-   "status": "ok: kept 0 / dropped 1, showing 0"
+   "status": "ok: kept 1 / dropped 1, showing 1"
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-kharkivoda-34158",
+   "title": "Олег Синєгубов і Міністр у справах громад, територій та ВПО України Віталій Безгін відвідали Лозівський…",
+   "body": "«Із моменту відкриття у 2025 році послугами центру скористалися майже 74 тисячі людей. Серед них — понад 4 тисячі маломобільних осіб та 9 тисяч дітей. Цього року центр прийняв понад 56 тисяч людей. Для тих, хто виїхав з-під обстрілів, це перша безпечна…",
+   "source": "Харківська ОВА",
+   "source_url": "https://t.me/kharkivoda/34158",
+   "region": "Харківщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-27T15:28:54Z",
+   "expires_at": "2026-12-28T03:28:54Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Oleh Syniehubov and Minister for Communities, Territories and IDPs of Ukraine Vitaliy Bezgin visited Lozivskyi…",
+    "body": "From the moment of opening in 2025, the centre's services were used by almost 74 thousand people, among them - more than 4 thousand low-mobility individuals and 9 thousand children. This year the centre has received more than 56 thousand people. For those who left from under the shelling, this is the first safe…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84121",
    "title": "внаслідок російського обстрілу загинула людина, ще троє травмовані Під ударом опинився п’ятиповерховий…",
