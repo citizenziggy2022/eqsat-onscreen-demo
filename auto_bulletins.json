@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T10:15:49Z",
+ "generated_at": "2026-12-27T10:40:00Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84102",
+   "title": "внаслідок російського обстрілу загинула людина, ще троє травмовані",
+   "body": "Під ударом опинився п’ятиповерховий житловий будинок — частково зруйновано верхні поверхи, виникла пожежа. Також зруйновано приватний житловий будинок і пошкоджено сусідні оселі. Наразі відомо про одну загиблу людину та трьох травмованих. Рятувальники…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84102",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-27T10:38:58Z",
+   "expires_at": "2026-12-27T22:38:58Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of Russian shelling one person was killed, three more were injured",
+    "body": "A five-story residential building was hit — the upper floors were partially destroyed, a fire broke out. A private residential house was also destroyed and neighboring homes were damaged. Currently, one person is known to have died and three were injured. Rescuers…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84096",
    "title": "внаслідок нічної атаки пошкоджено цивільне підприємство",
    "body": "Уночі російські війська атакували Чернівецьку область. Внаслідок удару на території цивільного підприємства виникла пожежа площею близько 120 кв. м. Вогонь знищив кілька вантажних автомобілів, інші зазнали значних пошкоджень. Рятувальники оперативно…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "More than 50 thousand consumers were left without electricity as a result of the Russian attack.",
     "body": "The Khortytsky district of Zaporizhzhia and part of the Zaporizhzhia district have been de-energized. Energy workers are doing everything possible to restore light to homes as widely as possible. They work when it is allowed…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84089",
-   "title": "внаслідок нічної атаки росіян виникли пожежі на складських об’єктах та автостоянці",
-   "body": "На одному зі складів молочної продукції вогнеборці ліквідували масштабну пожежу на площі 900 кв. м. Також пошкоджено вантажний автомобіль та ще одну складську будівлю поруч. ▪ В Одеському районі частково зруйновано порожнє складське приміщення, де також…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84089",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-27T08:36:36Z",
-   "expires_at": "2026-12-27T20:36:36Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the nighttime attack by Russians fires broke out at warehouse facilities and a car parking lot",
-    "body": "On one of the dairy product warehouses firefighters liquidated a large-scale fire on an area of 900 sq. m. Also a cargo vehicle and another warehouse building nearby were damaged. ▪ In the Odeskyi district a vacant warehouse premises was partially destroyed, where also…",
     "by": "m2m100"
    }
   },
