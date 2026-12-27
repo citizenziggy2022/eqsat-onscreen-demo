@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T09:22:16Z",
+ "generated_at": "2026-12-27T09:25:26Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70401",
+   "title": "Понад 50 тисяч споживачів залишилися без електропостачання внаслідок російської атаки.",
+   "body": "Знеструмлено Хортицький район Запоріжжя та частково Запорізький район. Енергетики роблять усе можливе, аби якнайширше повернути світло в домівки. Працюють, коли дозволяє…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70401",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-27T09:24:17Z",
+   "expires_at": "2026-12-27T21:24:17Z",
+   "auto": true,
+   "en_mt": {
+    "title": "More than 50 thousand consumers were left without electricity as a result of the Russian attack.",
+    "body": "The Khortytsky district of Zaporizhzhia and part of the Zaporizhzhia district have been de-energized. Energy workers are doing everything possible to restore light to homes as widely as possible. They work when it is allowed…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84089",
    "title": "внаслідок нічної атаки росіян виникли пожежі на складських об’єктах та автостоянці",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "A 48-year-old woman was injured as a result of an enemy attack on Zaporizhzhia.",
     "body": "She is being provided with the necessary medical assistance. Also, two more locations of enemy hits have been recorded. The glazing of buildings was damaged, fires broke out at the sites.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70399",
-   "title": "Понад 50 тисяч споживачів залишилися без електропостачання внаслідок російської атаки",
-   "body": "Знеструмлено Хортицький район Запоріжжя та частково Запорізький район. Енергетики роблять усе можливе, аби якнайширше повернути світло в домівки. Працюють, коли дозволяє безпекова ситуація.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70399",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T21:44:43Z",
-   "expires_at": "2026-12-27T09:44:43Z",
-   "auto": true,
-   "en_mt": {
-    "title": "More than 50 thousand consumers were left without electricity as a result of the Russian attack",
-    "body": "The Khortytsky district of Zaporizhzhia and part of the Zaporizhzhia district have been de-energized. Energy workers are doing everything possible to restore the light in homes as widely as possible, working when the security situation permits.",
     "by": "m2m100"
    }
   }
