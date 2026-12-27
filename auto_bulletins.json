@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T05:25:52Z",
+ "generated_at": "2026-12-27T05:40:10Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 12, showing 1"
+   "status": "ok: kept 0 / dropped 12, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -109,24 +109,6 @@
    "en_mt": {
     "title": "as a result of the Russian attack 1 person was injured",
     "body": "A freight truck caught fire, rescuers promptly extinguished the flames. The road surface, residential buildings and a private enterprise building were also damaged. Medics provided assistance to the victim on the spot.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-74218",
-   "title": "До медиків по допомогу звернулась 50-річна жінка, яка сьогодні вранці потрапила під удар російського БпЛА у…",
-   "body": "У неї діагностували вибухову травму та ушкодження голови. Потерпіла лікуватиметься амбулаторно.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74218",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-26T17:40:04Z",
-   "expires_at": "2026-12-27T05:40:04Z",
-   "auto": true,
-   "en_mt": {
-    "title": "To medics for help appealed a 50-year-old woman who this morning came under attack by a Russian UAV in…",
-    "body": "She was diagnosed with a blast injury and a head injury. The victim will be treated on an outpatient basis.",
     "by": "m2m100"
    }
   }
