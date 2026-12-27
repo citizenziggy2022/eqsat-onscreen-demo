@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T11:30:59Z",
+ "generated_at": "2026-12-27T11:46:41Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 4 / dropped 1, showing 2"
+   "status": "ok: kept 5 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84105",
+   "title": "внаслідок російської атаки пошкоджено приватні будинки",
+   "body": "В Одеському районі внаслідок ворожого удару пошкоджено приватні житлові будинки. В одному з них виникла пожежа. Гасіння ускладнювалося повторними сигналами повітряної тривоги. За попередньою інформацією, загиблих і постраждалих немає.",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84105",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-27T11:45:29Z",
+   "expires_at": "2026-12-27T23:45:29Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the Russian attack, private houses were damaged",
+    "body": "In the Odessa district, as a result of the enemy strike, private residential buildings were damaged. A fire broke out in one of them. Extinguishing was complicated by repeated air raid signals. According to preliminary information, there are no dead or injured.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84102",
    "title": "внаслідок російського обстрілу загинула людина, ще троє травмовані",
    "body": "Під ударом опинився п’ятиповерховий житловий будинок — частково зруйновано верхні поверхи, виникла пожежа. Також зруйновано приватний житловий будинок і пошкоджено сусідні оселі. Наразі відомо про одну загиблу людину та трьох травмованих. Рятувальники…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "as a result of Russian shelling one person was killed, three more were injured",
     "body": "A five-story residential building was hit — the upper floors were partially destroyed, a fire broke out. A private residential house was also destroyed and neighboring homes were damaged. Currently, one person is known to have died and three were injured. Rescuers…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84096",
-   "title": "внаслідок нічної атаки пошкоджено цивільне підприємство",
-   "body": "Уночі російські війська атакували Чернівецьку область. Внаслідок удару на території цивільного підприємства виникла пожежа площею близько 120 кв. м. Вогонь знищив кілька вантажних автомобілів, інші зазнали значних пошкоджень. Рятувальники оперативно…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84096",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-27T09:49:06Z",
-   "expires_at": "2026-12-27T21:49:06Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the night attack a civilian enterprise was damaged",
-    "body": "At night Russian troops attacked Chernivetska oblast. As a result of the strike, a fire broke out on the territory of a civilian enterprise with an area of about 120 sq. m. The fire destroyed several trucks, others suffered significant damage. Rescuers operated…",
     "by": "m2m100"
    }
   },
