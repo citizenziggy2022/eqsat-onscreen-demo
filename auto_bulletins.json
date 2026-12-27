@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-27T09:45:26Z",
+ "generated_at": "2026-12-27T09:49:40Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84096",
+   "title": "внаслідок нічної атаки пошкоджено цивільне підприємство",
+   "body": "Уночі російські війська атакували Чернівецьку область. Внаслідок удару на території цивільного підприємства виникла пожежа площею близько 120 кв. м. Вогонь знищив кілька вантажних автомобілів, інші зазнали значних пошкоджень. Рятувальники оперативно…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84096",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-27T09:49:06Z",
+   "expires_at": "2026-12-27T21:49:06Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the night attack a civilian enterprise was damaged",
+    "body": "At night Russian troops attacked Chernivetska oblast. As a result of the strike, a fire broke out on the territory of a civilian enterprise with an area of about 120 sq. m. The fire destroyed several trucks, others suffered significant damage. Rescuers operated…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70401",
    "title": "Понад 50 тисяч споживачів залишилися без електропостачання внаслідок російської атаки.",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "The life of Serhii Voloshchuk was taken by Russian shelling of the settlement of New York in Donetsk Oblast.",
     "body": "In the evening of 4 April 2024 the enemy dropped four aerial bombs on this settlement. Along with Serhii, his wife Nataliia was killed, and his mother was injured. Near his home an extremely beautiful couple of civilian residents of New York – Serhii Voloshchuk and his…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84076",
-   "title": "внаслідок російських ударів загинули 3 людини, ще 2 постраждали, серед них — дитина",
-   "body": "▪В Ізюмському районі в селі Новопавлівка дрон влучив у приватне домоволодіння. Зруйновано житловий будинок, виникла пожежа. Загинули 2 людини, ще 2 постраждали, серед них — дитина. ▪У Балаклії Ізюмського району внаслідок влучань безпілотників загорілася…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84076",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-27T06:19:41Z",
-   "expires_at": "2026-12-27T18:19:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of Russian strikes 3 people were killed, 2 more were injured, among them a child",
-    "body": "In the Izium district, in the village of Novopavlivka, a drone hit a private house. A residential building was destroyed, a fire broke out. 2 people died, 2 more were injured, including a child. In Balaklia, Izium district, as a result of drone strikes, a fire broke out…",
     "by": "m2m100"
    }
   },
