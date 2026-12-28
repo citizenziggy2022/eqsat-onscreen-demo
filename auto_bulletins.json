@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T21:31:18Z",
+ "generated_at": "2026-12-28T21:35:30Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 0 / dropped 1, showing 0"
   },
   {
    "name": "Донецька ОВА",
@@ -91,24 +91,6 @@
    "en_mt": {
     "title": "STATE OF THE ENERGY SYSTEM",
     "body": "In most regions of Ukraine, restrictions on electricity consumption are in effect throughout the day: For all categories of consumers, schedules of hourly disconnections will be in effect — from 1 to 3 shifts depending on the region and time of day. For industry — schedules of restrictions…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70422",
-   "title": "Після російських обстрілів енергетики повернули світло понад 82 тисячам споживачів.",
-   "body": "Ще 17 тисяч залишаються без електропостачання. Роботи тривають. Цими вихідними ворог кілька разів атакував енергооб’єкти Запоріжжя та області. Пошкоджені також лінії електропередачі. Без світла залишалися десятки тисяч родин. Найбільше знеструмлення сталося…",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70422",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-28T09:34:41Z",
-   "expires_at": "2026-12-28T21:34:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "After Russian shelling, energy workers restored power to more than 82 thousand consumers.",
-    "body": "Still 17 thousand remain without electricity supply. Work is ongoing. This weekend the enemy attacked energy facilities of Zaporizhzhia and the region several times. Power transmission lines were also damaged. Dozens of thousands of families were left without light. The largest blackout occurred…",
     "by": "m2m100"
    }
   }
