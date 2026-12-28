@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T11:37:57Z",
+ "generated_at": "2026-12-28T11:40:10Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 6, showing 2"
+   "status": "ok: kept 4 / dropped 5, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74288",
+   "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у Дніпровському районі Херсона.",
+   "body": "Постраждав 49-річний чоловік. Він дістав вибухову травму, контузію та забій ноги. Потерпілого доставили до лікарні.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74288",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-28T11:39:44Z",
+   "expires_at": "2026-12-28T23:39:44Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 11:00 Russian occupiers attacked a car with a drone in the Dnipro district of Kherson.",
+    "body": "A 49-year-old man was injured. He sustained a blast injury, a concussion and a bruise to his leg. The victim was taken to hospital.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74286",
    "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у Дніпровському районі Херсона",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "‼ as a result of the rf attack, three people were injured, including a child",
     "body": "An enemy drone hit a two-story residential building in the Yakushynetska community. A fire broke out, several apartments were destroyed. The blast wave damaged neighboring houses and cars. Among the victims are a 15-year-old girl, a 46-year-old woman and a 70-year-old…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-74271",
-   "title": "Центр гуманітарної допомоги Чулаківської СВА у Херсоні отримав чергову партію допомоги",
-   "body": "Продуктові набори для підтримки сімей з лівобережжя Херсонщини надійшли від БФ HumAid на чолі з Тетяною Грибачевою. Така підтримка є вкрай важливою для багатьох родин, які через війну втратили свої домівки. Дякуємо благодійникам за постійну турботу про…",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74271",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-28T08:14:24Z",
-   "expires_at": "2026-12-28T20:14:24Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The Chulakivska SVA humanitarian aid center in Kherson received another batch of aid",
-    "body": "Product sets to support families from the left bank of the Kherson region were received from the HumAid Foundation headed by Tetyana Hrybacheva. Such support is extremely important for many families who lost their homes due to the war. We thank the benefactors for their constant care about…",
     "by": "m2m100"
    }
   },
