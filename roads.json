@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T11:59:27Z",
- "checked_at": "2026-12-28T11:59:27Z",
+ "updated": "2026-12-28T12:02:33Z",
+ "checked_at": "2026-12-28T12:02:33Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "limited",
-   "note": "Угринів → PL: 252 вант. · 2 д 5 год"
+   "note": "Угринів → PL: 251 вант. · 2 д 5 год"
   },
   "volyn": {
-   "status": "limited",
-   "note": "Устилуг → PL: 213 вант. · 2 д 3 год"
+   "status": "outage",
+   "note": "Ягодин → PL: 595 вант. · 3 д 13 год"
   },
   "zakarpattia": {
    "status": "limited",
@@ -26,7 +26,7 @@
   },
   "vinnytsia": {
    "status": "ok",
-   "note": "Могилів-Подільський → MD: 1 вант. · 0 год"
+   "note": "Могилів-Подільський → MD: 2 вант. · 0 год"
   }
  },
  "queue": [
@@ -34,15 +34,15 @@
    "oblast": "lviv",
    "name": "Грушів",
    "to": "PL",
-   "hours": 5,
+   "hours": 4.7,
    "trucks": 25
   },
   {
    "oblast": "lviv",
    "name": "Краківець",
    "to": "PL",
-   "hours": 20.2,
-   "trucks": 160
+   "hours": 20.4,
+   "trucks": 162
   },
   {
    "oblast": "lviv",
@@ -63,7 +63,7 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 28,
-   "trucks": 190
+   "trucks": 191
   },
   {
    "oblast": "lviv",
@@ -76,7 +76,7 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 22.8,
+   "hours": 22.5,
    "trucks": 96
   },
   {
@@ -84,7 +84,7 @@
    "name": "Угринів",
    "to": "PL",
    "hours": 53,
-   "trucks": 252
+   "trucks": 251
   },
   {
    "oblast": "volyn",
@@ -105,7 +105,7 @@
    "name": "Шегині",
    "to": "PL",
    "hours": 51,
-   "trucks": 215
+   "trucks": 216
   },
   {
    "oblast": "volyn",
@@ -118,8 +118,15 @@
    "oblast": "volyn",
    "name": "Ягодин",
    "to": "PL",
-   "hours": 4.6,
-   "trucks": 31
+   "hours": 85,
+   "trucks": 595
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 30
   },
   {
    "oblast": "zakarpattia",
@@ -189,7 +196,7 @@
    "name": "Могилів-Подільський",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 1
+   "trucks": 2
   },
   {
    "oblast": "odesa",
@@ -274,13 +281,6 @@
    "to": "HU",
    "hours": 0.0,
    "trucks": 0
-  },
-  {
-   "oblast": "zakarpattia",
-   "name": "Чоп (Тиса)",
-   "to": "HU",
-   "hours": 0.0,
-   "trucks": 8
   }
  ]
 }
