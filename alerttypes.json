@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:34:16Z",
+ "updated": "2026-12-28T22:08:28Z",
  "source": "siren.pp.ua (UkraineAlarm)",
  "types": {
   "AIR": {
@@ -12,16 +12,16 @@
     "kharkiv",
     "kherson",
     "kirovohrad",
+    "kyivcity",
     "kyivobl",
     "luhansk",
-    "mykolaiv",
-    "odesa",
     "poltava",
+    "sumy",
     "vinnytsia",
     "zaporizhzhia",
     "zhytomyr"
    ],
-   "areas": 53
+   "areas": 82
   },
   "ARTILLERY": {
    "regions": [
@@ -49,46 +49,6 @@
  "daily_history": {
   "schema": 1,
   "days": {
-   "2026-11-27": {
-    "counts": {
-     "sumy": {
-      "AIR": 1
-     }
-    },
-    "partial": true,
-    "first_at": "2026-11-26T22:04:22Z",
-    "gap_count": 206,
-    "samples": 218,
-    "last_at": "2026-11-27T21:57:33Z",
-    "covered_oblasts": [
-     "cherkasy",
-     "chernihiv",
-     "chernivtsi",
-     "crimea",
-     "dnipro",
-     "donetsk",
-     "ivano",
-     "kharkiv",
-     "kherson",
-     "khmelnytskyi",
-     "kirovohrad",
-     "kyivcity",
-     "kyivobl",
-     "luhansk",
-     "lviv",
-     "mykolaiv",
-     "odesa",
-     "poltava",
-     "rivne",
-     "sumy",
-     "ternopil",
-     "vinnytsia",
-     "volyn",
-     "zakarpattia",
-     "zaporizhzhia",
-     "zhytomyr"
-    ]
-   },
    "2026-11-28": {
     "counts": {
      "poltava": {
@@ -2871,9 +2831,45 @@
      "zhytomyr"
     ],
     "gap_count": 8
+   },
+   "2026-12-29": {
+    "counts": {},
+    "partial": true,
+    "first_at": "2026-12-28T22:08:28Z",
+    "gap_count": 1,
+    "samples": 1,
+    "last_at": "2026-12-28T22:08:28Z",
+    "covered_oblasts": [
+     "cherkasy",
+     "chernihiv",
+     "chernivtsi",
+     "crimea",
+     "dnipro",
+     "donetsk",
+     "ivano",
+     "kharkiv",
+     "kherson",
+     "khmelnytskyi",
+     "kirovohrad",
+     "kyivcity",
+     "kyivobl",
+     "luhansk",
+     "lviv",
+     "mykolaiv",
+     "odesa",
+     "poltava",
+     "rivne",
+     "sumy",
+     "ternopil",
+     "vinnytsia",
+     "volyn",
+     "zakarpattia",
+     "zaporizhzhia",
+     "zhytomyr"
+    ]
    }
   },
-  "last_at": "2026-12-28T20:34:16Z",
+  "last_at": "2026-12-28T22:08:28Z",
   "active": [
    "cherkasy:AIR",
    "chernihiv:AIR",
@@ -2886,11 +2882,11 @@
    "kharkiv:URBAN_FIGHTS",
    "kherson:AIR",
    "kirovohrad:AIR",
+   "kyivcity:AIR",
    "kyivobl:AIR",
    "luhansk:AIR",
-   "mykolaiv:AIR",
-   "odesa:AIR",
    "poltava:AIR",
+   "sumy:AIR",
    "vinnytsia:AIR",
    "zaporizhzhia:AIR",
    "zhytomyr:AIR"
