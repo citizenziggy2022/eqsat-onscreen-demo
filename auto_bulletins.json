@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T20:23:29Z",
+ "generated_at": "2026-12-28T20:34:18Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 23, showing 2"
+   "status": "ok: kept 1 / dropped 24, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -90,24 +90,6 @@
    "auto": true,
    "en_mt": {
     "title": "Approximately at 11:00 Russian occupiers attacked a car with a drone in the Dnipro district of Kherson.",
-    "body": "A 49-year-old man was injured. He sustained a blast injury, a concussion and a bruise to his leg. The victim was taken to hospital.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-74286",
-   "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у Дніпровському районі Херсона",
-   "body": "Постраждав 49-річний чоловік. Він дістав вибухову травму, контузію та забій ноги. Потерпілого доставили до лікарні.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74286",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-28T11:23:01Z",
-   "expires_at": "2026-12-28T23:23:01Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 11:00 Russian occupiers attacked a car with a drone in the Dnipro district of Kherson",
     "body": "A 49-year-old man was injured. He sustained a blast injury, a concussion and a bruise to his leg. The victim was taken to hospital.",
     "by": "m2m100"
    }
