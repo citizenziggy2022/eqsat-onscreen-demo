@@ -1,18 +1,18 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T12:45:20Z",
+ "generated_at": "2026-12-28T12:55:33Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 3 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 8, showing 2"
+   "status": "ok: kept 4 / dropped 9, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84199",
+   "title": "У Миколаєві чадним газом отруїлися троє людей, серед них – двоє дітей!",
+   "body": "Медики госпіталізували жінку 1991 року народження та дітей 2011 і 2013 років народження. Стан потерпілих – середньої тяжкості. Попередньо, ймовірна причина – несправність газового котла. Подібний випадок стався і на Прикарпатті. На Калущині чадним газом…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84199",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-28T12:54:28Z",
+   "expires_at": "2026-12-29T00:54:28Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Mykolaiv three people were poisoned with carbon monoxide, among them – two children!",
+    "body": "Medics hospitalised a woman born in 1991 and children born in 2011 and 2013. The condition of the victims is of moderate severity. Preliminarily, the probable cause is a malfunction of the gas boiler. A similar case occurred in Prykarpattia. In Kalushchyna carbon monoxide…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74288",
    "title": "Орієнтовно об 11:00 російські окупанти атакували дроном автомобіль у Дніпровському районі Херсона.",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "‼ as a result of the rf attack, three people were injured, including a child",
     "body": "An enemy drone hit a two-story residential building in the Yakushynetska community. A fire broke out, several apartments were destroyed. The blast wave damaged neighboring houses and cars. Among the victims are a 15-year-old girl, a 46-year-old woman and a 70-year-old…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84172",
-   "title": "внаслідок атаки рф пошкоджені об’єкти інфраструктури у Новоукраїнському та Голованівському районах",
-   "body": "На одній із локацій виникла пожежа, яку рятувальники ліквідували. На щастя, загиблих та травмованих немає. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84172",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-28T07:34:49Z",
-   "expires_at": "2026-12-28T19:34:49Z",
-   "auto": true,
-   "en_mt": {
-    "title": "as a result of the rf attack, infrastructure facilities were damaged in Novoukrainksy and Holovanivsky districts",
-    "body": "A fire broke out at one of the locations, which was extinguished by rescuers. Fortunately, there are no dead or injured. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
