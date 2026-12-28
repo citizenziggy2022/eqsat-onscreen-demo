@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T15:52:33Z",
+ "generated_at": "2026-12-28T16:02:10Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 1 / dropped 2, showing 1"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84210",
+   "title": "Минулого тижня росіяни нещадно били по Запоріжжю.",
+   "body": "Їхні щоденні удари — ніби прагнення випалити в місті все живе. Масовані атаки накрили й інші регіони: Харківщину, Одещину, Вінниччину, Донеччину, Херсонщину, Буковину, Волинь, Дніпропетровщину, Житомирщину, Черкащину, Миколаївщину, Полтавщину, Рівненщину…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84210",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-28T16:01:12Z",
+   "expires_at": "2026-12-29T04:01:12Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Last week the Russians mercilessly shelled Zaporizhzhia.",
+    "body": "Their daily strikes are like an attempt to burn out everything alive in the city. Mass attacks have also covered other regions: Kharkivshchyna, Odeschyna, Vinnytchyna, Donetchyna, Khersonshchyna, Bukovyna, Volyn, Dnipropetrovshchyna, Zhytomyrshchyna, Cherkashchyna, Mykolaivshchyna, Poltavshchyna, Rivnenshchyna…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84205",
    "title": "російський БпЛА поцілив у житловий будинок у селищі Билбасівка Слов’янської громади",
    "body": "Унаслідок удару зайнялися будинок та автомобіль. На місці події рятувальники локалізували осередок займання та не допустили поширення вогню. Через загрозу життю та здоров’ю працівників ДСНС роботи довелося призупинити. Інформація про постраждалих не…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "a Russian UAV hit a residential building in the village of Bylbasivka of Slovyanska community",
     "body": "As a result of the strike a house and a car caught fire. At the scene of the incident, rescuers localized the center of the fire and did not allow the spread of the fire. Due to the threat to the life and health of DSNs employees, the work had to be suspended. There is no information about the victims…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84199",
-   "title": "У Миколаєві чадним газом отруїлися троє людей, серед них – двоє дітей!",
-   "body": "Медики госпіталізували жінку 1991 року народження та дітей 2011 і 2013 років народження. Стан потерпілих – середньої тяжкості. Попередньо, ймовірна причина – несправність газового котла. Подібний випадок стався і на Прикарпатті. На Калущині чадним газом…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84199",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-28T12:54:28Z",
-   "expires_at": "2026-12-29T00:54:28Z",
-   "auto": true,
-   "en_mt": {
-    "title": "In Mykolaiv three people were poisoned with carbon monoxide, among them – two children!",
-    "body": "Medics hospitalised a woman born in 1991 and children born in 2011 and 2013. The condition of the victims is of moderate severity. Preliminarily, the probable cause is a malfunction of the gas boiler. A similar case occurred in Prykarpattia. In Kalushchyna carbon monoxide…",
     "by": "m2m100"
    }
   },
