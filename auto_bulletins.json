@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-28T05:39:34Z",
+ "generated_at": "2026-12-28T06:25:30Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 1 / dropped 1, showing 1"
   },
   {
    "name": "Херсонська ОВА",
@@ -91,24 +91,6 @@
    "en_mt": {
     "title": "A 70-year-old woman was injured as a result of the enemy strike on the Shevchenkivskyi district of Zaporizhzhia",
     "body": "According to the medics' estimates, the injuries are minor. The woman was provided with all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84145",
-   "title": "унаслідок вечірньої атаки постраждали троє людей, серед них — дитина",
-   "body": "У Деснянському районі столиці ворожий безпілотник влучив у житлову багатоповерхівку. Пошкоджено фасад, вибито вікна, виникли пожежі у квартирах на 8-му, 10-му, 11-му та 12-му поверхах. Рятувальники ліквідували пожежу на загальній площі 80 кв. м. Наразі…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84145",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-27T18:24:41Z",
-   "expires_at": "2026-12-28T06:24:41Z",
-   "auto": true,
-   "en_mt": {
-    "title": "As a result of the evening attack, three people were injured, including a child",
-    "body": "In the Desnianskyi district of the capital, an enemy drone hit a residential high-rise building. The facade was damaged, windows were broken, and fires broke out in apartments on the 8th, 10th, 11th, and 12th floors. Rescuers extinguished the fire on a total area of 80 sq. m. Currently…",
     "by": "m2m100"
    }
   }
