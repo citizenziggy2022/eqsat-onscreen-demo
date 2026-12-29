@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T08:40:07Z",
+ "generated_at": "2026-12-29T08:41:21Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 6 / dropped 0, showing 2"
+   "status": "ok: kept 7 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70454",
+   "title": "Ворог знову пошкодив лінію електропостачання острова Хортиця. Мешканці залишилися без світла",
+   "body": "Енергетики роблять усе можливе, щоб повернути світло в оселі людей до кінця сьогоднішнього дня.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70454",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T08:40:56Z",
+   "expires_at": "2026-12-29T20:40:56Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy has again damaged the power supply line of Khortytsia Island, residents were left without light",
+    "body": "Energetics are doing everything possible to return the light to people's homes by the end of today.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70453",
    "title": "57-річний та 38-річний чоловіки поранені внаслідок російського удару по Дніпровському району Запоріжжя.",
    "body": "Один із постраждалих у тяжкому стані, інший – у стані середньої тяжкості. Ворог атакував територію підприємства. Зайнявся автомобіль. Медики надають…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "A 57-year-old and a 38-year-old man were injured as a result of a Russian strike on the Dnipro district of Zaporizhzhia.",
     "body": "One of the victims is in a serious condition, the other is in a state of moderate severity. The enemy attacked the territory of the enterprise. A car was damaged. Medics are providing…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70452",
-   "title": "На жаль, одна людина загинула – жінка.",
-   "body": "Її дістали з-під завалів. Щирі співчуття рідним та близьким загиблої.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70452",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T08:25:23Z",
-   "expires_at": "2026-12-29T20:25:23Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Unfortunately, one person died – a woman.",
-    "body": "She was pulled out from under the rubble. Sincere condolences to the relatives and loved ones of the deceased.",
     "by": "m2m100"
    }
   },
