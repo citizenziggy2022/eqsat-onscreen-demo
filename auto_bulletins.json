@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T16:51:55Z",
+ "generated_at": "2026-12-29T16:56:08Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 18 / dropped 1, showing 2"
+   "status": "ok: kept 19 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70482",
+   "title": "30-річну жінку поранено через ворожу атаку на Олександрівський район Запоріжжя",
+   "body": "Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70482",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T16:55:01Z",
+   "expires_at": "2026-12-30T04:55:01Z",
+   "auto": true,
+   "en_mt": {
+    "title": "A 30-year-old woman was injured due to an enemy attack on the Oleksandrivskyi district of Zaporizhzhia",
+    "body": "Medics provide all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84287",
    "title": "рятувальники евакуаційної групи «Фенікс» вивезли із Краматорської громади жінку разом із її 13-річною…",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "Prolonged power outages and lack of heat supply are especially felt in winter, when the possibility…",
     "body": "For the support of the population the SES in case of need deploys stationary…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70480",
-   "title": "Кількість поранених зросла до 9 людей – 3 чоловіка та 6 жінок.",
-   "body": "",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70480",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T13:56:59Z",
-   "expires_at": "2026-12-30T01:56:59Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of injured has increased to 9 people – 3 men and 6 women.",
-    "body": "",
     "by": "m2m100"
    }
   },
