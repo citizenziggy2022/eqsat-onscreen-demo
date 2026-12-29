@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T13:42:43Z",
+ "generated_at": "2026-12-29T13:57:39Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 16 / dropped 1, showing 2"
+   "status": "ok: kept 17 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70480",
+   "title": "Кількість поранених зросла до 9 людей – 3 чоловіка та 6 жінок.",
+   "body": "",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70480",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T13:56:59Z",
+   "expires_at": "2026-12-30T01:56:59Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The number of injured has increased to 9 people – 3 men and 6 women.",
+    "body": "",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84269",
    "title": "‼ внаслідок атаки рф постраждали 4 людини",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "In the Odesa region, as a result of the Russian attack, a residential building and an outbuilding were damaged",
     "body": "A fire broke out, which rescuers quickly extinguished. During the rubble removal, rescuers saved 20 rabbits. There was no information about the dead and injured. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70477",
-   "title": "Наразі відомо про 2 поранених.",
-   "body": "Чоловіка госпіталізовано у тяжкому стані. 47-річна жінка отримала уламкові поранення та контузію. Під завалами може бути одна людина. Тривають пошуково-рятувальні роботи.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70477",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T11:18:50Z",
-   "expires_at": "2026-12-29T23:18:50Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Currently 2 injured are known.",
-    "body": "The man was hospitalized in serious condition. A 47-year-old woman received fragmentation injuries and a concussion. One person may be under the rubble. Search and rescue operations are ongoing.",
     "by": "m2m100"
    }
   },
