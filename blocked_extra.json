@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:19:49+00:00",
+ "generated": "2026-12-29T11:22:06+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2026-12-29"
    },
    "domains_tested": 869,
-   "query_errors": 1,
+   "query_errors": 0,
    "baseline_unexpected_share": {
     "RU": 0.006,
     "UA": 0.0,
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 831
+     "measured": 839
     },
     "BY": {
      "confirmed": 20,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 18.9
+   "seconds": 17.3
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -154,7 +154,7 @@
    "status": "listed",
    "last_seen": "2026-12-29",
    "category": "news",
-   "new_vs_ooni": true,
+   "new_vs_ooni": false,
    "well_known": true
   },
   {
@@ -1111,6 +1111,18 @@
    "well_known": false
   },
   {
+   "domain": "azatliq.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-27",
+   "rate": 0.84,
+   "measurements": 1067,
+   "category": "news",
+   "new_vs_ooni": true,
+   "well_known": false
+  },
+  {
    "domain": "bbc.co.uk",
    "country": "RU",
    "source": "censoredplanet",
@@ -1647,18 +1659,6 @@
    "rate": 0.85,
    "measurements": 1082,
    "category": "grp",
-   "new_vs_ooni": false,
-   "well_known": false
-  },
-  {
-   "domain": "azatliq.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-27",
-   "rate": 0.84,
-   "measurements": 1067,
-   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
