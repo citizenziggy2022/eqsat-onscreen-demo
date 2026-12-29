@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T20:00:40Z",
- "checked_at": "2026-12-29T20:00:40Z",
+ "updated": "2026-12-29T20:03:52Z",
+ "checked_at": "2026-12-29T20:03:52Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "limited",
-   "note": "Угринів → PL: 72 вант. · 16 год"
+   "note": "Угринів → PL: 71 вант. · 16 год"
   },
   "volyn": {
    "status": "ok",
@@ -18,11 +18,11 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 21 вант. · 0 год"
+   "note": "Мамалига → MD: 49 вант. · 8 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Орлівка → RO: 96 вант. · 19 год"
   }
  },
  "queue": [
@@ -86,8 +86,8 @@
    "oblast": "lviv",
    "name": "Угринів",
    "to": "PL",
-   "hours": 15.9,
-   "trucks": 72
+   "hours": 15.6,
+   "trucks": 71
   },
   {
    "oblast": "volyn",
@@ -167,11 +167,18 @@
    "trucks": 0
   },
   {
+   "oblast": "odesa",
+   "name": "Орлівка",
+   "to": "RO",
+   "hours": 18.6,
+   "trucks": 96
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.2,
-   "trucks": 21
+   "hours": 0.3,
+   "trucks": 22
   },
   {
    "oblast": "chernivtsi",
@@ -200,6 +207,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "chernivtsi",
+   "name": "Мамалига",
+   "to": "MD",
+   "hours": 7.5,
+   "trucks": 49
   },
   {
    "oblast": "chernivtsi",
