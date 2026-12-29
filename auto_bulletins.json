@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T12:17:49Z",
+ "generated_at": "2026-12-29T12:19:49Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84264",
+   "title": "На Одещині внаслідок російської атаки пошкоджений житловий будинок та надвірна споруда",
+   "body": "Виникла пожежа, яку рятувальники оперативно ліквідували. Під час розбору завалів надзвичайники врятували 20 кроликів. Інформація про загиблих і постраждалих не надходила. Сайт • Fb • X • IG • YT • TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84264",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T12:18:37Z",
+   "expires_at": "2026-12-30T00:18:37Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In the Odesa region, as a result of the Russian attack, a residential building and an outbuilding were damaged",
+    "body": "A fire broke out, which rescuers quickly extinguished. During the rubble removal, rescuers saved 20 rabbits. There was no information about the dead and injured. Site • Fb • X • IG • YT • TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70477",
    "title": "Наразі відомо про 2 поранених.",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "How the fleet of the SES is being updated: international assistance and state procurement",
     "body": "Lately, there has been information spreading in the media about the cessation of work of the Ukrainian manufacturer of fire equipment \"Pozhmashina\" from January 1, 2027, allegedly due to the influence of the DSNS, which does not correspond to reality! To transparently explain the processes, how the vehicle fleet of the Service is formed…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84251",
-   "title": "гірські рятувальники допомогли 27-річному туристу з Дніпра, який заблукав поблизу гори Хом’як",
-   "body": "Підтримуючи телефонний зв’язок із чоловіком, рятувальники гірського пошуково-рятувального відділення селища Ворохта встановили його місцеперебування, розшукали та супроводили до села Татарів. На щастя, стан туриста був задовільним. Плануєте зимову мандрівку…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84251",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T09:08:13Z",
-   "expires_at": "2026-12-29T21:08:13Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Mountain rescuers helped a 27-year-old tourist from Dnipro, who got lost near Mount Khomyak",
-    "body": "While maintaining phone contact with the man, rescuers of the mountain search and rescue department of the village of Vorokhta established his location, found him and escorted him to the village of Tatariv. Fortunately, the tourist's condition was satisfactory. Are planning a winter trip…",
     "by": "m2m100"
    }
   },
