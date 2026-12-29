@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T10:00:46Z",
+ "generated_at": "2026-12-29T10:07:25Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 10 / dropped 0, showing 2"
+   "status": "ok: kept 11 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70464",
+   "title": "Ворог атакував Олександрівський район Запоріжжя",
+   "body": "88-річна жінка отримала вибухову травму. Медики надають усю необхідну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70464",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T10:06:09Z",
+   "expires_at": "2026-12-29T22:06:09Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Oleksandrivskyi district of Zaporizhzhia",
+    "body": "An 88-year-old woman received a blast injury. Medics are providing all necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70457",
    "title": "росіяни атакували гуртожиток у Вознесенівському районі Запоріжжя.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "How the fleet of the SES is being updated: international assistance and state procurement",
     "body": "Lately, there has been information spreading in the media about the cessation of work of the Ukrainian manufacturer of fire equipment \"Pozhmashina\" from January 1, 2027, allegedly due to the influence of the DSNS, which does not correspond to reality! To transparently explain the processes, how the vehicle fleet of the Service is formed…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70456",
-   "title": "росіяни атакували гуртожиток у Вознесенівському районі Запоріжжя",
-   "body": "Зруйновано четвертий та п’ятий поверхи будівлі. Виникла пожежа. Інформація щодо постраждалих та наслідків атаки уточнюється.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70456",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T09:31:48Z",
-   "expires_at": "2026-12-29T21:31:48Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russians attacked a dormitory in the Voynezensky district of Zaporizhzhia",
-    "body": "The fourth and fifth floors of the building were destroyed. A fire broke out. Information about the victims and the consequences of the attack is being clarified.",
     "by": "m2m100"
    }
   },
