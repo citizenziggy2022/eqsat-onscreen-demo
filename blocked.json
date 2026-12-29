@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:31:28+00:00",
+ "updated": "2026-12-29T04:42:14+00:00",
  "since": "2026-12-22",
  "source": "OONI (ooni.org) web_connectivity, last 7 days; confirmed = block page seen, anomaly = >=60% of >=5 tests anomalous",
  "totals": {
@@ -17,25 +17,25 @@
    "domain": "www.facebook.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 952,
-   "anomaly": 9899,
-   "measurements": 13103
+   "confirmed": 954,
+   "anomaly": 9908,
+   "measurements": 13118
   },
   {
    "domain": "www.instagram.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 932,
-   "anomaly": 10200,
-   "measurements": 13117
+   "anomaly": 10208,
+   "measurements": 13130
   },
   {
    "domain": "twitter.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 903,
-   "anomaly": 9406,
-   "measurements": 12734
+   "confirmed": 904,
+   "anomaly": 9414,
+   "measurements": 12745
   },
   {
    "domain": "imrussia.org",
@@ -43,63 +43,79 @@
    "kind": "confirmed",
    "confirmed": 363,
    "anomaly": 1242,
-   "measurements": 1827
+   "measurements": 1830
   },
   {
    "domain": "upload.twitter.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 307,
-   "anomaly": 575,
-   "measurements": 1070
+   "confirmed": 308,
+   "anomaly": 579,
+   "measurements": 1077
   },
   {
    "domain": "video.cdninstagram.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 304,
-   "anomaly": 548,
-   "measurements": 1031
+   "confirmed": 305,
+   "anomaly": 549,
+   "measurements": 1034
   },
   {
    "domain": "web.facebook.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 303,
-   "anomaly": 549,
-   "measurements": 1015
+   "confirmed": 304,
+   "anomaly": 553,
+   "measurements": 1021
   },
   {
    "domain": "www.linkedin.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 297,
-   "anomaly": 529,
-   "measurements": 979
+   "confirmed": 298,
+   "anomaly": 534,
+   "measurements": 986
+  },
+  {
+   "domain": "cdn.fbsbx.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 286,
+   "anomaly": 569,
+   "measurements": 1030
+  },
+  {
+   "domain": "lookaside.facebook.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 286,
+   "anomaly": 549,
+   "measurements": 996
   },
   {
    "domain": "scontent-vie1-1.cdninstagram.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 286,
-   "anomaly": 546,
-   "measurements": 1004
-  },
-  {
-   "domain": "cdn.fbsbx.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 285,
-   "anomaly": 569,
-   "measurements": 1028
-  },
-  {
-   "domain": "lookaside.facebook.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 285,
    "anomaly": 549,
-   "measurements": 994
+   "measurements": 1007
+  },
+  {
+   "domain": "edge-chat.instagram.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 284,
+   "anomaly": 567,
+   "measurements": 1022
+  },
+  {
+   "domain": "external.xx.fbcdn.net",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 284,
+   "anomaly": 556,
+   "measurements": 1014
   },
   {
    "domain": "edge-mqtt.facebook.com",
@@ -107,23 +123,7 @@
    "kind": "confirmed",
    "confirmed": 284,
    "anomaly": 550,
-   "measurements": 1019
-  },
-  {
-   "domain": "edge-chat.instagram.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 283,
-   "anomaly": 567,
    "measurements": 1020
-  },
-  {
-   "domain": "external.xx.fbcdn.net",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 283,
-   "anomaly": 556,
-   "measurements": 1013
   },
   {
    "domain": "instagram.fsaw1-13.fna.fbcdn.net",
@@ -131,7 +131,7 @@
    "kind": "confirmed",
    "confirmed": 282,
    "anomaly": 606,
-   "measurements": 1031
+   "measurements": 1032
   },
   {
    "domain": "scontent-frt3-2.cdninstagram.com",
@@ -139,15 +139,23 @@
    "kind": "confirmed",
    "confirmed": 282,
    "anomaly": 39,
-   "measurements": 1189
+   "measurements": 1191
+  },
+  {
+   "domain": "scontent-ams4-1.cdninstagram.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 281,
+   "anomaly": 591,
+   "measurements": 1030
   },
   {
    "domain": "fbcdn.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 281,
-   "anomaly": 546,
-   "measurements": 995
+   "anomaly": 547,
+   "measurements": 997
   },
   {
    "domain": "bsky.app",
@@ -158,100 +166,92 @@
    "measurements": 1043
   },
   {
-   "domain": "scontent-ams4-1.cdninstagram.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 280,
-   "anomaly": 590,
-   "measurements": 1027
-  },
-  {
    "domain": "ntc.party",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 279,
-   "anomaly": 581,
-   "measurements": 1018
+   "anomaly": 582,
+   "measurements": 1020
   },
   {
    "domain": "staticxx.facebook.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 278,
-   "anomaly": 578,
-   "measurements": 1029
+   "anomaly": 579,
+   "measurements": 1031
   },
   {
    "domain": "static.cdninstagram.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 278,
-   "anomaly": 553,
-   "measurements": 1013
+   "anomaly": 554,
+   "measurements": 1015
   },
   {
    "domain": "scontent.cdninstagram.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 275,
-   "anomaly": 553,
-   "measurements": 1012
+   "anomaly": 554,
+   "measurements": 1014
   },
   {
    "domain": "scontent.xx.fbcdn.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 274,
-   "anomaly": 569,
-   "measurements": 1039
+   "anomaly": 570,
+   "measurements": 1041
   },
   {
    "domain": "static.xx.fbcdn.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 274,
-   "anomaly": 553,
-   "measurements": 985
+   "anomaly": 554,
+   "measurements": 987
+  },
+  {
+   "domain": "i.instagram.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 274,
+   "anomaly": 552,
+   "measurements": 1008
   },
   {
    "domain": "www.patreon.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 273,
-   "anomaly": 566,
-   "measurements": 1033
-  },
-  {
-   "domain": "i.instagram.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 273,
-   "anomaly": 551,
-   "measurements": 1005
+   "anomaly": 567,
+   "measurements": 1036
   },
   {
    "domain": "www.quora.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 270,
-   "anomaly": 582,
-   "measurements": 1032
+   "anomaly": 586,
+   "measurements": 1038
   },
   {
    "domain": "www.omct.org",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 215,
-   "anomaly": 727,
-   "measurements": 1094
+   "confirmed": 216,
+   "anomaly": 728,
+   "measurements": 1096
   },
   {
    "domain": "www.hrw.org",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 204,
+   "confirmed": 206,
    "anomaly": 706,
-   "measurements": 1138
+   "measurements": 1140
   },
   {
    "domain": "www.bbc.com",
@@ -267,7 +267,7 @@
    "kind": "confirmed",
    "confirmed": 200,
    "anomaly": 180,
-   "measurements": 676
+   "measurements": 677
   },
   {
    "domain": "lib.rus.ec",
@@ -275,7 +275,15 @@
    "kind": "confirmed",
    "confirmed": 181,
    "anomaly": 223,
-   "measurements": 520
+   "measurements": 521
+  },
+  {
+   "domain": "nnmclub.to",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 177,
+   "anomaly": 295,
+   "measurements": 559
   },
   {
    "domain": "www.shram.kiev.ua",
@@ -286,20 +294,12 @@
    "measurements": 718
   },
   {
-   "domain": "nnmclub.to",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 176,
-   "anomaly": 295,
-   "measurements": 558
-  },
-  {
    "domain": "www.xvideos.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 170,
+   "confirmed": 171,
    "anomaly": 311,
-   "measurements": 579
+   "measurements": 580
   },
   {
    "domain": "www.ej.ru",
@@ -310,28 +310,28 @@
    "measurements": 640
   },
   {
+   "domain": "www.humanrightsfirst.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 164,
+   "anomaly": 251,
+   "measurements": 529
+  },
+  {
    "domain": "khilafah.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 163,
    "anomaly": 315,
-   "measurements": 575
-  },
-  {
-   "domain": "www.humanrightsfirst.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 163,
-   "anomaly": 251,
-   "measurements": 528
+   "measurements": 576
   },
   {
    "domain": "lambdalegal.org",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 161,
+   "confirmed": 162,
    "anomaly": 338,
-   "measurements": 593
+   "measurements": 595
   },
   {
    "domain": "seedoff.zannn.top",
@@ -353,9 +353,9 @@
    "domain": "www.xgay.ru",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 154,
+   "confirmed": 155,
    "anomaly": 291,
-   "measurements": 692
+   "measurements": 693
   },
   {
    "domain": "pressorg24.com",
@@ -369,9 +369,9 @@
    "domain": "www.theepochtimes.com",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 143,
+   "confirmed": 144,
    "anomaly": 289,
-   "measurements": 518
+   "measurements": 519
   },
   {
    "domain": "kinozal.tv",
@@ -395,7 +395,7 @@
    "kind": "confirmed",
    "confirmed": 133,
    "anomaly": 114,
-   "measurements": 512
+   "measurements": 513
   },
   {
    "domain": "www.hizb-ut-tahrir.org",
@@ -406,20 +406,20 @@
    "measurements": 528
   },
   {
+   "domain": "www.hrc.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 131,
+   "anomaly": 271,
+   "measurements": 529
+  },
+  {
    "domain": "rutracker.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 131,
    "anomaly": 210,
    "measurements": 401
-  },
-  {
-   "domain": "www.hrc.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 130,
-   "anomaly": 271,
-   "measurements": 528
   },
   {
    "domain": "nomer-org.website",
@@ -451,39 +451,39 @@
    "kind": "confirmed",
    "confirmed": 119,
    "anomaly": 389,
-   "measurements": 645
+   "measurements": 646
   },
   {
    "domain": "antivigilancia.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 118,
-   "anomaly": 494,
-   "measurements": 678
+   "anomaly": 495,
+   "measurements": 679
   },
   {
    "domain": "amnezia.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 116,
-   "anomaly": 398,
-   "measurements": 662
+   "anomaly": 401,
+   "measurements": 665
   },
   {
    "domain": "allthefallen.moe",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 114,
-   "anomaly": 468,
-   "measurements": 669
+   "anomaly": 471,
+   "measurements": 672
   },
   {
    "domain": "allout.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 114,
-   "anomaly": 435,
-   "measurements": 672
+   "anomaly": 437,
+   "measurements": 676
   },
   {
    "domain": "boingboing.net",
@@ -502,6 +502,14 @@
    "measurements": 330
   },
   {
+   "domain": "www.daymohk.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 113,
+   "anomaly": 145,
+   "measurements": 302
+  },
+  {
    "domain": "bridges.torproject.org",
    "cc": "RU",
    "kind": "confirmed",
@@ -510,12 +518,12 @@
    "measurements": 685
   },
   {
-   "domain": "www.daymohk.org",
+   "domain": "censorship.no",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 112,
-   "anomaly": 145,
-   "measurements": 301
+   "confirmed": 111,
+   "anomaly": 408,
+   "measurements": 637
   },
   {
    "domain": "hotgaylist.com",
@@ -526,20 +534,12 @@
    "measurements": 304
   },
   {
-   "domain": "censorship.no",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 110,
-   "anomaly": 407,
-   "measurements": 635
-  },
-  {
    "domain": "freedomhouse.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 109,
-   "anomaly": 431,
-   "measurements": 651
+   "anomaly": 432,
+   "measurements": 652
   },
   {
    "domain": "anime-portal.ru",
@@ -547,15 +547,23 @@
    "kind": "confirmed",
    "confirmed": 109,
    "anomaly": 41,
-   "measurements": 320
+   "measurements": 323
+  },
+  {
+   "domain": "www.casinotropez.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 107,
+   "anomaly": 161,
+   "measurements": 301
   },
   {
    "domain": "www.goldenrivieracasino.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 107,
-   "anomaly": 146,
-   "measurements": 294
+   "anomaly": 147,
+   "measurements": 295
   },
   {
    "domain": "carnegieendowment.org",
@@ -564,14 +572,6 @@
    "confirmed": 106,
    "anomaly": 382,
    "measurements": 638
-  },
-  {
-   "domain": "www.casinotropez.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 106,
-   "anomaly": 161,
-   "measurements": 300
   },
   {
    "domain": "cpj.org",
@@ -586,16 +586,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 105,
-   "anomaly": 381,
-   "measurements": 611
+   "anomaly": 383,
+   "measurements": 613
   },
   {
    "domain": "libgen.lc",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 105,
-   "anomaly": 93,
-   "measurements": 332
+   "anomaly": 94,
+   "measurements": 333
   },
   {
    "domain": "cryptpad.fr",
@@ -610,16 +610,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 104,
-   "anomaly": 363,
-   "measurements": 616
+   "anomaly": 364,
+   "measurements": 617
   },
   {
    "domain": "pflag.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 103,
-   "anomaly": 415,
-   "measurements": 607
+   "anomaly": 417,
+   "measurements": 609
   },
   {
    "domain": "hidemy.name",
@@ -628,6 +628,14 @@
    "confirmed": 103,
    "anomaly": 397,
    "measurements": 599
+  },
+  {
+   "domain": "www.pokerstars.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 103,
+   "anomaly": 167,
+   "measurements": 289
   },
   {
    "domain": "kmoun.info",
@@ -642,24 +650,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 103,
-   "anomaly": 137,
-   "measurements": 290
-  },
-  {
-   "domain": "www.pokerstars.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 102,
-   "anomaly": 167,
-   "measurements": 288
+   "anomaly": 138,
+   "measurements": 291
   },
   {
    "domain": "www.gotgayporn.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 102,
-   "anomaly": 151,
-   "measurements": 299
+   "anomaly": 152,
+   "measurements": 300
   },
   {
    "domain": "donbass.ua",
@@ -674,8 +674,8 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 100,
-   "anomaly": 516,
-   "measurements": 745
+   "anomaly": 517,
+   "measurements": 747
   },
   {
    "domain": "milli-mejlis.blogspot.com",
@@ -690,8 +690,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 99,
-   "anomaly": 164,
-   "measurements": 305
+   "anomaly": 165,
+   "measurements": 306
+  },
+  {
+   "domain": "www.amnesty.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 98,
+   "anomaly": 365,
+   "measurements": 584
   },
   {
    "domain": "ddosecrets.com",
@@ -702,36 +710,28 @@
    "measurements": 622
   },
   {
-   "domain": "www.amnesty.org",
+   "domain": "www.sportsinteraction.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 98,
+   "anomaly": 136,
+   "measurements": 295
+  },
+  {
+   "domain": "d2dj0qptshsals.cloudfront.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 97,
-   "anomaly": 365,
-   "measurements": 583
+   "anomaly": 623,
+   "measurements": 741
   },
   {
    "domain": "www.slotland.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 97,
-   "anomaly": 138,
-   "measurements": 286
-  },
-  {
-   "domain": "www.sportsinteraction.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 97,
-   "anomaly": 135,
-   "measurements": 293
-  },
-  {
-   "domain": "d2dj0qptshsals.cloudfront.net",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 96,
-   "anomaly": 623,
-   "measurements": 740
+   "anomaly": 139,
+   "measurements": 287
   },
   {
    "domain": "bok-o-bok.com",
@@ -746,8 +746,8 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 96,
-   "anomaly": 402,
-   "measurements": 613
+   "anomaly": 403,
+   "measurements": 614
   },
   {
    "domain": "www.lgbtqnation.com",
@@ -771,7 +771,15 @@
    "kind": "confirmed",
    "confirmed": 96,
    "anomaly": 140,
-   "measurements": 657
+   "measurements": 663
+  },
+  {
+   "domain": "cool.bbsgayru17.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 96,
+   "anomaly": 8,
+   "measurements": 718
   },
   {
    "domain": "kuzpress.ru",
@@ -779,31 +787,23 @@
    "kind": "confirmed",
    "confirmed": 95,
    "anomaly": 466,
-   "measurements": 612
+   "measurements": 613
   },
   {
-   "domain": "cool.bbsgayru17.com",
+   "domain": "blackseatv.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 95,
-   "anomaly": 8,
-   "measurements": 716
+   "anomaly": 427,
+   "measurements": 653
   },
   {
    "domain": "chronicles.media",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 94,
-   "anomaly": 439,
-   "measurements": 616
-  },
-  {
-   "domain": "blackseatv.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 94,
-   "anomaly": 427,
-   "measurements": 652
+   "anomaly": 440,
+   "measurements": 617
   },
   {
    "domain": "ikhwanonline.com",
@@ -811,39 +811,63 @@
    "kind": "confirmed",
    "confirmed": 94,
    "anomaly": 420,
-   "measurements": 618
+   "measurements": 619
+  },
+  {
+   "domain": "censortracker.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 94,
+   "anomaly": 412,
+   "measurements": 635
   },
   {
    "domain": "getoutline.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 94,
-   "anomaly": 391,
-   "measurements": 621
+   "anomaly": 393,
+   "measurements": 623
   },
   {
    "domain": "www.kavkazcenter.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 94,
-   "anomaly": 356,
-   "measurements": 553
+   "anomaly": 358,
+   "measurements": 555
+  },
+  {
+   "domain": "megatfile.cc",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 94,
+   "anomaly": 40,
+   "measurements": 214
   },
   {
    "domain": "alice-vpn.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 93,
-   "anomaly": 670,
-   "measurements": 797
+   "anomaly": 671,
+   "measurements": 798
   },
   {
    "domain": "avtonom.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 93,
-   "anomaly": 456,
-   "measurements": 654
+   "anomaly": 459,
+   "measurements": 657
+  },
+  {
+   "domain": "atr.ua",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 93,
+   "anomaly": 458,
+   "measurements": 653
   },
   {
    "domain": "cherta.media",
@@ -851,47 +875,63 @@
    "kind": "confirmed",
    "confirmed": 93,
    "anomaly": 443,
-   "measurements": 638
+   "measurements": 639
   },
   {
-   "domain": "censortracker.org",
+   "domain": "doxajournal.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 93,
-   "anomaly": 411,
-   "measurements": 633
+   "anomaly": 335,
+   "measurements": 600
   },
   {
    "domain": "www.sportingbet.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 93,
-   "anomaly": 150,
-   "measurements": 288
+   "anomaly": 151,
+   "measurements": 289
   },
   {
-   "domain": "megatfile.cc",
+   "domain": "www.lostfilm.tv",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 93,
-   "anomaly": 40,
+   "anomaly": 90,
    "measurements": 213
   },
   {
-   "domain": "atr.ua",
+   "domain": "kamikadze-d.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 92,
-   "anomaly": 455,
-   "measurements": 649
+   "anomaly": 603,
+   "measurements": 731
+  },
+  {
+   "domain": "antikor.com.ua",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 92,
+   "anomaly": 470,
+   "measurements": 661
   },
   {
    "domain": "ehorussia.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 92,
-   "anomaly": 434,
-   "measurements": 609
+   "anomaly": 435,
+   "measurements": 610
+  },
+  {
+   "domain": "avtozak.info",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 92,
+   "anomaly": 423,
+   "measurements": 637
   },
   {
    "domain": "kosa.media",
@@ -899,39 +939,23 @@
    "kind": "confirmed",
    "confirmed": 92,
    "anomaly": 423,
-   "measurements": 604
+   "measurements": 605
   },
   {
-   "domain": "avtozak.info",
+   "domain": "ru.rfi.fr",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 92,
-   "anomaly": 420,
-   "measurements": 634
+   "anomaly": 402,
+   "measurements": 558
   },
   {
    "domain": "glasnaya.media",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 92,
-   "anomaly": 395,
-   "measurements": 593
-  },
-  {
-   "domain": "doxajournal.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 92,
-   "anomaly": 334,
-   "measurements": 598
-  },
-  {
-   "domain": "www.lostfilm.tv",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 92,
-   "anomaly": 90,
-   "measurements": 211
+   "anomaly": 397,
+   "measurements": 595
   },
   {
    "domain": "thepolitics.ru",
@@ -939,31 +963,23 @@
    "kind": "confirmed",
    "confirmed": 92,
    "anomaly": 11,
-   "measurements": 582
-  },
-  {
-   "domain": "kamikadze-d.net",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 91,
-   "anomaly": 601,
-   "measurements": 728
+   "measurements": 584
   },
   {
    "domain": "baikal-journal.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 497,
-   "measurements": 661
+   "anomaly": 498,
+   "measurements": 662
   },
   {
    "domain": "allrus.news",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 481,
-   "measurements": 645
+   "anomaly": 482,
+   "measurements": 646
   },
   {
    "domain": "agentura.ru",
@@ -974,20 +990,20 @@
    "measurements": 642
   },
   {
-   "domain": "antikor.com.ua",
+   "domain": "itgetsbetter.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 466,
-   "measurements": 656
+   "anomaly": 459,
+   "measurements": 628
   },
   {
    "domain": "donpress.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 437,
-   "measurements": 608
+   "anomaly": 438,
+   "measurements": 609
   },
   {
    "domain": "i2pd.website",
@@ -995,7 +1011,15 @@
    "kind": "confirmed",
    "confirmed": 91,
    "anomaly": 431,
-   "measurements": 643
+   "measurements": 644
+  },
+  {
+   "domain": "day.kyiv.ua",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 415,
+   "measurements": 630
   },
   {
    "domain": "lantern.io",
@@ -1006,36 +1030,52 @@
    "measurements": 628
   },
   {
-   "domain": "ru.rfi.fr",
+   "domain": "openuni.io",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 402,
-   "measurements": 557
+   "anomaly": 405,
+   "measurements": 579
   },
   {
    "domain": "censor.net.ua",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 393,
-   "measurements": 630
+   "anomaly": 394,
+   "measurements": 631
+  },
+  {
+   "domain": "lgbt.foundation",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 392,
+   "measurements": 624
   },
   {
    "domain": "gagadget.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 380,
-   "measurements": 591
+   "anomaly": 382,
+   "measurements": 593
+  },
+  {
+   "domain": "novayapolsha.pl",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 378,
+   "measurements": 583
   },
   {
    "domain": "frant.me",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 368,
-   "measurements": 578
+   "anomaly": 369,
+   "measurements": 579
   },
   {
    "domain": "hornet.com",
@@ -1046,6 +1086,14 @@
    "measurements": 604
   },
   {
+   "domain": "protokol.band",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 360,
+   "measurements": 554
+  },
+  {
    "domain": "news.liga.net",
    "cc": "RU",
    "kind": "confirmed",
@@ -1054,28 +1102,60 @@
    "measurements": 578
   },
   {
+   "domain": "sprotyv.info",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 351,
+   "measurements": 565
+  },
+  {
+   "domain": "sotaproject.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 349,
+   "measurements": 552
+  },
+  {
    "domain": "tayga.info",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
+   "anomaly": 344,
+   "measurements": 559
+  },
+  {
+   "domain": "rureporter.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
    "anomaly": 343,
-   "measurements": 558
+   "measurements": 556
+  },
+  {
+   "domain": "surfshark.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 341,
+   "measurements": 550
   },
   {
    "domain": "te-st.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 312,
-   "measurements": 544
+   "anomaly": 313,
+   "measurements": 545
   },
   {
    "domain": "lgbtnet.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 91,
-   "anomaly": 219,
-   "measurements": 564
+   "anomaly": 220,
+   "measurements": 565
   },
   {
    "domain": "nation-news.ru",
@@ -1099,7 +1179,7 @@
    "kind": "confirmed",
    "confirmed": 91,
    "anomaly": 93,
-   "measurements": 604
+   "measurements": 605
   },
   {
    "domain": "eu-objective.online",
@@ -1107,7 +1187,7 @@
    "kind": "confirmed",
    "confirmed": 91,
    "anomaly": 31,
-   "measurements": 622
+   "measurements": 623
   },
   {
    "domain": "mediapatriot.ru",
@@ -1116,6 +1196,14 @@
    "confirmed": 91,
    "anomaly": 7,
    "measurements": 643
+  },
+  {
+   "domain": "www.listock.ru",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 91,
+   "anomaly": 1,
+   "measurements": 556
   },
   {
    "domain": "www.rfi.fr",
@@ -1130,24 +1218,32 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 497,
-   "measurements": 640
+   "anomaly": 498,
+   "measurements": 641
   },
   {
-   "domain": "itgetsbetter.org",
+   "domain": "fortanga.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 459,
-   "measurements": 626
+   "anomaly": 430,
+   "measurements": 614
   },
   {
-   "domain": "day.kyiv.ua",
+   "domain": "dossier.center",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 415,
-   "measurements": 629
+   "anomaly": 419,
+   "measurements": 614
+  },
+  {
+   "domain": "peaceplea.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 418,
+   "measurements": 567
   },
   {
    "domain": "newtimes.ru",
@@ -1174,14 +1270,6 @@
    "measurements": 611
   },
   {
-   "domain": "openuni.io",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 402,
-   "measurements": 575
-  },
-  {
    "domain": "riseup.net",
    "cc": "RU",
    "kind": "confirmed",
@@ -1194,8 +1282,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
+   "anomaly": 394,
+   "measurements": 564
+  },
+  {
+   "domain": "redkollegia.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
    "anomaly": 393,
-   "measurements": 563
+   "measurements": 553
   },
   {
    "domain": "iditelesom.org",
@@ -1203,15 +1299,7 @@
    "kind": "confirmed",
    "confirmed": 90,
    "anomaly": 392,
-   "measurements": 634
-  },
-  {
-   "domain": "lgbt.foundation",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 392,
-   "measurements": 623
+   "measurements": 635
   },
   {
    "domain": "sakharov.world",
@@ -1230,12 +1318,20 @@
    "measurements": 600
   },
   {
-   "domain": "novayapolsha.pl",
+   "domain": "ilga.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 376,
-   "measurements": 580
+   "anomaly": 372,
+   "measurements": 603
+  },
+  {
+   "domain": "mbk.news",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 372,
+   "measurements": 589
   },
   {
    "domain": "ultrasurf.us",
@@ -1262,20 +1358,20 @@
    "measurements": 582
   },
   {
-   "domain": "protokol.band",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 360,
-   "measurements": 553
-  },
-  {
    "domain": "semnasem.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
    "anomaly": 360,
    "measurements": 573
+  },
+  {
+   "domain": "war.hvylya.net",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 358,
+   "measurements": 574
   },
   {
    "domain": "mediazona.ca",
@@ -1294,68 +1390,44 @@
    "measurements": 566
   },
   {
-   "domain": "war.hvylya.net",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 357,
-   "measurements": 573
-  },
-  {
    "domain": "freevpnplanet.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 351,
-   "measurements": 577
+   "anomaly": 353,
+   "measurements": 579
+  },
+  {
+   "domain": "spektr.press",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 353,
+   "measurements": 548
   },
   {
    "domain": "stepanov2021.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 351,
-   "measurements": 541
-  },
-  {
-   "domain": "sprotyv.info",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 350,
-   "measurements": 563
-  },
-  {
-   "domain": "sotaproject.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 348,
-   "measurements": 550
-  },
-  {
-   "domain": "rureporter.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 343,
-   "measurements": 555
-  },
-  {
-   "domain": "surfshark.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 340,
-   "measurements": 548
+   "anomaly": 352,
+   "measurements": 542
   },
   {
    "domain": "ovdinfo.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
-   "anomaly": 333,
-   "measurements": 557
+   "anomaly": 334,
+   "measurements": 559
+  },
+  {
+   "domain": "newsmaker.md",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 326,
+   "measurements": 564
   },
   {
    "domain": "riafan.ru",
@@ -1374,20 +1446,28 @@
    "measurements": 211
   },
   {
+   "domain": "kavkaz.tv",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 90,
+   "anomaly": 47,
+   "measurements": 175
+  },
+  {
    "domain": "golos-kubani.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 90,
    "anomaly": 8,
-   "measurements": 638
+   "measurements": 640
   },
   {
-   "domain": "www.listock.ru",
+   "domain": "instructions.peaceplea.org",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 90,
-   "anomaly": 1,
-   "measurements": 553
+   "confirmed": 89,
+   "anomaly": 480,
+   "measurements": 651
   },
   {
    "domain": "hola.org",
@@ -1403,23 +1483,31 @@
    "kind": "confirmed",
    "confirmed": 89,
    "anomaly": 445,
-   "measurements": 628
+   "measurements": 629
   },
   {
-   "domain": "fortanga.org",
+   "domain": "kaleidoscopetrust.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 429,
-   "measurements": 612
+   "anomaly": 440,
+   "measurements": 594
+  },
+  {
+   "domain": "dennikn.sk",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 89,
+   "anomaly": 428,
+   "measurements": 630
   },
   {
    "domain": "dron.media",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 424,
-   "measurements": 593
+   "anomaly": 425,
+   "measurements": 594
   },
   {
    "domain": "notvpn.io",
@@ -1435,23 +1523,15 @@
    "kind": "confirmed",
    "confirmed": 89,
    "anomaly": 419,
-   "measurements": 628
+   "measurements": 629
   },
   {
-   "domain": "dossier.center",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 418,
-   "measurements": 612
-  },
-  {
-   "domain": "peaceplea.org",
+   "domain": "ochevidcy.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
    "anomaly": 416,
-   "measurements": 564
+   "measurements": 581
   },
   {
    "domain": "seed4.me",
@@ -1462,12 +1542,20 @@
    "measurements": 573
   },
   {
-   "domain": "ochevidcy.com",
+   "domain": "vitk.com.ua",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 414,
-   "measurements": 579
+   "anomaly": 415,
+   "measurements": 551
+  },
+  {
+   "domain": "gijn.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 89,
+   "anomaly": 413,
+   "measurements": 624
   },
   {
    "domain": "ichkeria.info",
@@ -1475,15 +1563,7 @@
    "kind": "confirmed",
    "confirmed": 89,
    "anomaly": 412,
-   "measurements": 606
-  },
-  {
-   "domain": "gijn.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 411,
-   "measurements": 622
+   "measurements": 607
   },
   {
    "domain": "prosleduet.media",
@@ -1492,6 +1572,14 @@
    "confirmed": 89,
    "anomaly": 409,
    "measurements": 567
+  },
+  {
+   "domain": "orbot.app",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 89,
+   "anomaly": 407,
+   "measurements": 591
   },
   {
    "domain": "rusplt.ru",
@@ -1506,24 +1594,16 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 406,
-   "measurements": 586
-  },
-  {
-   "domain": "orbot.app",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 405,
-   "measurements": 589
+   "anomaly": 407,
+   "measurements": 587
   },
   {
    "domain": "story.te-st.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 394,
-   "measurements": 554
+   "anomaly": 395,
+   "measurements": 555
   },
   {
    "domain": "proton.me",
@@ -1532,30 +1612,6 @@
    "confirmed": 89,
    "anomaly": 393,
    "measurements": 579
-  },
-  {
-   "domain": "redkollegia.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 393,
-   "measurements": 552
-  },
-  {
-   "domain": "ilga.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 372,
-   "measurements": 601
-  },
-  {
-   "domain": "mbk.news",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 89,
-   "anomaly": 372,
-   "measurements": 588
   },
   {
    "domain": "holod.media",
@@ -1570,32 +1626,40 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 365,
-   "measurements": 571
+   "anomaly": 367,
+   "measurements": 573
+  },
+  {
+   "domain": "glavred.info",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 89,
+   "anomaly": 355,
+   "measurements": 598
   },
   {
    "domain": "is.fi",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 353,
-   "measurements": 575
+   "anomaly": 354,
+   "measurements": 576
   },
   {
    "domain": "vpnredcat.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 353,
-   "measurements": 548
+   "anomaly": 354,
+   "measurements": 549
   },
   {
-   "domain": "spektr.press",
+   "domain": "euroradio.fm",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 352,
-   "measurements": 546
+   "anomaly": 353,
+   "measurements": 611
   },
   {
    "domain": "novayagazeta.eu",
@@ -1606,12 +1670,12 @@
    "measurements": 574
   },
   {
-   "domain": "newsmaker.md",
+   "domain": "itsmycity.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 326,
-   "measurements": 563
+   "anomaly": 316,
+   "measurements": 582
   },
   {
    "domain": "nevnov.ru",
@@ -1622,12 +1686,12 @@
    "measurements": 557
   },
   {
-   "domain": "kavkaz.tv",
+   "domain": "planeta.press",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 89,
-   "anomaly": 47,
-   "measurements": 174
+   "anomaly": 164,
+   "measurements": 540
   },
   {
    "domain": "blackseango.org",
@@ -1636,14 +1700,6 @@
    "confirmed": 88,
    "anomaly": 492,
    "measurements": 631
-  },
-  {
-   "domain": "instructions.peaceplea.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 88,
-   "anomaly": 480,
-   "measurements": 649
   },
   {
    "domain": "activatica.org",
@@ -1659,55 +1715,55 @@
    "kind": "confirmed",
    "confirmed": 88,
    "anomaly": 457,
-   "measurements": 646
+   "measurements": 647
   },
   {
-   "domain": "kaleidoscopetrust.com",
+   "domain": "glavpost.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 440,
-   "measurements": 593
+   "anomaly": 452,
+   "measurements": 598
+  },
+  {
+   "domain": "informator.ua",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 88,
+   "anomaly": 432,
+   "measurements": 606
   },
   {
    "domain": "equalit.ie",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 430,
-   "measurements": 591
-  },
-  {
-   "domain": "dennikn.sk",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 88,
-   "anomaly": 428,
-   "measurements": 629
+   "anomaly": 431,
+   "measurements": 592
   },
   {
    "domain": "krymsos.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 425,
-   "measurements": 604
+   "anomaly": 426,
+   "measurements": 606
   },
   {
    "domain": "equalitie.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 423,
-   "measurements": 597
+   "anomaly": 424,
+   "measurements": 598
   },
   {
-   "domain": "vitk.com.ua",
+   "domain": "golosislama.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 414,
-   "measurements": 549
+   "anomaly": 413,
+   "measurements": 611
   },
   {
    "domain": "vpn-api.proton.me",
@@ -1715,31 +1771,39 @@
    "kind": "confirmed",
    "confirmed": 88,
    "anomaly": 413,
-   "measurements": 615
-  },
-  {
-   "domain": "golosislama.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 88,
-   "anomaly": 411,
-   "measurements": 609
+   "measurements": 616
   },
   {
    "domain": "doxa.team",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 392,
-   "measurements": 612
+   "anomaly": 393,
+   "measurements": 613
+  },
+  {
+   "domain": "romb.tv",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 88,
+   "anomaly": 384,
+   "measurements": 556
+  },
+  {
+   "domain": "rusnsn.info",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 88,
+   "anomaly": 382,
+   "measurements": 560
   },
   {
    "domain": "gubernia.media",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 377,
-   "measurements": 568
+   "anomaly": 378,
+   "measurements": 569
   },
   {
    "domain": "liveuamap.com",
@@ -1750,6 +1814,14 @@
    "measurements": 623
   },
   {
+   "domain": "tjournal.ru",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 88,
+   "anomaly": 365,
+   "measurements": 562
+  },
+  {
    "domain": "rus.delfi.ee",
    "cc": "RU",
    "kind": "confirmed",
@@ -1758,28 +1830,20 @@
    "measurements": 579
   },
   {
-   "domain": "glavred.info",
+   "domain": "takiedela.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 353,
-   "measurements": 595
-  },
-  {
-   "domain": "euroradio.fm",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 88,
-   "anomaly": 352,
-   "measurements": 609
+   "anomaly": 358,
+   "measurements": 561
   },
   {
    "domain": "paperpaper.io",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 352,
-   "measurements": 553
+   "anomaly": 354,
+   "measurements": 555
   },
   {
    "domain": "ru.bellingcat.com",
@@ -1794,8 +1858,8 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 349,
-   "measurements": 537
+   "anomaly": 350,
+   "measurements": 538
   },
   {
    "domain": "utro02.tv",
@@ -1810,32 +1874,24 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 348,
-   "measurements": 567
+   "anomaly": 349,
+   "measurements": 568
   },
   {
    "domain": "fbk.info",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 332,
-   "measurements": 567
-  },
-  {
-   "domain": "itsmycity.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 88,
-   "anomaly": 315,
-   "measurements": 580
+   "anomaly": 333,
+   "measurements": 568
   },
   {
    "domain": "thebell.io",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 309,
-   "measurements": 558
+   "anomaly": 310,
+   "measurements": 559
   },
   {
    "domain": "hleb.asia",
@@ -1846,12 +1902,20 @@
    "measurements": 574
   },
   {
-   "domain": "planeta.press",
+   "domain": "polit.info",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 88,
-   "anomaly": 163,
-   "measurements": 537
+   "anomaly": 27,
+   "measurements": 548
+  },
+  {
+   "domain": "www.ust-kut24.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 88,
+   "anomaly": 14,
+   "measurements": 619
   },
   {
    "domain": "o-zine.ru",
@@ -1859,7 +1923,7 @@
    "kind": "confirmed",
    "confirmed": 88,
    "anomaly": 8,
-   "measurements": 602
+   "measurements": 604
   },
   {
    "domain": "schwingen.net",
@@ -1870,6 +1934,14 @@
    "measurements": 693
   },
   {
+   "domain": "omvesti.ru",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 87,
+   "anomaly": 584,
+   "measurements": 700
+  },
+  {
    "domain": "rdo.rs",
    "cc": "RU",
    "kind": "confirmed",
@@ -1878,36 +1950,28 @@
    "measurements": 686
   },
   {
-   "domain": "glavpost.com",
+   "domain": "golosamer.gitlab.io",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 451,
-   "measurements": 595
-  },
-  {
-   "domain": "informator.ua",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 432,
-   "measurements": 604
+   "anomaly": 435,
+   "measurements": 593
   },
   {
    "domain": "www.fidh.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 431,
-   "measurements": 574
+   "anomaly": 432,
+   "measurements": 575
   },
   {
    "domain": "adguard-vpn.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 420,
-   "measurements": 652
+   "anomaly": 423,
+   "measurements": 657
   },
   {
    "domain": "diena.lv",
@@ -1930,8 +1994,8 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 397,
-   "measurements": 572
+   "anomaly": 399,
+   "measurements": 574
   },
   {
    "domain": "rosdep.org",
@@ -1940,22 +2004,6 @@
    "confirmed": 87,
    "anomaly": 393,
    "measurements": 545
-  },
-  {
-   "domain": "romb.tv",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 384,
-   "measurements": 555
-  },
-  {
-   "domain": "rusnsn.info",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 382,
-   "measurements": 559
   },
   {
    "domain": "nikk.agency",
@@ -1978,16 +2026,8 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 371,
-   "measurements": 526
-  },
-  {
-   "domain": "tjournal.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 365,
-   "measurements": 561
+   "anomaly": 372,
+   "measurements": 527
   },
   {
    "domain": "uainfo.org",
@@ -2002,32 +2042,48 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 360,
-   "measurements": 555
-  },
-  {
-   "domain": "takiedela.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 357,
-   "measurements": 559
+   "anomaly": 361,
+   "measurements": 556
   },
   {
    "domain": "svtv.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 341,
-   "measurements": 554
+   "anomaly": 342,
+   "measurements": 555
   },
   {
    "domain": "vlasti.net",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 87,
-   "anomaly": 341,
-   "measurements": 567
+   "anomaly": 342,
+   "measurements": 568
+  },
+  {
+   "domain": "verstka.media",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 87,
+   "anomaly": 318,
+   "measurements": 559
+  },
+  {
+   "domain": "torontovka.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 87,
+   "anomaly": 312,
+   "measurements": 541
+  },
+  {
+   "domain": "www.cia.gov",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 87,
+   "anomaly": 211,
+   "measurements": 337
   },
   {
    "domain": "kavkazweb.net",
@@ -2046,14 +2102,6 @@
    "measurements": 322
   },
   {
-   "domain": "polit.info",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 87,
-   "anomaly": 27,
-   "measurements": 545
-  },
-  {
    "domain": "www.anonymizer.ru",
    "cc": "RU",
    "kind": "confirmed",
@@ -2062,28 +2110,12 @@
    "measurements": 607
   },
   {
-   "domain": "omvesti.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 583,
-   "measurements": 698
-  },
-  {
    "domain": "marxist.news",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
    "anomaly": 458,
    "measurements": 592
-  },
-  {
-   "domain": "golosamer.gitlab.io",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 433,
-   "measurements": 590
   },
   {
    "domain": "crimea-news.info",
@@ -2106,8 +2138,24 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
-   "anomaly": 387,
-   "measurements": 602
+   "anomaly": 388,
+   "measurements": 603
+  },
+  {
+   "domain": "www.advocate.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 388,
+   "measurements": 567
+  },
+  {
+   "domain": "lgbtru.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 385,
+   "measurements": 566
   },
   {
    "domain": "secure.avaaz.org",
@@ -2130,32 +2178,56 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
-   "anomaly": 371,
-   "measurements": 545
+   "anomaly": 372,
+   "measurements": 546
   },
   {
    "domain": "www.20khvylyn.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
-   "anomaly": 370,
-   "measurements": 563
+   "anomaly": 371,
+   "measurements": 564
+  },
+  {
+   "domain": "www.bbcrussian.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 369,
+   "measurements": 555
   },
   {
    "domain": "ooni.torproject.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
-   "anomaly": 362,
-   "measurements": 576
+   "anomaly": 364,
+   "measurements": 578
+  },
+  {
+   "domain": "nevzorov.tv",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 349,
+   "measurements": 557
   },
   {
    "domain": "www.15min.lt",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
+   "anomaly": 349,
+   "measurements": 562
+  },
+  {
+   "domain": "turbovpn.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
    "anomaly": 348,
-   "measurements": 561
+   "measurements": 572
   },
   {
    "domain": "www.familyequality.org",
@@ -2166,12 +2238,28 @@
    "measurements": 550
   },
   {
+   "domain": "transequality.org",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 345,
+   "measurements": 563
+  },
+  {
    "domain": "ua.tribuna.com",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
    "anomaly": 343,
    "measurements": 587
+  },
+  {
+   "domain": "weareukraine.info",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 86,
+   "anomaly": 337,
+   "measurements": 547
   },
   {
    "domain": "usa.one",
@@ -2182,44 +2270,12 @@
    "measurements": 554
   },
   {
-   "domain": "weareukraine.info",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 336,
-   "measurements": 546
-  },
-  {
-   "domain": "verstka.media",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 318,
-   "measurements": 558
-  },
-  {
-   "domain": "torontovka.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 312,
-   "measurements": 540
-  },
-  {
    "domain": "www.mdif.org",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 86,
-   "anomaly": 300,
-   "measurements": 523
-  },
-  {
-   "domain": "www.cia.gov",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 211,
-   "measurements": 336
+   "anomaly": 302,
+   "measurements": 525
   },
   {
    "domain": "rueconomics.ru",
@@ -2246,11 +2302,27 @@
    "measurements": 235
   },
   {
-   "domain": "www.ust-kut24.com",
+   "domain": "qha.com.ua",
    "cc": "RU",
    "kind": "confirmed",
-   "confirmed": 86,
-   "anomaly": 14,
+   "confirmed": 85,
+   "anomaly": 604,
+   "measurements": 715
+  },
+  {
+   "domain": "poligon.media",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 85,
+   "anomaly": 438,
+   "measurements": 607
+  },
+  {
+   "domain": "lgbtqia.space",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 85,
+   "anomaly": 434,
    "measurements": 616
   },
   {
@@ -2270,52 +2342,20 @@
    "measurements": 614
   },
   {
-   "domain": "lgbtru.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 385,
-   "measurements": 564
-  },
-  {
    "domain": "teachers-union.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 382,
-   "measurements": 567
+   "anomaly": 383,
+   "measurements": 568
   },
   {
    "domain": "polit.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 376,
-   "measurements": 562
-  },
-  {
-   "domain": "www.bbcrussian.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 369,
-   "measurements": 554
-  },
-  {
-   "domain": "nevzorov.tv",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 349,
-   "measurements": 556
-  },
-  {
-   "domain": "turbovpn.com",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 348,
-   "measurements": 571
+   "anomaly": 378,
+   "measurements": 564
   },
   {
    "domain": "trv-science.org",
@@ -2326,28 +2366,20 @@
    "measurements": 567
   },
   {
-   "domain": "transequality.org",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 345,
-   "measurements": 562
-  },
-  {
    "domain": "theins.press",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 337,
-   "measurements": 541
+   "anomaly": 338,
+   "measurements": 542
   },
   {
    "domain": "world.comments.ua",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 331,
-   "measurements": 552
+   "anomaly": 332,
+   "measurements": 553
   },
   {
    "domain": "risk-inform.com",
@@ -2362,56 +2394,24 @@
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 278,
-   "measurements": 640
+   "anomaly": 279,
+   "measurements": 641
+  },
+  {
+   "domain": "medium.com",
+   "cc": "RU",
+   "kind": "confirmed",
+   "confirmed": 85,
+   "anomaly": 242,
+   "measurements": 420
   },
   {
    "domain": "wsjournal.ru",
    "cc": "RU",
    "kind": "confirmed",
    "confirmed": 85,
-   "anomaly": 231,
-   "measurements": 533
-  },
-  {
-   "domain": "jpgazeta.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 85,
-   "anomaly": 9,
-   "measurements": 681
-  },
-  {
-   "domain": "qha.com.ua",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 84,
-   "anomaly": 604,
-   "measurements": 714
-  },
-  {
-   "domain": "poligon.media",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 84,
-   "anomaly": 436,
-   "measurements": 604
-  },
-  {
-   "domain": "lgbtqia.space",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 84,
-   "anomaly": 434,
-   "measurements": 615
-  },
-  {
-   "domain": "womanadvice.ru",
-   "cc": "RU",
-   "kind": "confirmed",
-   "confirmed": 84,
-   "anomaly": 432,
-   "measurements": 553
+   "anomaly": 232,
+   "measurements": 534
   },
   {
    "domain": "www.gotgayporn.com",
