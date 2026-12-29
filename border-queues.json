@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T08:27:22Z",
- "checked_at": "2026-12-29T08:27:22Z",
+ "updated": "2026-12-29T08:30:41Z",
+ "checked_at": "2026-12-29T08:30:41Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "limited",
-   "note": "Угринів → PL: 122 вант. · 1 д 3 год"
+   "note": "Шегині → PL: 102 вант. · 1 д 0 год"
   },
   "volyn": {
    "status": "limited",
-   "note": "Устилуг → PL: 104 вант. · 1 д 0 год"
+   "note": "Ягодин → PL: 217 вант. · 1 д 4 год"
   },
   "zakarpattia": {
    "status": "ok",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 3
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -80,13 +87,6 @@
    "trucks": 21
   },
   {
-   "oblast": "lviv",
-   "name": "Угринів",
-   "to": "PL",
-   "hours": 27,
-   "trucks": 122
-  },
-  {
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
@@ -97,8 +97,8 @@
    "oblast": "volyn",
    "name": "Устилуг",
    "to": "PL",
-   "hours": 23.8,
-   "trucks": 104
+   "hours": 23.5,
+   "trucks": 103
   },
   {
    "oblast": "lviv",
@@ -120,6 +120,13 @@
    "to": "PL",
    "hours": 0.0,
    "trucks": 2
+  },
+  {
+   "oblast": "volyn",
+   "name": "Ягодин",
+   "to": "PL",
+   "hours": 28,
+   "trucks": 217
   },
   {
    "oblast": "volyn",
@@ -161,7 +168,7 @@
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 15
+   "trucks": 12
   },
   {
    "oblast": "chernivtsi",
@@ -244,7 +251,7 @@
    "oblast": "zakarpattia",
    "name": "Ужгород",
    "to": "SK",
-   "hours": 0.2,
+   "hours": 0.0,
    "trucks": 1
   },
   {
@@ -273,7 +280,7 @@
    "name": "Чоп (Тиса)",
    "to": "HU",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 2
   }
  ]
 }
