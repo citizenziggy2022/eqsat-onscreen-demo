@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T09:31:03Z",
+ "generated_at": "2026-12-29T09:33:07Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 8 / dropped 0, showing 2"
+   "status": "ok: kept 9 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70456",
+   "title": "росіяни атакували гуртожиток у Вознесенівському районі Запоріжжя",
+   "body": "Зруйновано четвертий та п’ятий поверхи будівлі. Виникла пожежа. Інформація щодо постраждалих та наслідків атаки уточнюється.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70456",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T09:31:48Z",
+   "expires_at": "2026-12-29T21:31:48Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Russians attacked a dormitory in the Voynezensky district of Zaporizhzhia",
+    "body": "The fourth and fifth floors of the building were destroyed. A fire broke out. Information about the victims and the consequences of the attack is being clarified.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70455",
    "title": "На жаль, 29-річний та 25-річний чоловіки загинули внаслідок цього жорстокого російського удару по…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Mountain rescuers helped a 27-year-old tourist from Dnipro, who got lost near Mount Khomyak",
     "body": "While maintaining phone contact with the man, rescuers of the mountain search and rescue department of the village of Vorokhta established his location, found him and escorted him to the village of Tatariv. Fortunately, the tourist's condition was satisfactory. Are planning a winter trip…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70454",
-   "title": "Ворог знову пошкодив лінію електропостачання острова Хортиця. Мешканці залишилися без світла",
-   "body": "Енергетики роблять усе можливе, щоб повернути світло в оселі людей до кінця сьогоднішнього дня.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70454",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T08:40:56Z",
-   "expires_at": "2026-12-29T20:40:56Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The enemy has again damaged the power supply line of Khortytsia Island, residents were left without light",
-    "body": "Energetics are doing everything possible to return the light to people's homes by the end of today.",
     "by": "m2m100"
    }
   },
