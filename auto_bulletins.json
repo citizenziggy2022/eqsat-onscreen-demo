@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T12:57:54Z",
+ "generated_at": "2026-12-29T13:07:00Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 15 / dropped 1, showing 2"
+   "status": "ok: kept 16 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70479",
+   "title": "Вже 4 поранених внаслідок ворожої атаки – 1 чоловік та 3 жінки.",
+   "body": "Медики надають усю необхідну медичну допомогу.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70479",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T13:06:20Z",
+   "expires_at": "2026-12-30T01:06:20Z",
+   "auto": true,
+   "en_mt": {
+    "title": "There are already 4 injured as a result of the enemy attack – 1 man and 3 women.",
+    "body": "Medics provide all necessary medical assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84264",
    "title": "На Одещині внаслідок російської атаки пошкоджений житловий будинок та надвірна споруда",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Currently 2 injured are known.",
     "body": "The man was hospitalized in serious condition. A 47-year-old woman received fragmentation injuries and a concussion. One person may be under the rubble. Search and rescue operations are ongoing.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70476",
-   "title": "Також у результаті цієї атаки поранено 53-річного чоловіка.",
-   "body": "Йому надають усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70476",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T11:17:11Z",
-   "expires_at": "2026-12-29T23:17:11Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Also as a result of this attack a 53-year-old man was injured.",
-    "body": "He is being provided with all necessary assistance.",
     "by": "m2m100"
    }
   },
