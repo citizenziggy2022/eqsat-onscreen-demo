@@ -1,18 +1,18 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T15:56:00Z",
+ "generated_at": "2026-12-29T16:04:23Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 7 / dropped 3, showing 2"
+   "status": "ok: kept 8 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 13, showing 1"
+   "status": "ok: kept 1 / dropped 14, showing 1"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84287",
+   "title": "рятувальники евакуаційної групи «Фенікс» вивезли із Краматорської громади жінку разом із її 13-річною…",
+   "body": "Попри постійну небезпеку та російські обстріли, евакуація на Донеччині не припиняється ні на мить! Бережіть себе та своїх близьких - виїжджайте! Сайт • Fb • X • IG • YT • TT",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84287",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T16:03:07Z",
+   "expires_at": "2026-12-30T04:03:07Z",
+   "auto": true,
+   "en_mt": {
+    "title": "rescuers of the evacuation group \"Feniks\" took out a woman from the Kramatorska community together with her 13-year-old…",
+    "body": "Despite the constant danger and Russian shelling, evacuation in Donetsk region does not stop for a moment! Take care of yourself and your loved ones - leave! Site • Fb • X • IG • YT • TT",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-34208",
    "title": "За сприяння Харківської ОВА на фасаді храму Іоанна Богослова провели реставраційні роботи",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "The number of injured has increased to 9 people – 3 men and 6 women.",
     "body": "",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84269",
-   "title": "‼ внаслідок атаки рф постраждали 4 людини",
-   "body": "На місці удару сталося часткове руйнування двох поверхів 5-поверхової будівлі гуртожитку. Вибуховою хвилею та уламками також пошкоджені 4 сусідні будинки та припарковані поруч автомобілі. Психологи ДСНС надали допомогу 25 людям, з них 2 дітям.…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84269",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T13:27:22Z",
-   "expires_at": "2026-12-30T01:27:22Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼ as a result of the rf attack 4 people were injured",
-    "body": "On the site of the strike, there was a partial destruction of two floors of a 5-storey dormitory building. The shock wave and debris also damaged 4 neighboring houses and cars parked nearby. Psychologists from the SES provided assistance to 25 people, including 2 children…",
     "by": "m2m100"
    }
   },
