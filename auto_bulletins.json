@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T19:24:27Z",
+ "generated_at": "2026-12-29T19:26:54Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 4, showing 2"
+   "status": "ok: kept 5 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84297",
+   "title": "7 людей, серед них — дитина, постраждали внаслідок російських атак у Харкові!",
+   "body": "У місті Люботин Харківського району внаслідок влучання реактивного безпілотника у приватному секторі виникла пожежа в житловому будинку. Пошкоджені сусідні домоволодіння та легковий автомобіль. Гостру реакцію на стрес отримали четверо місцевих мешканців…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84297",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T19:26:18Z",
+   "expires_at": "2026-12-30T07:26:18Z",
+   "auto": true,
+   "en_mt": {
+    "title": "7 people, among them a child, were injured as a result of Russian attacks in Kharkiv!",
+    "body": "In the city of Liubotyn of Kharkiv district as a result of a hit of a rocket-powered drone in the private sector a fire broke out in a residential building. Neighboring households and a passenger car were damaged. Four local residents received acute stress reaction…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84292",
    "title": "UPD: до двох осіб зросла кількість загиблих внаслідок ворожого удару по гуртожитку!",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "A 30-year-old woman was injured due to an enemy attack on the Oleksandrivskyi district of Zaporizhzhia",
     "body": "Medics provide all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84287",
-   "title": "рятувальники евакуаційної групи «Фенікс» вивезли із Краматорської громади жінку разом із її 13-річною…",
-   "body": "Попри постійну небезпеку та російські обстріли, евакуація на Донеччині не припиняється ні на мить! Бережіть себе та своїх близьких - виїжджайте! Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84287",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T16:03:07Z",
-   "expires_at": "2026-12-30T04:03:07Z",
-   "auto": true,
-   "en_mt": {
-    "title": "rescuers of the evacuation group \"Feniks\" took out a woman from the Kramatorska community together with her 13-year-old…",
-    "body": "Despite the constant danger and Russian shelling, evacuation in Donetsk region does not stop for a moment! Take care of yourself and your loved ones - leave! Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   },
