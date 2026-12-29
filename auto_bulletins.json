@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T10:27:24Z",
+ "generated_at": "2026-12-29T10:30:40Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 11 / dropped 0, showing 2"
+   "status": "ok: kept 12 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70465",
+   "title": "У Запоріжжі запрацював державний портал «Як вдома?».",
+   "body": "Через нього можна повідомити, якщо за вашою адресою немає світла, води, тепла, газу чи зв’язку. Або якщо недоступне укриття чи не працює Пункт Незламності. Портал допомагає швидко повідомити про проблему за конкретною адресою. Цю інформацію отримують…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70465",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T10:29:25Z",
+   "expires_at": "2026-12-29T22:29:25Z",
+   "auto": true,
+   "en_mt": {
+    "title": "In Zaporizhzhia the state portal \"How are you at home?\" has started working.",
+    "body": "Through it, you can report if there is no light, water, heat, gas or communication at your address. Or if shelter is not available or the Point of Invincibility is not working. The portal helps to quickly report a problem at a specific address. This information is received…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70464",
    "title": "Ворог атакував Олександрівський район Запоріжжя",
    "body": "88-річна жінка отримала вибухову травму. Медики надають усю необхідну допомогу.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "The enemy attacked the Oleksandrivskyi district of Zaporizhzhia",
     "body": "An 88-year-old woman received a blast injury. Medics are providing all necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70457",
-   "title": "росіяни атакували гуртожиток у Вознесенівському районі Запоріжжя.",
-   "body": "Зруйновано четвертий та п’ятий поверхи будівлі. Виникла пожежа. Інформація щодо постраждалих та наслідків атаки уточнюється.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70457",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T09:56:03Z",
-   "expires_at": "2026-12-29T21:56:03Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Russians attacked a dormitory in the Voynezensky district of Zaporizhzhia.",
-    "body": "The fourth and fifth floors of the building were destroyed. A fire broke out. Information about the victims and the consequences of the attack is being clarified.",
     "by": "m2m100"
    }
   },
