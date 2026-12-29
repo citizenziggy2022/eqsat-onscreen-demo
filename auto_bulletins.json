@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-29T07:53:44Z",
+ "generated_at": "2026-12-29T08:09:15Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 3 / dropped 0, showing 2"
+   "status": "ok: kept 4 / dropped 0, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70451",
+   "title": "Ворог атакував Шевченківський район Запоріжжя.",
+   "body": "Унаслідок обстрілу пошкоджено приватні житлові будинки. На місці виникла пожежа. Наслідки ворожого удару встановлюються.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70451",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-29T08:08:16Z",
+   "expires_at": "2026-12-29T20:08:16Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Shevchenkivskyi district of Zaporizhzhia.",
+    "body": "As a result of the shelling, private residential buildings were damaged. A fire broke out at the scene. The consequences of the enemy strike are being established.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70450",
    "title": "57-річний та 38-річний чоловіки поранені внаслідок російського удару по Дніпровському району Запоріжжя.",
    "body": "Один із постраждалих у тяжкому стані, інший – у стані середньої тяжкості. Ворог атакував територію підприємства. Зайнявся автомобіль. Медики надають…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "A 57-year-old and a 38-year-old man were injured as a result of a Russian strike on the Dnipro district of Zaporizhzhia.",
     "body": "One of the victims is in a serious condition, the other is in a state of moderate severity. The enemy attacked the territory of the enterprise. A car was damaged. Medics are providing…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70449",
-   "title": "57-річний та 38-річний чоловіки поранені внаслідок російського удару по Дніпровському району Запоріжжя",
-   "body": "Один із постраждалих у тяжкому стані, інший – у стані середньої тяжкості. Ворог атакував територію підприємства. Зайнявся автомобіль. Медики надають усю необхідну допомогу.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70449",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T07:37:08Z",
-   "expires_at": "2026-12-29T19:37:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "57-year-old and 38-year-old men were injured as a result of the Russian strike on the Dnipro district of Zaporizhzhia",
-    "body": "One of the victims is in a serious condition, the other is in a state of moderate severity. The enemy attacked the territory of the enterprise. A car was damaged. Medics are providing all necessary assistance.",
     "by": "m2m100"
    }
   },
