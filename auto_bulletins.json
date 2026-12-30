@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T04:55:24Z",
+ "generated_at": "2026-12-30T04:57:32Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,13 +12,13 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 31, showing 1"
+   "status": "ok: kept 1 / dropped 30, showing 1"
   },
   {
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 0, showing 1"
+   "status": "ok: kept 0 / dropped 0, showing 0"
   },
   {
    "name": "Донецька ОВА",
@@ -109,24 +109,6 @@
    "en_mt": {
     "title": "UPD: the number of those killed as a result of the enemy strike on the dormitory has increased to two people!",
     "body": "Nine people were injured. Psychologists of the SES provided support to 35 citizens, 5 of whom were children. Emergency search and rescue operations have been completed. All emergency services worked at the scene of the incident. Site • Fb • X • IG • YT • TT",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70483",
-   "title": "На жаль, загинула 70-річна жінка.",
-   "body": "Її дістали з-під завалів. Щирі співчуття рідним та близьким загиблої.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70483",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T16:57:30Z",
-   "expires_at": "2026-12-30T04:57:30Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Unfortunately, a 70-year-old woman died.",
-    "body": "She was pulled out from under the rubble. Sincere condolences to the relatives and loved ones of the deceased.",
     "by": "m2m100"
    }
   }
