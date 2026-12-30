@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T16:14:59Z",
+ "generated_at": "2026-12-30T16:18:12Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -77,6 +77,24 @@
    }
   },
   {
+   "id": "auto-dsns_telegram-84368",
+   "title": "‼Евакуація гірників унаслідок знеструмлення: врятували 332 людини",
+   "body": "Через блекаут у кількох регіонах без електропостачання залишилися шахти Криворіжжя та Кіровоградщини. На той момент у гірничих виробках на горизонтах від -465 до -1135 метрів перебували понад 300 шахтарів. Гірничорятувальні підрозділи ДСНС оперативно прибули…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84368",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-30T12:14:46Z",
+   "expires_at": "2026-12-31T00:14:46Z",
+   "auto": true,
+   "en_mt": {
+    "title": "‼Evacuation of miners due to power outage: 332 people rescued",
+    "body": "Due to a blackout in several regions, mines in Kryvorizhzhia and Kirovohrad region were left without electricity. At that time, more than 300 miners were in the mine workings at depths from -465 to -1135 meters. Mine rescue units of the DSNS arrived promptly…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70495",
    "title": "29-річний чоловік та 54-річна жінка поранені внаслідок російського удару",
    "body": "Ворог атакував вантажівку в Олександрівському районі Запоріжжя. Там здійнялася пожежа. Пораненим надають необхідну медичну допомогу.",
@@ -109,24 +127,6 @@
    "en_mt": {
     "title": "At noon, Russian invaders attacked a car with a drone in Komyshany",
     "body": "Through an enemy strike, a 65-year-old man sustained a blast injury, a concussion and an acute stress reaction. The victim was provided with medical assistance and prescribed outpatient treatment.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84341",
-   "title": "‼ триває атака рф на населені пункти області",
-   "body": "▪На Обухівщині внаслідок атаки виникли пожежі у 2 двоповерхових житлових будинках. Рятувальники ліквідували займання. На щастя, обійшлося без постраждалих. Також пошкоджені скління багатоповерхового житлового будинку поруч. ▪На Бориспільщині пошкоджені 5…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84341",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-30T10:30:08Z",
-   "expires_at": "2026-12-30T22:30:08Z",
-   "auto": true,
-   "en_mt": {
-    "title": "‼ the attack of the RF on the settlements of the region continues",
-    "body": "·In Obukhivshchyna, as a result of the attack, fires broke out in 2 two-story residential buildings. Rescuers extinguished the flames. Fortunately, there were no casualties. Also, the glazing of a nearby multi-story residential building was damaged. ·In Boryspilshchyna, 5…",
     "by": "m2m100"
    }
   },
