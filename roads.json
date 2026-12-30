@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T07:53:19Z",
- "checked_at": "2026-12-30T07:53:19Z",
+ "updated": "2026-12-30T07:56:24Z",
+ "checked_at": "2026-12-30T07:56:24Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -14,15 +14,15 @@
   },
   "zakarpattia": {
    "status": "ok",
-   "note": "Чоп (Тиса) → HU: 1 вант. · 0 год"
+   "note": "Дякове → RO: 1 вант. · 0 год"
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 7 вант. · 0 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
-   "status": "ok",
-   "note": "Виноградівка → MD: 0 вант. · 0 год"
+   "status": "limited",
+   "note": "Орлівка → RO: 75 вант. · 14 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -56,7 +56,7 @@
    "name": "Краківець",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 2
+   "trucks": 3
   },
   {
    "oblast": "lviv",
@@ -171,11 +171,18 @@
    "trucks": 0
   },
   {
+   "oblast": "odesa",
+   "name": "Орлівка",
+   "to": "RO",
+   "hours": 14.1,
+   "trucks": 75
+  },
+  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.1,
-   "trucks": 7
+   "hours": 0.0,
+   "trucks": 5
   },
   {
    "oblast": "chernivtsi",
@@ -211,6 +218,13 @@
    "to": "MD",
    "hours": 0.0,
    "trucks": 0
+  },
+  {
+   "oblast": "odesa",
+   "name": "Рені",
+   "to": "MD",
+   "hours": 0.0,
+   "trucks": 5
   },
   {
    "oblast": "odesa",
@@ -266,7 +280,7 @@
    "name": "Ужгород",
    "to": "SK",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 4
   },
   {
    "oblast": "zakarpattia",
@@ -293,7 +307,7 @@
    "oblast": "zakarpattia",
    "name": "Чоп (Тиса)",
    "to": "HU",
-   "hours": 0.1,
+   "hours": 0.0,
    "trucks": 1
   }
  ]
