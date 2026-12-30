@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T19:31:57Z",
+ "generated_at": "2026-12-30T19:37:26Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 3 / dropped 16, showing 2"
+   "status": "ok: kept 4 / dropped 16, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74529",
+   "title": "Близько 20:20 у центрі Херсона російські терористи атакували дроном квартиру, у якій перебувало немовля.",
+   "body": "Дівчинка, якій лише 12 днів від народження, дістала вибухову та відкриту черепно-мозкову травми. Стан дитини вкрай тяжкий. У ці хвилини медики борються…",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74529",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-30T19:35:50Z",
+   "expires_at": "2026-12-31T07:35:50Z",
+   "auto": true,
+   "en_mt": {
+    "title": "At about 20:20 in the centre of Kherson, Russian terrorists attacked a flat with a drone, where a baby was staying.",
+    "body": "A 12-day-old girl got explosive and open craniocerebral trauma. The child's condition is extremely severe. At this moment, doctors are fighting…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84401",
    "title": "внаслідок влучання російського FPV-дрона виникла пожежа",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "Approximately at 17:50 Russians once again attacked Korabelnyi district of Kherson with a drone",
     "body": "A 50-year-old man was injured. Preliminarily, he sustained a blast injury. The victim is in the hospital and is receiving necessary assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-74526",
-   "title": "Орієнтовно о 17:10 через атаку російського дрона у Корабельному районі Херсона постраждав чоловік",
-   "body": "У 52-річного херсонця діагностували вибухову травму та уламкові поранення ноги. Потерпілий лікуватиметься амбулаторно.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74526",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-30T16:33:32Z",
-   "expires_at": "2026-12-31T04:33:32Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Approximately at 17:10 due to an attack by a Russian drone in the Korabelny district of Kherson, a man was injured",
-    "body": "A 52-year-old Kherson resident was diagnosed with a blast injury and shrapnel wounds to the leg, the victim will be treated on an outpatient basis.",
     "by": "m2m100"
    }
   },
