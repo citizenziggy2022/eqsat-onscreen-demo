@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T05:48:43Z",
+ "generated_at": "2026-12-30T05:50:53Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 0, showing 2"
+   "status": "ok: kept 3 / dropped 0, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-dsns_telegram-84305",
+   "title": "4 особи постраждали внаслідок нічної російської атаки!",
+   "body": "У Дніпровському районі пошкоджене скління будівлі дитячого садка, фасади та вікна щонайменше трьох багатоповерхових житлових будинків. Також пошкоджений автомобіль та нежитлова будівля. Попередньо, по медичну допомогу звернулися четверо людей з незначними…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84305",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-30T05:49:23Z",
+   "expires_at": "2026-12-30T17:49:23Z",
+   "auto": true,
+   "en_mt": {
+    "title": "4 people were injured as a result of the Russian night attack!",
+    "body": "In the Dnipro district, the glazing of a kindergarten building, the facades and windows of at least three multi-storey residential buildings are damaged. Also, a car and a non-residential building were damaged. Preliminarily, four people with minor…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74420",
    "title": "Близько 21:00 росіяни атакували з БпЛА чоловіка у Приозерному",
@@ -91,24 +109,6 @@
    "en_mt": {
     "title": "7 people, among them a child, were injured as a result of Russian attacks in Kharkiv!",
     "body": "In the city of Liubotyn of Kharkiv district as a result of a hit of a rocket-powered drone in the private sector a fire broke out in a residential building. Neighboring households and a passenger car were damaged. Four local residents received acute stress reaction…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84292",
-   "title": "UPD: до двох осіб зросла кількість загиблих внаслідок ворожого удару по гуртожитку!",
-   "body": "Травмовані дев’ять людей. Психологи ДСНС надали підтримку 35 громадянам, з них 5 - діти. Аварійно-пошукові роботи завершені. На місці події працювали усі екстрені служби. Сайт • Fb • X • IG • YT • TT",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84292",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T18:50:30Z",
-   "expires_at": "2026-12-30T06:50:30Z",
-   "auto": true,
-   "en_mt": {
-    "title": "UPD: the number of those killed as a result of the enemy strike on the dormitory has increased to two people!",
-    "body": "Nine people were injured. Psychologists of the SES provided support to 35 citizens, 5 of whom were children. Emergency search and rescue operations have been completed. All emergency services worked at the scene of the incident. Site • Fb • X • IG • YT • TT",
     "by": "m2m100"
    }
   }
