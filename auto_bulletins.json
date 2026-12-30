@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T16:34:23Z",
+ "generated_at": "2026-12-30T16:59:02Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 2 / dropped 16, showing 2"
+   "status": "ok: kept 3 / dropped 16, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74527",
+   "title": "Орієнтовно о 17:50 росіяни вчергове атакували дроном Корабельний район Херсона",
+   "body": "Постраждав 50-річний чоловік. Попередньо, він дістав вибухову травму. Потерпілий перебуває у лікарні та отримує необхідну допомогу.",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74527",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-30T16:57:33Z",
+   "expires_at": "2026-12-31T04:57:33Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Approximately at 17:50 Russians once again attacked Korabelnyi district of Kherson with a drone",
+    "body": "A 50-year-old man was injured. Preliminarily, he sustained a blast injury. The victim is in the hospital and is receiving necessary assistance.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-khersonskaODA-74526",
    "title": "Орієнтовно о 17:10 через атаку російського дрона у Корабельному районі Херсона постраждав чоловік",
@@ -127,24 +145,6 @@
    "en_mt": {
     "title": "A 29-year-old man and a 54-year-old woman were injured as a result of the Russian strike",
     "body": "The enemy attacked a truck in the Oleksandrivskyi district of Zaporizhzhia. A fire broke out there. The injured are being provided with necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-khersonskaODA-74487",
-   "title": "Опівдні російські загарбники атакували безпілотником автомобіль у Комишанах",
-   "body": "Через ворожий удар 65-річний чоловік дістав вибухову травму, контузію та гостру реакцію на стрес. Потерпілому надали меддопомогу та призначили амбулаторне лікування.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74487",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-30T11:41:00Z",
-   "expires_at": "2026-12-30T23:41:00Z",
-   "auto": true,
-   "en_mt": {
-    "title": "At noon, Russian invaders attacked a car with a drone in Komyshany",
-    "body": "Through an enemy strike, a 65-year-old man sustained a blast injury, a concussion and an acute stress reaction. The victim was provided with medical assistance and prescribed outpatient treatment.",
     "by": "m2m100"
    }
   },
