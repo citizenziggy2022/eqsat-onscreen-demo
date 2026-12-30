@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-30T17:35:39Z",
- "updated_at": "2026-12-30T17:20:00Z",
+ "fetched_at": "2026-12-30T17:42:06Z",
+ "updated_at": "2026-12-30T17:30:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [
@@ -13,7 +13,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 1.0006,
+     "ratio": 1.0056,
      "score": 100
     },
     "bgp": {
@@ -24,11 +24,11 @@
    "level": "normal"
   },
   "mykolaiv": {
-   "score": 98,
+   "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9536,
-     "score": 97
+     "ratio": 0.9759,
+     "score": 100
     },
     "bgp": {
      "ratio": 0.9989,
@@ -49,7 +49,7 @@
    "score": 81,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.8178,
+     "ratio": 0.8215,
      "score": 68
     },
     "bgp": {
@@ -85,7 +85,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 1.0025,
+     "ratio": 1.0076,
      "score": 100
     },
     "bgp": {
@@ -99,7 +99,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9894,
+     "ratio": 0.9912,
      "score": 100
     },
     "bgp": {
@@ -113,7 +113,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9839,
+     "ratio": 0.9859,
      "score": 100
     },
     "bgp": {
@@ -127,7 +127,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9897,
+     "ratio": 0.9888,
      "score": 100
     },
     "bgp": {
@@ -141,7 +141,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 1.0154,
+     "ratio": 1.0175,
      "score": 100
     },
     "bgp": {
@@ -169,7 +169,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 1.0032,
+     "ratio": 1.0138,
      "score": 100
     },
     "bgp": {
@@ -197,8 +197,8 @@
    "score": 93,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.916,
-     "score": 89
+     "ratio": 0.9127,
+     "score": 88
     },
     "bgp": {
      "ratio": 1.0018,
@@ -219,8 +219,8 @@
    "score": 98,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9569,
-     "score": 97
+     "ratio": 0.9522,
+     "score": 96
     },
     "bgp": {
      "ratio": 0.9993,
@@ -233,7 +233,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9872,
+     "ratio": 0.9875,
      "score": 100
     },
     "bgp": {
@@ -255,7 +255,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9953,
+     "ratio": 0.9973,
      "score": 100
     },
     "bgp": {
@@ -269,7 +269,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9732,
+     "ratio": 0.9798,
      "score": 100
     },
     "bgp": {
@@ -280,11 +280,11 @@
    "level": "normal"
   },
   "sumy": {
-   "score": 77,
+   "score": 80,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.7919,
-     "score": 62
+     "ratio": 0.8151,
+     "score": 67
     },
     "bgp": {
      "ratio": 1.0014,
@@ -302,11 +302,11 @@
    }
   },
   "dnipro": {
-   "score": 47,
+   "score": 49,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.5546,
-     "score": 12
+     "ratio": 0.5666,
+     "score": 14
     },
     "bgp": {
      "ratio": 0.9995,
@@ -337,7 +337,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9709,
+     "ratio": 0.9762,
      "score": 100
     },
     "bgp": {
@@ -356,11 +356,11 @@
    }
   },
   "kharkiv": {
-   "score": 40,
+   "score": 42,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.498,
-     "score": 0
+     "ratio": 0.512,
+     "score": 3
     },
     "bgp": {
      "ratio": 0.9918,
@@ -392,7 +392,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.974,
+     "ratio": 0.9719,
      "score": 100
     },
     "bgp": {
@@ -406,8 +406,8 @@
    "score": 68,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.7187,
-     "score": 47
+     "ratio": 0.716,
+     "score": 46
     },
     "bgp": {
      "ratio": 1.0,
@@ -429,11 +429,11 @@
    }
   },
   "zaporizhzhia": {
-   "score": 98,
+   "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9566,
-     "score": 97
+     "ratio": 0.9697,
+     "score": 100
     },
     "bgp": {
      "ratio": 1.0006,
@@ -451,10 +451,10 @@
    }
   },
   "kyivcity": {
-   "score": 97,
+   "score": 98,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.95,
+     "ratio": 0.9524,
      "score": 96
     },
     "bgp": {
@@ -465,11 +465,11 @@
    "level": "normal"
   },
   "kherson": {
-   "score": 98,
+   "score": 96,
    "parts": {
     "ping-slash24": {
-     "ratio": 0.9529,
-     "score": 96
+     "ratio": 0.9424,
+     "score": 94
     },
     "bgp": {
      "ratio": 1.0,
@@ -482,7 +482,7 @@
    "score": 100,
    "parts": {
     "ping-slash24": {
-     "ratio": 1.0084,
+     "ratio": 1.0093,
      "score": 100
     },
     "bgp": {
