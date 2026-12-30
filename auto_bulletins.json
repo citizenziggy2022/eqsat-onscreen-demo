@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T07:39:13Z",
+ "generated_at": "2026-12-30T08:04:02Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84324",
+   "title": "внаслідок нічної російської атаки по м. Бориспіль загинула 1 людина, ще 2 - постраждали",
+   "body": "Унаслідок удару виникла пожежа у складській будівлі. Рятувальники ДСНС та місцеві пожежні команди приборкали загоряння. Також пошкоджені 3 приватні житлові будинки. Наразі тривають роботи з розбирання та проливання конструкцій. У Броварському районі через…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84324",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-30T08:03:43Z",
+   "expires_at": "2026-12-30T20:03:43Z",
+   "auto": true,
+   "en_mt": {
+    "title": "as a result of the night Russian attack on Borispol, 1 person died, 2 more were injured",
+    "body": "As a result of the strike a fire broke out in a warehouse building. Rescuers of the DSNs and local fire brigades extinguished the fire. Also damaged are 3 private residential houses. Currently demolition and cooling of structures are underway. In the Brovarskyi district due to…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84319",
    "title": "‼ одна людина постраждала внаслідок чергової російської атаки",
    "body": "У Дніпровському районі зафіксовано влучання на проїжджу частину, внаслідок чого виникла пожежа на відкритій території. Також пошкоджений житловий будинок та 5 автомобілів. Пожежу рятувальники ліквідували. Сайт • Fb • X • IG • YT • TT",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russia is killing civilians!",
     "body": "On 29 December, Russians killed 2 residents of Donetchyna: in Slovyansk. Another 7 people in the region received injuries per day. The total number of Russian victims in Donetchyna is given without taking into account Mariupol and Volnovakha. __ Russia kills civilians! On 29 December, the number of…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84305",
-   "title": "4 людей постраждали внаслідок нічної російської атаки!",
-   "body": "◾У Дніпровському районі пошкоджене скління будівлі дитячого садка, фасади та вікна щонайменше трьох багатоповерхових житлових будинків. Також пошкоджений автомобіль та нежитлова будівля. Попередньо, по медичну допомогу звернулися четверо людей з незначними…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84305",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-30T05:49:23Z",
-   "expires_at": "2026-12-30T17:49:23Z",
-   "auto": true,
-   "en_mt": {
-    "title": "4 people were injured as a result of the night Russian attack!",
-    "body": "In the Dnipro district, the glazing of a kindergarten building, the facades and windows of at least three multi-storey residential buildings are damaged. Also, a car and a non-residential building were damaged. Preliminarily, four people with minor…",
     "by": "m2m100"
    }
   }
