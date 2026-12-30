@@ -1,11 +1,10 @@
 {
- "fetched_at": "2026-12-30T14:14:21Z",
+ "fetched_at": "2026-12-30T14:20:58Z",
  "updated_at": "2026-12-30T14:00:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
  "critical": [
-  "dnipro",
-  "mykolaiv"
+  "dnipro"
  ],
  "regions": {
   "crimea": {
@@ -34,16 +33,12 @@
      "score": 100
     }
    },
-   "level": "critical",
-   "since": 1798636800,
-   "critical_sources": [
-    "ping-slash24"
-   ],
+   "level": "normal",
    "alerts": {
     "ping-slash24": {
-     "level": "critical",
-     "time": 1798636800,
-     "value": 273,
+     "level": "normal",
+     "time": 1798639800,
+     "value": 288,
      "history": 359
     }
    }
