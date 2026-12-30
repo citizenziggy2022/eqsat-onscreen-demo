@@ -1,18 +1,18 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-30T01:26:57Z",
+ "generated_at": "2026-12-30T01:27:58Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 5 / dropped 3, showing 2"
+   "status": "ok: kept 4 / dropped 3, showing 2"
   },
   {
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 33, showing 1"
+   "status": "ok: kept 0 / dropped 34, showing 0"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,24 +40,6 @@
   }
  ],
  "bulletins": [
-  {
-   "id": "auto-khersonskaODA-74420",
-   "title": "Близько 21:00 росіяни атакували з БпЛА чоловіка у Приозерному",
-   "body": "Внаслідок дронового удару 50-річний житель дістав вибухову травму та осколкові поранення тулуба, рук і ніг. Наразі йому надають необхідну меддопомогу.",
-   "source": "Херсонська ОВА",
-   "source_url": "https://t.me/khersonskaODA/74420",
-   "region": "Херсонщина",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2026-12-29T21:04:28Z",
-   "expires_at": "2026-12-30T09:04:28Z",
-   "auto": true,
-   "en_mt": {
-    "title": "At about 21:00 Russians attacked a man with a UAV in Priozernoe",
-    "body": "As a result of the drone strike, a 50-year-old resident received a blast injury and shrapnel wounds to the body, arms and legs, and is currently being provided with the necessary medical assistance.",
-    "by": "m2m100"
-   }
-  },
   {
    "id": "auto-VadymFilashkin-20408",
    "title": "883 дитини з Донеччини цьогоріч оздоровилися у Карпатах завдяки всеукраїнському проєкту «Карпатська зміна»!",
