@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T06:45:14Z",
- "checked_at": "2026-12-30T06:45:14Z",
+ "updated": "2026-12-30T06:48:26Z",
+ "checked_at": "2026-12-30T06:48:26Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
@@ -21,8 +21,8 @@
    "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
-   "status": "limited",
-   "note": "Орлівка → RO: 75 вант. · 14 год"
+   "status": "ok",
+   "note": "Виноградівка → MD: 2 вант. · 0 год"
   },
   "vinnytsia": {
    "status": "ok",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 2
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -164,18 +171,11 @@
    "trucks": 0
   },
   {
-   "oblast": "odesa",
-   "name": "Орлівка",
-   "to": "RO",
-   "hours": 14.1,
-   "trucks": 75
-  },
-  {
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
    "hours": 0.0,
-   "trucks": 12
+   "trucks": 14
   },
   {
    "oblast": "chernivtsi",
@@ -210,7 +210,7 @@
    "name": "Рені",
    "to": "MD",
    "hours": 0.0,
-   "trucks": 4
+   "trucks": 5
   },
   {
    "oblast": "odesa",
