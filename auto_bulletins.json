@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-31T11:24:37Z",
+ "generated_at": "2026-12-31T11:33:00Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -30,7 +30,7 @@
    "name": "Луганська ОВА",
    "url": "https://t.me/s/luhanskaVTSA",
    "verified": "linked from lova.gov.ua (Luhansk OVA site)",
-   "status": "ok: kept 0 / dropped 0, showing 0"
+   "status": "ok: kept 1 / dropped 0, showing 1"
   },
   {
    "name": "Харківська ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-luhanskaVTSA-40470",
+   "title": "Дорогі друзі! Шановні українці!",
+   "body": "Рік, що минає, знову навчив нас цінувати прості, але такі важливі речі: можливість обійняти рідних, почути голос близьких, будувати плани й вірити, що попереду обов’язково стане краще. Ми пережили чимало випробувань, але не втратили найголовнішого…",
+   "source": "Луганська ОВА",
+   "source_url": "https://t.me/luhanskaVTSA/40470",
+   "region": "Луганщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-31T11:32:28Z",
+   "expires_at": "2026-12-31T23:32:28Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Dear friends! Esteemed Ukrainians!",
+    "body": "The year that is passing has again taught us to appreciate simple, but such important things: the opportunity to hug relatives, hear the voice of loved ones, build plans and believe that it will definitely get better ahead. We have survived many trials, but have not lost the most important thing…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-kharkivoda-34288",
    "title": "На Харківщині за тиждень виявили та знищили майже 800 вибухонебезпечних предметів",
