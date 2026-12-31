@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-31T10:03:43Z",
+ "generated_at": "2026-12-31T10:07:14Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 1 / dropped 2, showing 1"
+   "status": "ok: kept 1 / dropped 3, showing 1"
   },
   {
    "name": "Херсонська ОВА",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 1 / dropped 1, showing 1"
+   "status": "ok: kept 2 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70521",
+   "title": "До кінця сьогоднішньої доби плануємо повністю відновити централізоване електропостачання правобережжя Запоріжжя",
+   "body": "Після масштабної російської атаки без світла залишилися 46 тисяч споживачів. Для понад 6 тисяч тимчасово забезпечили електропостачання від генераторів. Енергетики працювали цілодобово. Наразі роботи на завершальному етапі. За умови стабільної безпекової…",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70521",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-31T10:06:35Z",
+   "expires_at": "2026-12-31T22:06:35Z",
+   "auto": true,
+   "en_mt": {
+    "title": "By the end of today's day we plan to fully restore the centralized power supply of the right-bank of Zaporizhzhia",
+    "body": "After a large-scale Russian attack, 46 thousand consumers were left without light. For more than 6 thousand, electricity supply was temporarily provided from generators. Energy workers worked around the clock. Currently, the work is at the final stage. Provided that the security is stable…",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70511",
    "title": "958 дітей із Запорізької області цьогоріч відпочили та оздоровилися завдяки Всеукраїнському проєкту «Карпатська зміна»",
