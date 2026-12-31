@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2026-12-31T15:04:50Z",
+ "generated_at": "2026-12-31T15:28:32Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -12,7 +12,7 @@
    "name": "Херсонська ОВА",
    "url": "https://t.me/s/khersonskaODA",
    "verified": "linked from khoda.gov.ua; channel links back to khoda.gov.ua",
-   "status": "ok: kept 1 / dropped 6, showing 1"
+   "status": "ok: kept 2 / dropped 6, showing 2"
   },
   {
    "name": "Запорізька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-khersonskaODA-74596",
+   "title": "Ще понад 330 одиниць російської вибухівки знешкодили сапери на правобережжі Херсонщини",
+   "body": "Упродовж останніх семи днів фахівці зробили безпечнішими більш ніж 240 гектарів територій. Динаміка розмінування - на інфографіці",
+   "source": "Херсонська ОВА",
+   "source_url": "https://t.me/khersonskaODA/74596",
+   "region": "Херсонщина",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2026-12-31T15:28:04Z",
+   "expires_at": "2027-01-01T03:28:04Z",
+   "auto": true,
+   "en_mt": {
+    "title": "More than 330 units of Russian explosives were defused by sappers on the right bank of the Kherson region",
+    "body": "Over the past seven days, experts have made more than 240 hectares of territory safer. The dynamics of demining are on the infographics",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-luhanskaVTSA-40470",
    "title": "Дорогі друзі! Шановні українці!",
