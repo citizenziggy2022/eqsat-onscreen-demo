@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T16:44:18Z",
+ "fetched_at": "2026-12-31T16:49:26Z",
  "updated_at": "2026-12-31T16:30:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
@@ -31,15 +31,7 @@
      "score": 100
     }
    },
-   "level": "normal",
-   "alerts": {
-    "ping-slash24": {
-     "level": "normal",
-     "time": 1798648800,
-     "value": 305,
-     "history": 359
-    }
-   }
+   "level": "normal"
   },
   "chernihiv": {
    "score": 100,
@@ -381,7 +373,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 1.0002,
+     "ratio": 1.0004,
      "score": 100
     }
    },
@@ -395,7 +387,7 @@
      "score": 100
     },
     "bgp": {
-     "ratio": 0.9988,
+     "ratio": 0.9989,
      "score": 100
     }
    },
