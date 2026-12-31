@@ -1,12 +1,9 @@
 {
- "fetched_at": "2026-12-31T00:24:56Z",
+ "fetched_at": "2026-12-31T00:31:18Z",
  "updated_at": "2026-12-31T00:10:00Z",
  "source": "IODA (Internet Outage Detection and Analysis), Georgia Tech, https://ioda.inetintel.cc.gatech.edu",
  "note": "Internet signal per oblast. score 0-100 vs the region's own 7-day median (BGP 40%, ping /24 60%); level critical while IODA's outage alert for the region is critical. The cause is unknown (power, damage or shutdown look the same).",
- "critical": [
-  "dnipro",
-  "kharkiv"
- ],
+ "critical": [],
  "regions": {
   "crimea": {
    "score": 100,
@@ -240,15 +237,7 @@
      "score": 100
     }
    },
-   "level": "normal",
-   "alerts": {
-    "ping-slash24": {
-     "level": "normal",
-     "time": 1798590000,
-     "value": 853,
-     "history": 1048
-    }
-   }
+   "level": "normal"
   },
   "vinnytsia": {
    "score": 100,
@@ -312,7 +301,7 @@
      "score": 100
     }
    },
-   "level": "critical",
+   "level": "normal",
    "alerts": {
     "merit-nt": {
      "level": "normal",
@@ -321,16 +310,12 @@
      "history": 61
     },
     "ping-slash24": {
-     "level": "critical",
-     "time": 1798635600,
-     "value": 1219,
+     "level": "normal",
+     "time": 1798676400,
+     "value": 1236,
      "history": 1527
     }
-   },
-   "since": 1798635600,
-   "critical_sources": [
-    "ping-slash24"
-   ]
+   }
   },
   "donetsk": {
    "score": 100,
@@ -366,7 +351,7 @@
      "score": 100
     }
    },
-   "level": "critical",
+   "level": "normal",
    "alerts": {
     "merit-nt": {
      "level": "normal",
@@ -375,16 +360,12 @@
      "history": 59
     },
     "ping-slash24": {
-     "level": "critical",
-     "time": 1798641000,
-     "value": 793,
+     "level": "normal",
+     "time": 1798676400,
+     "value": 1107,
      "history": 1338
     }
-   },
-   "since": 1798641000,
-   "critical_sources": [
-    "ping-slash24"
-   ]
+   }
   },
   "luhansk": {
    "score": 100,
