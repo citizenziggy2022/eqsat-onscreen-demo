@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2027-01-01T14:33:29Z",
+ "generated_at": "2027-01-01T15:27:37Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 5, showing 2"
+   "status": "ok: kept 3 / dropped 2, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84514",
+   "title": "рятувальники працюють під обстрілами",
+   "body": "У Краматорську російський FPV-дрон влучив у 4-поверховий будинок. У квартирі на першому поверсі виникла пожежа, рятувальники оперативно її ліквідували. Крім того, під час виконання завдань в області пошкоджено 3 одиниці пожежної та спеціальної техніки. На…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84514",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2027-01-01T15:26:49Z",
+   "expires_at": "2027-01-02T03:26:49Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Rescuers work under shelling",
+    "body": "In Kramatorsk, a Russian FPV drone hit a 4-story building. A fire broke out in an apartment on the first floor, rescuers quickly extinguished it. In addition, during the execution of tasks in the region, 3 units of fire and special equipment were damaged. On…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84501",
    "title": "‼ одна людина постраждала внаслідок вибуху туристичного газового балона",
    "body": "Подія трапилась в одній з багатоповерхівок Голосіївського району. Внаслідок події пошкоджені скління вікон та вибиті міжкімнатні двері. ДСНС нагадує правила безпеки під час використання туристичних газових балонів: Не для тривалого використання: такі прилади…",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "‼ one person was injured as a result of the explosion of a tourist gas cylinder",
     "body": "The incident occurred in one of the high-rises of the Holosiivskyi district. As a result of the incident, window glazing was damaged and interior doors were broken. The SES recalls the safety rules for using tourist gas cylinders: Not for prolonged use: such devices…",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84477",
-   "title": "унаслідок пожежі в багатоповерхівці Дарницького району загинули 3 людини, серед них — 2 дітей",
-   "body": "У 28-поверховому житловому будинку загорілася квартира на 26-му поверсі. Вогонь поширився на загальний коридор. Також горіли електрощитові, а полум’я охопило кабельні тунелі з 1-го по 28-й поверхи. Під час розвідки рятувальники виявили 3 загиблих. Ще 72…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84477",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2027-01-01T08:16:32Z",
-   "expires_at": "2027-01-01T20:16:32Z",
-   "auto": true,
-   "en_mt": {
-    "title": "As a result of a fire in a high-rise building in the Darnytskyi district, 3 people died, including 2 children.",
-    "body": "In the 28-storey residential building an apartment on the 26th floor caught fire. The fire spread to the common corridor. Also the electrical switchboards were on fire, and the flames engulfed the cable tunnels from the 1st to the 28th floors. During the survey rescuers found 3 dead. Another 72…",
     "by": "m2m100"
    }
   },
