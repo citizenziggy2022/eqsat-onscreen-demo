@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:18:40+00:00",
+ "generated": "2027-01-01T15:53:55+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2027-01-01"
    },
    "domains_tested": 870,
-   "query_errors": 1,
+   "query_errors": 0,
    "baseline_unexpected_share": {
     "RU": 0.004,
     "UA": 0.0,
@@ -26,7 +26,7 @@
     "UA": {
      "confirmed": 0,
      "likely": 0,
-     "measured": 829
+     "measured": 839
     },
     "BY": {
      "confirmed": 20,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.4
+   "seconds": 19.5
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,13 +49,13 @@
    "total_domains": 2000236,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 16.7
+   "seconds": 22.3
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
   "items": 154,
-  "new_vs_ooni": 104,
+  "new_vs_ooni": 103,
   "by_source_country": {
    "rkn/RU": 44,
    "censoredplanet/BY": 30,
@@ -1068,18 +1068,6 @@
    "well_known": false
   },
   {
-   "domain": "azatliq.org",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-30",
-   "rate": 0.84,
-   "measurements": 1040,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "bbc.co.uk",
    "country": "RU",
    "source": "censoredplanet",
@@ -1616,6 +1604,18 @@
    "rate": 0.85,
    "measurements": 1066,
    "category": "grp",
+   "new_vs_ooni": false,
+   "well_known": false
+  },
+  {
+   "domain": "azatliq.org",
+   "country": "RU",
+   "source": "censoredplanet",
+   "status": "likely",
+   "last_seen": "2026-12-30",
+   "rate": 0.84,
+   "measurements": 1040,
+   "category": "news",
    "new_vs_ooni": false,
    "well_known": false
   },
