@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T12:00:56Z",
- "checked_at": "2027-01-01T12:00:56Z",
+ "updated": "2027-01-01T12:04:11Z",
+ "checked_at": "2027-01-01T12:04:11Z",
  "kind": "border",
  "source": "єЧерга / eCherha · вантажівки / trucks",
  "regions": {
   "lviv": {
    "status": "ok",
-   "note": "Рава-Руська → PL: 10 вант. · 1 год"
+   "note": "Рава-Руська → PL: 11 вант. · 1 год"
   },
   "volyn": {
    "status": "ok",
@@ -18,7 +18,7 @@
   },
   "chernivtsi": {
    "status": "ok",
-   "note": "Порубне → RO: 3 вант. · 0 год"
+   "note": "Дяківці → RO: 0 вант. · 0 год"
   },
   "odesa": {
    "status": "ok",
@@ -30,6 +30,13 @@
   }
  },
  "queue": [
+  {
+   "oblast": "lviv",
+   "name": "Грушів",
+   "to": "PL",
+   "hours": 0.0,
+   "trucks": 0
+  },
   {
    "oblast": "lviv",
    "name": "Краківець",
@@ -56,14 +63,14 @@
    "name": "Рава-Руська",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 6
+   "trucks": 8
   },
   {
    "oblast": "lviv",
    "name": "Рава-Руська",
    "to": "PL",
-   "hours": 0.9,
-   "trucks": 10
+   "hours": 1.2,
+   "trucks": 11
   },
   {
    "oblast": "lviv",
@@ -119,7 +126,7 @@
    "name": "Ягодин",
    "to": "PL",
    "hours": 0.0,
-   "trucks": 3
+   "trucks": 1
   },
   {
    "oblast": "volyn",
@@ -181,7 +188,7 @@
    "oblast": "chernivtsi",
    "name": "Порубне",
    "to": "RO",
-   "hours": 0.3,
+   "hours": 0.0,
    "trucks": 3
   },
   {
