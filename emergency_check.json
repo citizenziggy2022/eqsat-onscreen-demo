@@ -1,16 +1,14 @@
 {
- "checked_at": "2026-12-31T05:21:00Z",
+ "checked_at": "2027-01-01T01:24:14Z",
  "method": "label-bound; see scripts/verify_static.py",
  "lines": [
   {
    "file": "emergency.json",
    "card": "EMERGENCY NUMBERS · UKRAINE",
    "number": "112",
-   "state": "confirmed",
-   "source_url": "https://mvs.gov.ua/mvs-specprojekti/sluzba-112-usi-ekstreni-sluzbi-za-jedinim-nomerom",
-   "evidence": "112 - це номер для звернення",
-   "confirmed_at": "2026-12-31T05:21:05Z",
-   "source_note": "primary source blocked (HTTP 403); fallback page used"
+   "state": "failed",
+   "source_url": "https://bezpeka.dsns.gov.ua/contacts",
+   "evidence": "source page did not load (HTTP 403)"
   },
   {
    "file": "emergency.json",
@@ -51,7 +49,7 @@
    "state": "confirmed",
    "source_url": "https://1548.gov.ua/about/",
    "evidence": "Телефони 1548",
-   "confirmed_at": "2026-12-31T05:21:07Z"
+   "confirmed_at": "2027-01-01T01:24:21Z"
   },
   {
    "file": "emergency.json",
@@ -60,7 +58,7 @@
    "state": "confirmed",
    "source_url": "https://ombudsman.gov.ua/",
    "evidence": "Гаряча лінія: 1678",
-   "confirmed_at": "2026-12-31T05:21:09Z"
+   "confirmed_at": "2027-01-01T01:24:23Z"
   },
   {
    "file": "emergency.json",
@@ -69,7 +67,7 @@
    "state": "confirmed",
    "source_url": "https://www.ombudsman.gov.ua/uk/voyennij-stan/koordinacijnij-shtab-z-pitan-povodzhennya-z-vijskovopolonenimi",
    "evidence": "Телефон: 0 800 300 529",
-   "confirmed_at": "2026-12-31T05:21:14Z",
+   "confirmed_at": "2027-01-01T01:24:28Z",
    "source_note": "earlier source blocked: https://koordshtab.gov.ua (HTTP 403)"
   },
   {
@@ -79,7 +77,7 @@
    "state": "confirmed",
    "source_url": "https://redcross.org.ua/contacts/",
    "evidence": "Телефон: 0800332656",
-   "confirmed_at": "2026-12-31T05:21:16Z"
+   "confirmed_at": "2027-01-01T01:24:30Z"
   },
   {
    "file": "emergency.json",
@@ -88,7 +86,7 @@
    "state": "confirmed",
    "source_url": "https://1548.gov.ua/about/",
    "evidence": "WhatsApp, Telegram, Viber +38(096) 078 84 33",
-   "confirmed_at": "2026-12-31T05:21:16Z"
+   "confirmed_at": "2027-01-01T01:24:30Z"
   },
   {
    "file": "emergency.json",
@@ -97,7 +95,7 @@
    "state": "confirmed",
    "source_url": "https://ombudsman.gov.ua/uk/news_details/41-ukrayinec-povernuvsya-z-okupaciyi-cherez-volin",
    "evidence": "тимчасово окупованих територій: +38 093 406 80 17",
-   "confirmed_at": "2026-12-31T05:21:18Z"
+   "confirmed_at": "2027-01-01T01:24:32Z"
   },
   {
    "file": "emergency.json",
@@ -106,7 +104,7 @@
    "state": "confirmed",
    "source_url": "https://ombudsman.gov.ua/",
    "evidence": "Для дзвінків з-за кордону: +380442997408",
-   "confirmed_at": "2026-12-31T05:21:18Z"
+   "confirmed_at": "2027-01-01T01:24:32Z"
   },
   {
    "file": "emergency.json",
@@ -123,7 +121,7 @@
    "state": "confirmed",
    "source_url": "https://1548.gov.ua/about/",
    "evidence": "Телефони 1548",
-   "confirmed_at": "2026-12-31T05:21:20Z"
+   "confirmed_at": "2027-01-01T01:24:35Z"
   },
   {
    "file": "emergency.json",
@@ -140,7 +138,7 @@
    "state": "confirmed",
    "source_url": "https://112.md/",
    "evidence": "numărul unic pentru apeluri de urgență disponibil gratuit la nivelul întregii țări 112",
-   "confirmed_at": "2026-12-31T05:21:25Z"
+   "confirmed_at": "2027-01-01T01:24:39Z"
   },
   {
    "file": "emergency.json",
@@ -165,7 +163,7 @@
    "state": "confirmed",
    "source_url": "https://nib.gov.ua/",
    "evidence": "ГАРЯЧА ЛІНІЯ ЦІЛОДОБОВО: 1648",
-   "confirmed_at": "2026-12-31T05:21:29Z"
+   "confirmed_at": "2027-01-01T01:24:43Z"
   },
   {
    "file": "emergency_extra.json",
@@ -174,16 +172,15 @@
    "state": "confirmed",
    "source_url": "https://nib.gov.ua/",
    "evidence": "380 44 287-81-65 дзвінки з-за кордону",
-   "confirmed_at": "2026-12-31T05:21:29Z"
+   "confirmed_at": "2027-01-01T01:24:43Z"
   },
   {
    "file": "emergency_extra.json",
    "card": "family",
    "number": "1698",
-   "state": "confirmed",
+   "state": "failed",
    "source_url": "https://mvs.gov.ua/upovnovazenii-z-pitan-osib-zniklix-bezvisti-za-osoblivix-obstavin-1/kontakti/gariaca-liniia-upovnovazenogo-z-pitan-osib-zniklix-bezvisti-za-osoblivix-obstavin",
-   "evidence": "за коротким номером: 1698",
-   "confirmed_at": "2026-12-31T05:21:30Z"
+   "evidence": "source page did not load (https://mvs.gov.ua/upovnovazenii-z-pitan-osib-zniklix-bezvisti-za-osoblivix-obstavin-1/kontakti/gariaca-liniia-upovnovazenogo-z-pitan-osib-zniklix-bezvisti-za-o)"
   },
   {
    "file": "emergency_extra.json",
@@ -192,7 +189,7 @@
    "state": "confirmed",
    "source_url": "https://www.icrc.org/en/document/central-tracing-agency-missing-persons-ukraine",
    "evidence": "Call the ICRC In Ukraine: 0 800 300 155",
-   "confirmed_at": "2026-12-31T05:21:31Z"
+   "confirmed_at": "2027-01-01T01:24:47Z"
   },
   {
    "file": "emergency_extra.json",
@@ -201,7 +198,7 @@
    "state": "confirmed",
    "source_url": "https://redcross.org.ua/rfl/",
    "evidence": "Зателефонувати на гарячу лінію: 0 800 332 656",
-   "confirmed_at": "2026-12-31T05:21:33Z"
+   "confirmed_at": "2027-01-01T01:24:49Z"
   },
   {
    "file": "emergency_extra.json",
@@ -210,7 +207,7 @@
    "state": "confirmed",
    "source_url": "https://ombudsman.gov.ua/",
    "evidence": "Гаряча лінія: 1678",
-   "confirmed_at": "2026-12-31T05:21:33Z"
+   "confirmed_at": "2027-01-01T01:24:49Z"
   },
   {
    "file": "emergency_extra.json",
@@ -219,7 +216,7 @@
    "state": "confirmed",
    "source_url": "https://ombudsman.gov.ua/",
    "evidence": "Для дзвінків з-за кордону: +380442997408",
-   "confirmed_at": "2026-12-31T05:21:33Z"
+   "confirmed_at": "2027-01-01T01:24:49Z"
   },
   {
    "file": "emergency_extra.json",
@@ -228,7 +225,7 @@
    "state": "confirmed",
    "source_url": "https://www.ombudsman.gov.ua/uk/voyennij-stan/koordinacijnij-shtab-z-pitan-povodzhennya-z-vijskovopolonenimi",
    "evidence": "Телефон: 0 800 300 529",
-   "confirmed_at": "2026-12-31T05:21:33Z",
+   "confirmed_at": "2027-01-01T01:24:49Z",
    "source_note": "earlier source blocked: https://koordshtab.gov.ua (HTTP 403)"
   },
   {
@@ -262,13 +259,13 @@
    "state": "confirmed",
    "source_url": "http://www.hfcc.org/data/b26/b26allx2.zip",
    "evidence": "5955 1600 1630 29SW                           TIG  100 30        0 812 1234567 251026 280327 D       Ukr        ROU RRO ",
-   "confirmed_at": "2026-12-31T05:22:37Z",
+   "confirmed_at": "2027-01-01T01:25:54Z",
    "source_note": "; B26 ALL 30-dec-2026"
   }
  ],
  "counts": {
-  "confirmed": 19,
+  "confirmed": 17,
   "unverified": 1,
-  "failed": 10
+  "failed": 12
  }
 }
