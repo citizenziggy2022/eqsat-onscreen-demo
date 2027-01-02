@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:29:53+00:00",
+ "generated": "2027-01-02T07:31:51+00:00",
  "sources": {
   "censoredplanet": {
    "name": "Censored Planet (University of Michigan)",
@@ -10,7 +10,7 @@
     "endDate": "2027-01-02"
    },
    "domains_tested": 870,
-   "query_errors": 1,
+   "query_errors": 2,
    "baseline_unexpected_share": {
     "RU": 0.006,
     "UA": 0.0,
@@ -20,8 +20,8 @@
    "totals": {
     "RU": {
      "confirmed": 2,
-     "likely": 78,
-     "measured": 829
+     "likely": 76,
+     "measured": 819
     },
     "UA": {
      "confirmed": 0,
@@ -40,7 +40,7 @@
     }
    },
    "rule": "confirmed = a known block page was returned; likely = >=20 measurements, >=50% unexpected and >=30 points above the country median",
-   "seconds": 19.7
+   "seconds": 20.0
   },
   "rkn": {
    "name": "Roskomnadzor registry (via antifilter.download)",
@@ -49,17 +49,17 @@
    "total_domains": 2000236,
    "well_known_listed": 56,
    "note": "Official RKN blocking registry. Rows are registry entries (incl. wildcard and mirror domains), not distinct sites.",
-   "seconds": 22.6
+   "seconds": 23.7
   }
  },
  "credit": "Censored Planet (U. Michigan) · RKN registry via antifilter.download",
  "counts": {
-  "items": 144,
-  "new_vs_ooni": 90,
+  "items": 142,
+  "new_vs_ooni": 88,
   "by_source_country": {
    "rkn/RU": 44,
    "censoredplanet/BY": 20,
-   "censoredplanet/RU": 80
+   "censoredplanet/RU": 78
   }
  },
  "items": [
@@ -1044,18 +1044,6 @@
    "well_known": false
   },
   {
-   "domain": "kavkazr.com",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-30",
-   "rate": 0.82,
-   "measurements": 674,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
    "domain": "media.fevn1-1.fna.whatsapp.net",
    "country": "RU",
    "source": "censoredplanet",
@@ -1243,18 +1231,6 @@
    "last_seen": "2026-12-30",
    "rate": 0.81,
    "measurements": 693,
-   "category": "news",
-   "new_vs_ooni": true,
-   "well_known": false
-  },
-  {
-   "domain": "lemonde.fr",
-   "country": "RU",
-   "source": "censoredplanet",
-   "status": "likely",
-   "last_seen": "2026-12-30",
-   "rate": 0.81,
-   "measurements": 671,
    "category": "news",
    "new_vs_ooni": true,
    "well_known": false
