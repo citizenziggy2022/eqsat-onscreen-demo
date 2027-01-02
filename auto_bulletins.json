@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2027-01-02T11:46:22Z",
+ "generated_at": "2027-01-02T11:58:15Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-zoda_gov_ua-70568",
+   "title": "Ворог атакував Космічний район Запоріжжя.",
+   "body": "Удар прийшовся по приватному сектору. Зруйновано будинок. Попередньо відомо про 3 поранених. Під звалами можуть знаходитись люди. Деталі встановлюємо.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70568",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2027-01-02T11:57:07Z",
+   "expires_at": "2027-01-02T23:57:07Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The enemy attacked the Kosmiy district of Zaporizhzhia.",
+    "body": "The strike hit the private sector. A house was destroyed. It is currently known about 3 injured. People may be under the rubble. Details are being clarified.",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-zoda_gov_ua-70567",
    "title": "Ворог атакував Космічний район Запоріжжя",
    "body": "Удар прийшовся по приватному сектору. Зруйновано будинок. Попередньо відомо про 3 поранених. Під звалами можуть знаходитись люди. Деталі встановлюємо.",
@@ -55,24 +73,6 @@
    "en_mt": {
     "title": "The enemy attacked the Kosmichnyi district of Zaporizhzhia",
     "body": "The strike hit the private sector. A house was destroyed. It is currently known about 3 injured. People may be under the rubble. Details are being clarified.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70566",
-   "title": "Через системну аварію в енергомережі України значна частина Запорізької області залишилася без світла",
-   "body": "Причини аварії з’ясовуються. Розумію, наскільки складно залишатися без світла, особливо взимку. Енергетики тримають ситуацію на контролі і роблять все можливе для відновлення електропостачання.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70566",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2027-01-02T10:32:16Z",
-   "expires_at": "2027-01-02T22:32:16Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Due to a systemic accident in Ukraine's energy grid, a significant part of the Zaporizhzhia region was left without electricity",
-    "body": "The causes of the accident are being investigated. I understand how difficult it is to stay without light, especially in winter. Energy workers are keeping the situation under control and are doing everything possible to restore the power supply.",
     "by": "m2m100"
    }
   },
