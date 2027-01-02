@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2027-01-02T10:24:48Z",
+ "generated_at": "2027-01-02T10:33:37Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 0 / dropped 1, showing 0"
+   "status": "ok: kept 1 / dropped 1, showing 1"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70566",
+   "title": "Через системну аварію в енергомережі України значна частина Запорізької області залишилася без світла",
+   "body": "Причини аварії з’ясовуються. Розумію, наскільки складно залишатися без світла, особливо взимку. Енергетики тримають ситуацію на контролі і роблять все можливе для відновлення електропостачання.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70566",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2027-01-02T10:32:16Z",
+   "expires_at": "2027-01-02T22:32:16Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Due to a systemic accident in Ukraine's energy grid, a significant part of the Zaporizhzhia region was left without electricity",
+    "body": "The causes of the accident are being investigated. I understand how difficult it is to stay without light, especially in winter. Energy workers are keeping the situation under control and are doing everything possible to restore the power supply.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-dsns_telegram-84550",
    "title": "Перші хвилини після нічного удару по Сумах: кадри порятунку",
