@@ -1,12 +1,12 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2027-01-02T08:14:48Z",
+ "generated_at": "2027-01-02T08:54:45Z",
  "sources": [
   {
    "name": "ДСНС України",
    "url": "https://t.me/s/dsns_telegram",
    "verified": "Telegram verified badge; linked as the official channel of dsns.gov.ua",
-   "status": "ok: kept 2 / dropped 1, showing 2"
+   "status": "ok: kept 3 / dropped 1, showing 2"
   },
   {
    "name": "Херсонська ОВА",
@@ -41,6 +41,24 @@
  ],
  "bulletins": [
   {
+   "id": "auto-dsns_telegram-84550",
+   "title": "Перші хвилини після нічного удару по Сумах: кадри порятунку",
+   "body": "Одразу після влучання, у темряві та серед руйнувань, рятувальники евакуйовували мешканців пошкодженої 9-поверхівки та їхніх домашніх улюбленців. За оновленою інформацією, кількість травмованих зросла до 13 осіб. На місці події продовжують працювати фахівці…",
+   "source": "ДСНС України",
+   "source_url": "https://t.me/dsns_telegram/84550",
+   "region": "Україна",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2027-01-02T08:53:21Z",
+   "expires_at": "2027-01-02T20:53:21Z",
+   "auto": true,
+   "en_mt": {
+    "title": "The first minutes after the night strike on Sumy: rescue footage",
+    "body": "Immediately after the hit, in the darkness and among the ruins, rescuers evacuated the residents of the damaged 9-storey building and their pets. According to updated information, the number of injured has increased to 13 people. Experts continue to work at the scene…",
+    "by": "m2m100"
+   }
+  },
+  {
    "id": "auto-dsns_telegram-84540",
    "title": "внаслідок нічних російських ударів виникли пожежі",
    "body": "В Ізюмському районі: ▪У Савинцях дрон влучив у магазин, виникла пожежа. Також пошкоджено приватні та багатоквартирні житлові будинки. ▪У Балаклії горіла складська будівля. ▪В Ізюмі реактивний безпілотник атакував магазин, спричинивши пожежу. Також пошкоджено…",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Russia is killing civilians!",
     "body": "On 1 January, Russians killed 3 residents of Donetsk region: in Slovyansk. Another 5 people in the region received injuries per day. The total number of Russian victims in Donetsk region is given without taking into account Mariupol and Volnovakha.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-dsns_telegram-84530",
-   "title": "співробітники ДСНС врятували 54 людини, серед них — 5 дітей, після російського удару по багатоповерхівці!",
-   "body": "Влучання сталося на рівні 4-го поверху 9-поверхового житлового будинку. Зруйновано стіни та сходову клітину. Щоб якнайшвидше дістатися до заблокованих мешканців, рятувальники працювали одночасно з різних сторін будинку та залучили спецтехніку для висотних…",
-   "source": "ДСНС України",
-   "source_url": "https://t.me/dsns_telegram/84530",
-   "region": "Україна",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2027-01-02T05:14:07Z",
-   "expires_at": "2027-01-02T17:14:07Z",
-   "auto": true,
-   "en_mt": {
-    "title": "Employees of the DSNS rescued 54 people, among them — 5 children, after the Russian strike on a high-rise building!",
-    "body": "The hit occurred at the level of the 4th floor of a 9-storey residential building. Walls and a staircase were destroyed. To reach the blocked residents as quickly as possible, rescuers worked simultaneously from different sides of the building and involved special equipment for heights…",
     "by": "m2m100"
    }
   }
