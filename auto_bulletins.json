@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/fetch_bulletins.py from official channels (see sources). en_mt = English machine translation (m2m100), shown as such. Safety posts only (alerts, shelters, evacuation, shelling, fires, power, water, gas, heat, mines, casualty notices, aid points, phone outages, road closures, rescue work). Text is the source's own, shortened. No post passing the filter = no auto bulletins. Manual bulletins in config.json / bulletins.json are shown first.",
- "generated_at": "2027-01-02T13:01:59Z",
+ "generated_at": "2027-01-02T13:05:10Z",
  "sources": [
   {
    "name": "ДСНС України",
@@ -18,7 +18,7 @@
    "name": "Запорізька ОВА",
    "url": "https://t.me/s/zoda_gov_ua",
    "verified": "linked from zoda.gov.ua",
-   "status": "ok: kept 6 / dropped 2, showing 2"
+   "status": "ok: kept 7 / dropped 2, showing 2"
   },
   {
    "name": "Донецька ОВА",
@@ -40,6 +40,24 @@
   }
  ],
  "bulletins": [
+  {
+   "id": "auto-zoda_gov_ua-70590",
+   "title": "На жаль, одна людина загинула.",
+   "body": "Кількість поранених зросла до 7 людей. Рятувальникам видалось деблокувати з-під завалів ще одну жінку. Їй надають медичну допомогу. Пошуково-рятувальні роботи продовжуються. Щирі співчуття рідним та близьким загиблої людини.",
+   "source": "Запорізька ОВА",
+   "source_url": "https://t.me/zoda_gov_ua/70590",
+   "region": "Запоріжжя",
+   "category": "Офіційно / Official",
+   "severity": "info",
+   "issued_at": "2027-01-02T13:03:40Z",
+   "expires_at": "2027-01-03T01:03:40Z",
+   "auto": true,
+   "en_mt": {
+    "title": "Unfortunately, one person died.",
+    "body": "The number of injured has grown to 7 people. Rescuers managed to deblock another woman from under the rubble. She is being provided with medical assistance. Search and rescue operations continue. Sincere condolences to the relatives and loved ones of the deceased person.",
+    "by": "m2m100"
+   }
+  },
   {
    "id": "auto-zoda_gov_ua-70585",
    "title": "З-під завалів дістали ще одну жінку.",
@@ -73,24 +91,6 @@
    "en_mt": {
     "title": "Today at about 02:00 due to an attack by a Russian drone in Ukrainka of the Novooleksandrivska community a woman was injured",
     "body": "A 42-year-old local resident was diagnosed with shrapnel wounds to her hands and legs. The victim was provided with first medical aid.",
-    "by": "m2m100"
-   }
-  },
-  {
-   "id": "auto-zoda_gov_ua-70577",
-   "title": "Кількість поранених зросла до 5 людей.",
-   "body": "Усіх госпіталізовано до лікарні. Пошуково-рятувальні роботи тривають. Під завалами може бути ще 4 людини.",
-   "source": "Запорізька ОВА",
-   "source_url": "https://t.me/zoda_gov_ua/70577",
-   "region": "Запоріжжя",
-   "category": "Офіційно / Official",
-   "severity": "info",
-   "issued_at": "2027-01-02T12:35:22Z",
-   "expires_at": "2027-01-03T00:35:22Z",
-   "auto": true,
-   "en_mt": {
-    "title": "The number of injured has increased to 5 people.",
-    "body": "Everyone has been hospitalised to the hospital. Search and rescue operations are ongoing. There may be 4 more people under the rubble.",
     "by": "m2m100"
    }
   },
